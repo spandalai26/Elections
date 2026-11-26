@@ -1,0 +1,5 @@
+TN04.csv was saved by hand on Nov 24, 2026 from the Tennessee Secretary of State's county breakdown:
+https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204
+
+The site refuses automated downloads. Totals: Broderick 95,585, DesJarlais 95,305,
+Anders 2,833, Faircloth 1,853 (matches the certified district result).

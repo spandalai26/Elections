@@ -1,0 +1,21 @@
+# Elections
+
+Data journalism, interactive maps, and analysis of U.S. elections.
+
+Live site (GitHub Pages): https://spandalai26.github.io/Elections/
+
+## Projects
+
+| Project | Live Page | Description |
+|---|---|---|
+| [`2026-closest-house-races`](2026-closest-house-races/) | [View story](https://spandalai26.github.io/Elections/2026-closest-house-races/) | Interactive scroll story mapping the five closest U.S. House races of the November 3, 2026 midterms (MN-1, NC-3, NC-5, TN-4, FL-27) using 2026 Census 120th Congress boundaries and county-level results. |
+
+## Previewing locally
+
+From any project subfolder (for example, `2026-closest-house-races`):
+
+```powershell
+python -I 2026-closest-house-races\scripts\preview.py
+```
+
+Then open `http://127.0.0.1:8000` in your browser.

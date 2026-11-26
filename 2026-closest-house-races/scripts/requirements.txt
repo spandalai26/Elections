@@ -1,0 +1,2 @@
+pyshp>=3.0
+shapely>=2.1

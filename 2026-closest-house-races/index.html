@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closest House Races of 2026</title>
+<meta name="description" content="An interactive scroll story about the five closest U.S. House races of the November 3, 2026 midterms (MN-1, NC-3, NC-5, TN-4, FL-27).">
+<style>
+:root {
+  --color-bg: #faf9f6;
+  --color-fg: #1b1a17;
+  --color-fg-muted: #5c5952;
+  --color-border-line: #ddd9cf;
+  --color-bad: #b42318;
+  --cds-surface-popover: #ffffff;
+  --cds-border: #d4d0c5;
+  --cds-shadow-popover: 0 6px 20px rgba(0, 0, 0, .12);
+  --cds-text-secondary: #5c5952;
+  --cds-radius: 8px;
+  --cds-gap-xs: 6px;
+  --cds-gap-sm: 12px;
+  --cds-gap-md: 18px;
+  --cds-gap-lg: 24px;
+  --cds-gap-xl: 36px;
+  --cds-pad-sm: 8px;
+  --cds-pad-md: 14px;
+  --cds-pad-lg: 22px;
+  --cds-font-size-caption: 0.8125rem;
+  --cds-font-size-body: 0.9375rem;
+  --cds-font-size-heading: 1.25rem;
+  --cds-font-size-title: 1.75rem;
+  --cds-font-weight-medium: 600;
+  --font-anthropic-serif: Georgia, 'Times New Roman', serif;
+  --font-anthropic-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #171614;
+    --color-fg: #f3f1eb;
+    --color-fg-muted: #a9a499;
+    --color-border-line: #33302b;
+    --color-bad: #f97066;
+    --cds-surface-popover: #22201d;
+    --cds-border: #3c3832;
+    --cds-text-secondary: #b7b2a8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 20px clamp(16px, 4vw, 48px) 64px;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-anthropic-sans);
+  font-size: var(--cds-font-size-body);
+}
+.site-nav { max-width: 1120px; margin: 0 auto 8px; font-size: var(--cds-font-size-caption); }
+.site-nav a { color: var(--color-fg-muted); text-decoration: none; }
+.site-nav a:hover, .site-nav a:focus-visible { color: var(--color-fg); text-decoration: underline; }
+.cs { margin-inline: auto; }
+.dash-skeleton { background: color-mix(in srgb, var(--color-fg) 6%, var(--color-bg)); }
+.boot-err { max-width: 42rem; margin: 48px auto; color: var(--color-bad); }
+@media print { .site-nav { display: none; } }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="Site navigation"><a href="../">&larr; All Election Projects</a></nav>
+<main id="app"></main>
+<script>
+(() => {
+  const loaders = new Map();
+  const calcs = new Map();
+  const drawers = new Map();
+  const store = new Map();
+
+  window.dash = {
+    loader(id, def) { loaders.set(id, def); },
+    calc(id, def) { calcs.set(id, def); },
+    draw(name, def) { drawers.set(name, def); },
+    data(id) { return store.get(id) || { status: 'loading', data: null }; }
+  };
+
+  const fetchJson = async (url) => {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`${url} (${res.status})`);
+    return res.json();
+  };
+  const fetchCsv = async (url) => {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`${url} (${res.status})`);
+    return d3.csvParse(await res.text());
+  };
+
+  async function boot() {
+    const app = document.getElementById('app');
+    if (typeof d3 === 'undefined') {
+      app.innerHTML = '<p class="boot-err">Could not load D3 from CDN. Check your network connection and reload.</p>';
+      return;
+    }
+
+    const storyRes = await fetch('./story/index.html');
+    if (!storyRes.ok) {
+      app.innerHTML = '<p class="boot-err">Could not load story/index.html.</p>';
+      return;
+    }
+
+    const tpl = document.createElement('template');
+    tpl.innerHTML = await storyRes.text();
+    const scripts = [];
+    for (const node of Array.from(tpl.content.childNodes)) {
+      if (node.nodeType === 1 && node.tagName === 'META') continue;
+      if (node.nodeType === 1 && node.tagName === 'STYLE') {
+        document.head.appendChild(node);
+      } else if (node.nodeType === 1 && node.tagName === 'SCRIPT') {
+        scripts.push(node.textContent);
+      } else {
+        app.appendChild(node);
+      }
+    }
+    for (const code of scripts) {
+      const s = document.createElement('script');
+      s.textContent = code;
+      document.body.appendChild(s);
+    }
+
+    const sources = [
+      ['districts', () => fetchJson('./data/districts.geo.json')],
+      ['basemap', () => fetchJson('./data/basemap.geo.json')],
+      ['places', () => fetchCsv('./data/places.csv')],
+      ['races', () => fetchCsv('./data/races.csv')],
+      ['county_results', () => fetchJson('./data/county_results.json').then((j) => j.rows)]
+    ];
+
+    await Promise.all(sources.map(async ([id, load]) => {
+      try {
+        const raw = await load();
+        const fn = loaders.get(id)?.fn;
+        store.set(id, { status: 'ok', data: fn ? fn({ answer: raw }) : raw });
+      } catch (err) {
+        console.error('Failed to load source:', id, err);
+        store.set(id, { status: 'error', data: null });
+      }
+    }));
+
+    for (const [id, def] of calcs.entries()) {
+      try {
+        const inputs = def.inputs.map((name) => {
+          const entry = store.get(name);
+          if (!entry || entry.status !== 'ok') throw new Error(`missing input ${name}`);
+          return entry.data;
+        });
+        store.set(id, { status: 'ok', data: def.fn(...inputs) });
+      } catch (err) {
+        console.error('Failed to compute calc:', id, err);
+        store.set(id, { status: 'error', data: null });
+      }
+    }
+
+    document.querySelectorAll('[data-draw]').forEach((el) => {
+      const def = drawers.get(el.dataset.draw);
+      if (!def) return;
+      if (typeof def === 'function') {
+        def(el);
+      } else {
+        const made = def.mount ? def.mount(el) : {};
+        if (def.update) def.update(el, made);
+      }
+    });
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    boot().catch((err) => {
+      console.error(err);
+      const app = document.getElementById('app');
+      if (app) app.innerHTML = '<p class="boot-err">Failed to initialize the story.</p>';
+    });
+  });
+})();
+</script>
+</body>
+</html>

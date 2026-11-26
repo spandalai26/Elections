@@ -1,0 +1,771 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+/* Scroll story: chapters on the left, one sticky map on the right that flies to each district.
+   Narrow screens and print drop the sticky map and give every chapter its own map. */
+.cs {
+  --dem: #3b6dd6;
+  --rep: #d2443a;
+  --cs-land: color-mix(in srgb, var(--color-fg) 6%, var(--color-bg));
+  display: flex; flex-direction: column; gap: var(--cds-gap-xl);
+  max-width: 1120px;
+}
+.cs-hero { max-width: 46rem; padding-block: var(--cds-pad-lg) 0; }
+.cs-eyebrow, .cs-kicker { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); letter-spacing: .07em; text-transform: uppercase; margin: 0; }
+.cs-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: calc(var(--cds-font-size-title) * 1.5); line-height: 1.1; margin: var(--cds-gap-xs) 0 var(--cds-gap-md); text-wrap: balance; }
+.cs-dek { font-size: var(--cds-font-size-heading); line-height: 1.5; margin: 0; max-width: 42rem; }
+.cs-dek b, .cs-step p b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+
+.cs-story { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--cds-gap-xl); }
+.cs-steps { min-width: 0; display: flex; flex-direction: column; }
+.cs-step { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; gap: var(--cds-gap-sm); padding-block: var(--cds-pad-lg); transition: opacity .35s ease; }
+.cs-step:first-of-type { min-height: 60vh; justify-content: flex-start; }
+.cs-step:last-of-type { min-height: 70vh; }
+.cs-steps.is-live .cs-step:not(.is-active) { opacity: .4; }
+.cs-step p { margin: 0; line-height: 1.6; max-width: 34rem; }
+.cs-h { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; line-height: 1.3; }
+.cs-big { margin: 0; display: flex; align-items: baseline; gap: .4rem; flex-wrap: wrap; }
+.cs-big .cs-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: calc(var(--cds-font-size-title) * 1.6); line-height: 1; font-variant-numeric: tabular-nums; }
+.cs-big .cs-unit { color: var(--color-fg-muted); }
+.cs-tally { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-lg); margin: 0; padding: 0; list-style: none; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.cs-tally li { display: flex; align-items: center; gap: 6px; }
+.cs-tally b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.cs-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.cs-sw.D { background: var(--dem); }
+.cs-sw.R { background: var(--rep); }
+
+.cs-stage { min-width: 0; }
+.cs-stage-in { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); height: min(82vh, 720px); display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+.cs-map { position: relative; flex: 1; min-height: 0; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; }
+.cs-map svg, .cs-mini-frame svg { display: block; width: 100%; height: 100%; }
+.cs-credit { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+.cs-mini { display: none; flex-direction: column; gap: var(--cds-gap-xs); max-width: 100%; margin-top: var(--cds-gap-sm); break-inside: avoid; }
+.cs-mini.dash-skeleton { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); aspect-ratio: 16 / 10; }
+.cs-mini-frame { position: relative; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; aspect-ratio: 16 / 10; }
+.cs-mini-credit { display: none; margin-top: var(--cds-gap-sm); }
+
+.cs-cap { position: absolute; left: var(--cds-pad-md); top: var(--cds-pad-sm); right: var(--cds-pad-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); pointer-events: none; }
+.cs-cap strong { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.cs-msg { fill: var(--color-bad); font-size: var(--cds-font-size-body); font-family: var(--font-anthropic-sans); }
+.cs-state, .cs-county { fill: var(--cs-land); stroke: var(--color-border-line); vector-effect: non-scaling-stroke; }
+.cs-state { stroke-width: .8; }
+.cs-county { stroke-width: .7; }
+.cs-district { fill-opacity: .16; stroke-opacity: .6; stroke-width: 1.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.cs-district.is-on { fill-opacity: .34; stroke-opacity: 1; stroke-width: 2.4; }
+.cs-district:focus-visible { outline: none; stroke: var(--color-fg); stroke-width: 2.6; stroke-opacity: 1; }
+.cs-place { fill: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); paint-order: stroke; stroke: var(--color-bg); stroke-width: 3px; stroke-linejoin: round; }
+.cs-dot { fill: var(--color-fg); }
+.cs-mark circle { stroke: var(--color-bg); stroke-width: 2; }
+.cs-mark-n { fill: #fff; font-family: var(--font-anthropic-sans); font-size: 12px; font-weight: var(--cds-font-weight-medium); }
+.cs-mark .cs-place { font-weight: var(--cds-font-weight-medium); }
+.cs-cdot { stroke: var(--color-bg); stroke-width: 1.2; }
+.cs-cdot.is-on, .cs-cdot:focus-visible { outline: none; stroke: var(--color-fg); stroke-width: 2.2; }
+.cs-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--cds-gap-md); margin: 0; padding: 0; list-style: none; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.cs-key li { display: flex; align-items: center; gap: 6px; }
+.cs-key svg { width: auto; height: 14px; display: block; overflow: visible; }
+.cs-key-d { fill: var(--dem); }
+.cs-key-r { fill: var(--rep); }
+.cs-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); width: max-content; max-width: 230px; line-height: 1.45; z-index: 2; }
+.cs-tip strong { display: block; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
+.cs-tip span { display: block; color: var(--cds-text-secondary); }
+
+.cs-notes { color: var(--color-fg-muted); max-width: 46rem; line-height: 1.55; border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-lg); }
+.cs-notes h2 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); color: var(--color-fg); margin: 0 0 var(--cds-gap-xs); }
+.cs-notes p { margin: 0 0 var(--cds-gap-sm); }
+.cs-notes ul { margin: 0 0 var(--cds-gap-sm); padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
+.cs-notes a { color: inherit; }
+
+@media (max-width: 760px) {
+  .cs-story { grid-template-columns: minmax(0, 1fr); }
+  .cs-stage { display: none; }
+  .cs-mini { display: flex; }
+  .cs-mini-credit { display: block; }
+  .cs-step, .cs-step:first-of-type, .cs-step:last-of-type { min-height: 0; padding-block: var(--cds-pad-md); }
+  .cs-steps.is-live .cs-step:not(.is-active) { opacity: 1; }
+}
+@media print {
+  .cs-story { grid-template-columns: minmax(0, 1fr); }
+  .cs-stage { display: none; }
+  .cs-mini { display: flex; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .cs-mini-credit { display: block; }
+  .cs-sw { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .cs-step, .cs-step:first-of-type, .cs-step:last-of-type { min-height: 0; break-before: page; }
+  .cs-steps.is-live .cs-step:not(.is-active) { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .cs-step { transition: none; } }
+</style>
+
+<div class="cs">
+  <header class="cs-hero" id="top">
+    <p class="cs-eyebrow">U.S. House · Midterms of November 3, 2026</p>
+    <h1 class="cs-title">Closest House Races of 2026</h1>
+    <p class="cs-dek">In five districts, the winner's lead was <b data-draw="n" data-source="totals" data-field="max_margin" data-row="0" data-fmt="pts">—</b> percentage points or less. Across all five, <b data-draw="n" data-source="totals" data-field="total_margin" data-row="0" data-fmt="int">—</b> votes separated the winners from the runners-up, and <b data-draw="n" data-source="totals" data-field="flips" data-row="0" data-fmt="int">—</b> of the five seats changed party.</p>
+  </header>
+
+  <div class="cs-story">
+    <div class="cs-steps">
+      <section class="cs-step" id="overview" data-step="overview">
+        <p class="cs-kicker">The map</p>
+        <h2 class="cs-h">Five districts, each decided by a few hundred votes</h2>
+        <p>Two of the five are in North Carolina. The others are in southern Minnesota, Middle Tennessee and Miami. North Carolina, Tennessee and Florida all redrew their congressional maps in the middle of the decade, in 2025 or 2026, though not every district on those maps changed.</p>
+        <p>Inside each district, the vote splits sharply by place. In the close-ups, each circle is one county, or the part of a county inside the district, sized by how many people voted there.</p>
+        <p>Scroll to count down from the fifth-closest race to the closest, which is still being recounted.</p>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="overview" data-source="districts basemap places races county_results"></div>
+      </section>
+
+      <section class="cs-step" id="fl-27" data-step="FL-27">
+        <p class="cs-kicker">No. 5 · Florida's 27th District</p>
+        <p class="cs-big"><span class="cs-num" data-draw="n" data-source="races" data-field="vote_margin" data-where="district=FL-27" data-fmt="int">—</span><span class="cs-unit">votes</span></p>
+        <h2 class="cs-h">Salazar holds Miami for Republicans</h2>
+        <p>Rep. María Elvira Salazar kept her seat over Democrat Eliott Rodriguez, <b data-draw="n" data-source="races" data-field="winner_pct" data-where="district=FL-27" data-fmt="pct">—</b> to <b data-draw="n" data-source="races" data-field="runner_up_pct" data-where="district=FL-27" data-fmt="pct">—</b>. It is the only one of the five seats that did not change party.</p>
+        <p>The margin was close enough for a recount under Florida law, and Miami-Dade certified the result on November 13. Florida redrew its congressional map in April 2026, but left the lines of this district nearly as they were.</p>
+        <p>The whole district sits inside Miami-Dade County, so a county view shows nothing here. Miami-Dade's results site has not published this race's precinct results since the recount, so this map has no breakdown yet.</p>
+        <ul class="cs-tally" data-draw="tally" data-source="races" data-district="FL-27"></ul>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="FL-27" data-source="districts basemap places races county_results"></div>
+      </section>
+
+      <section class="cs-step" id="tn-4" data-step="TN-4">
+        <p class="cs-kicker">No. 4 · Tennessee's 4th District</p>
+        <p class="cs-big"><span class="cs-num" data-draw="n" data-source="races" data-field="vote_margin" data-where="district=TN-4" data-fmt="int">—</span><span class="cs-unit">votes</span></p>
+        <h2 class="cs-h">Broderick unseats DesJarlais on a brand-new map</h2>
+        <p>Democrat Victoria Broderick beat Rep. Scott DesJarlais, <b data-draw="n" data-source="races" data-field="winner_pct" data-where="district=TN-4" data-fmt="pct">—</b> to <b data-draw="n" data-source="races" data-field="runner_up_pct" data-where="district=TN-4" data-fmt="pct">—</b>. DesJarlais conceded on November 16, after provisional ballots were counted.</p>
+        <p>Tennessee's legislature drew a new map in May 2026 that was meant to favor Republicans in all nine districts. The new 4th runs from Murfreesboro and the Cumberland Plateau up into part of Nashville.</p>
+        <p>Broderick carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=TN-4" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=TN-4" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=TN-4">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=TN-4" data-fmt="pct0">—</b> of the vote.</p>
+        <ul class="cs-tally" data-draw="tally" data-source="races" data-district="TN-4"></ul>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="TN-4" data-source="districts basemap places races county_results"></div>
+      </section>
+
+      <section class="cs-step" id="nc-5" data-step="NC-5">
+        <p class="cs-kicker">No. 3 · North Carolina's 5th District</p>
+        <p class="cs-big"><span class="cs-num" data-draw="n" data-source="races" data-field="vote_margin" data-where="district=NC-5" data-fmt="int">—</span><span class="cs-unit">votes</span></p>
+        <h2 class="cs-h">Foxx loses the mountain seat she held for two decades</h2>
+        <p>Democrat Chuck Hubbard defeated Rep. Virginia Foxx, who first won the seat in 2004, <b data-draw="n" data-source="races" data-field="winner_pct" data-where="district=NC-5" data-fmt="pct">—</b> to <b data-draw="n" data-source="races" data-field="runner_up_pct" data-where="district=NC-5" data-fmt="pct">—</b>. The race was called on November 22.</p>
+        <p>Libertarian Robert Luffman drew <b data-draw="n" data-source="races" data-field="other_pct" data-where="district=NC-5" data-fmt="pct">—</b> of the vote, many times the gap between the top two.</p>
+        <p>Hubbard carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-5" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-5" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-5">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-5" data-fmt="pct0">—</b> of the vote.</p>
+        <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-5"></ul>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-5" data-source="districts basemap places races county_results"></div>
+      </section>
+
+      <section class="cs-step" id="nc-3" data-step="NC-3">
+        <p class="cs-kicker">No. 2 · North Carolina's 3rd District</p>
+        <p class="cs-big"><span class="cs-num" data-draw="n" data-source="races" data-field="vote_margin" data-where="district=NC-3" data-fmt="int">—</span><span class="cs-unit">votes</span></p>
+        <h2 class="cs-h">A redrawn district flips by the fewest votes of the five</h2>
+        <p>Democrat Raymond Smith Jr. beat Rep. Greg Murphy, <b data-draw="n" data-source="races" data-field="winner_pct" data-where="district=NC-3" data-fmt="pct">—</b> to <b data-draw="n" data-source="races" data-field="runner_up_pct" data-where="district=NC-3" data-fmt="pct">—</b>. The race was called on November 17.</p>
+        <p>North Carolina redrew this district in October 2025. It gave its coastal counties, from Craven out to Dare, to the 1st District, and took in Greene, Lenoir, Wayne and Wilson counties inland.</p>
+        <p>Smith carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-3" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-3" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-3">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-3" data-fmt="pct0">—</b> of the vote.</p>
+        <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-3"></ul>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-3" data-source="districts basemap places races county_results"></div>
+      </section>
+
+      <section class="cs-step" id="mn-1" data-step="MN-1">
+        <p class="cs-kicker">No. 1 · Minnesota's 1st District</p>
+        <p class="cs-big"><span class="cs-num" data-draw="n" data-source="races" data-field="vote_margin" data-where="district=MN-1" data-fmt="int">—</span><span class="cs-unit">votes out of <span data-draw="n" data-source="races" data-field="total_votes" data-where="district=MN-1" data-fmt="int">—</span></span></p>
+        <h2 class="cs-h">The closest race of 2026 is not over</h2>
+        <p>Jake Johnson of the DFL, Minnesota's Democratic party, leads Rep. Brad Finstad, <b data-draw="n" data-source="races" data-field="winner_pct" data-where="district=MN-1" data-fmt="pct">—</b> to <b data-draw="n" data-source="races" data-field="runner_up_pct" data-where="district=MN-1" data-fmt="pct">—</b>. The state canvassing board certified Johnson as the winner on November 19.</p>
+        <p>Finstad asked for a recount, which begins November 30. Recounts rarely change who wins. The last one in Minnesota that did was the 2008 U.S. Senate race.</p>
+        <p>Johnson carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=MN-1" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=MN-1" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=MN-1">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=MN-1" data-fmt="pct0">—</b> of the vote.</p>
+        <ul class="cs-tally" data-draw="tally" data-source="races" data-district="MN-1"></ul>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="MN-1" data-source="districts basemap places races county_results"></div>
+      </section>
+
+      <section class="cs-step" id="whats-next" data-step="overview-end">
+        <p class="cs-kicker">What comes next</p>
+        <h2 class="cs-h">One recount, then the new House</h2>
+        <p>The Minnesota recount decides the last of the five. Elsewhere, Louisiana's 5th and 6th districts go to runoffs on December 12. Every other House seat has been called, and Democrats will hold the majority when the new Congress meets in January.</p>
+      </section>
+      <p class="cs-credit cs-mini-credit">District lines: U.S. Census Bureau, 2026 TIGER/Line (120th Congress). County results: Minnesota, North Carolina and Tennessee election offices.</p>
+    </div>
+
+    <div class="cs-stage">
+      <div class="cs-stage-in">
+        <div class="cs-map dash-skeleton" id="story-map" data-draw="stage" data-source="districts basemap places races county_results"></div>
+        <ul class="cs-key" id="map-key">
+          <li><svg viewBox="0 0 30 14" aria-hidden="true"><circle cx="4" cy="10" r="3" class="cs-key-d"></circle><circle cx="20" cy="7" r="7" class="cs-key-d"></circle></svg>County carried by the Democrat</li>
+          <li><svg viewBox="0 0 30 14" aria-hidden="true"><circle cx="4" cy="10" r="3" class="cs-key-r"></circle><circle cx="20" cy="7" r="7" class="cs-key-r"></circle></svg>by the Republican</li>
+          <li>Circle size shows votes cast. Stronger color means a wider margin.</li>
+        </ul>
+        <p class="cs-credit">District lines: U.S. Census Bureau, 2026 TIGER/Line (120th Congress). County results: Minnesota, North Carolina and Tennessee election offices.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="cs-notes" id="notes">
+    <h2>About these numbers</h2>
+    <p>Vote counts and shares are as reported on November 24, 2026. The five races are ranked by the winner's lead as a share of all votes cast, which is why MN-1 ranks first even though NC-3 and TN-4 were decided by fewer votes.</p>
+    <ul>
+      <li>District boundaries are the Census Bureau's 2026 files for the 120th Congress, the lines used in this election. They include North Carolina's October 2025 map and the Tennessee and Florida maps of spring 2026. Open water has been trimmed away, and the shapes are lightly simplified.</li>
+      <li>County circles add up each county's votes, or only the votes from the part of a county inside the district. Minnesota and North Carolina figures come from the states' precinct results files, and Tennessee's from the Secretary of State's county breakdown. North Carolina's file, dated November 14, gives Hubbard one more vote than the final count.</li>
+      <li>Results: <a href="https://www.callthemap.com/results/house/mn-01">Call the Map (MN-1)</a>, <a href="https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/">Minnesota Secretary of State</a>, <a href="https://99chambers.app/elections/2026-general/house">99chambers (NC-3, NC-5, FL-27)</a>, <a href="https://tnfirefly.com/results/november-2026-general/us-house-4">Tennessee Firefly (TN-4)</a> and the <a href="https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204">Tennessee Secretary of State (TN-4 by county)</a>.</li>
+      <li>Background: <a href="https://www.npr.org/2025/10/23/nx-s1-5582482/north-carolina-republicans-approve-trump-backed-congressional-maps">NPR on North Carolina's 2025 map</a>, <a href="https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/">Tennessee Lookout on TN-4</a>, <a href="https://www.wusf.org/politics-issues/2026-05-01/florida-redistricting-how-new-congressional-map-could-cost-democrats-seats/">WUSF on Florida's 2026 map</a> and <a href="https://www.fox9.com/news/mn-1st-congressional-district-race-results-certified-recount-lingers-nov-19-2026">FOX 9 on the MN-1 recount</a>.</li>
+    </ul>
+  </footer>
+</div>
+
+<script>
+(() => {
+// ----- data that the story reads -----
+dash.loader('districts', {
+  description: 'Turns the GeoJSON features into one row per district, keeping each shape in a geometry column.',
+  fn: ({ answer }) => (answer && answer.features ? answer.features : []).map((f) => ({ ...f.properties, geometry: f.geometry }))
+});
+dash.loader('basemap', {
+  description: 'Turns the GeoJSON features into one row per state or county outline, keeping each shape in a geometry column.',
+  fn: ({ answer }) => (answer && answer.features ? answer.features : []).map((f) => ({ ...f.properties, geometry: f.geometry }))
+});
+
+dash.calc('totals', {
+  inputs: ['races'],
+  title: 'Totals across the five races',
+  description: 'Votes separating winners from runners-up added across the five races, seats that changed party, and the widest margin among them.',
+  fn: (races) => [{
+    total_margin: races.reduce((sum, r) => sum + Number(r.vote_margin || 0), 0),
+    flips: races.filter((r) => r.outcome === 'Flip').length,
+    max_margin: races.length ? Math.max(...races.map((r) => Number(r.margin_pts))) : null
+  }]
+});
+
+dash.calc('county_summary', {
+  inputs: ['county_results', 'races'],
+  title: 'Counties each winner carried',
+  description: 'For each district with county results: how many counties (or parts of counties) the winner carried, which ones, and what share of all the district\'s votes they cast.',
+  fn: (counties, races) => races.map((race) => {
+    const mine = counties.filter((c) => c.district === race.district);
+    if (!mine.length) return null;
+    const ours = race.winner_party === 'D' ? 'dem_votes' : 'rep_votes';
+    const theirs = race.winner_party === 'D' ? 'rep_votes' : 'dem_votes';
+    const won = mine.filter((c) => Number(c[ours]) > Number(c[theirs]));
+    const total = mine.reduce((sum, c) => sum + Number(c.total_votes), 0);
+    const wonTotal = won.reduce((sum, c) => sum + Number(c.total_votes), 0);
+    const names = won.map((c) => c.county);
+    return {
+      district: race.district,
+      counties: mine.length,
+      winner_counties: won.length,
+      winner_county_names: names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : (names[0] || 'none'),
+      winner_counties_share: total ? (100 * wonTotal) / total : null
+    };
+  }).filter(Boolean)
+});
+
+// Every number in the text: <b data-draw="n" data-source data-field data-where|data-row data-fmt>
+(function () {
+  const fmt = {
+    int: d3.format(','),
+    pct: (v) => d3.format('.1f')(v) + '%',
+    pts: d3.format('.1f'),
+    pct0: (v) => d3.format('.0f')(v) + '%'
+  };
+  dash.draw('n', (el) => {
+    const src = el.dataset.source, field = el.dataset.field;
+    const res = dash.data(src);
+    let row = null;
+    if (res.status === 'ok' && Array.isArray(res.data)) {
+      if (el.dataset.where) {
+        const [k, v] = el.dataset.where.split('=').map(decodeURIComponent);
+        row = res.data.find((r) => String(r[k]) === v) || null;
+      } else {
+        row = res.data[Number(el.dataset.row || 0)] || null;
+      }
+    }
+    const v = row ? row[field] : null;
+    const f = fmt[el.dataset.fmt];
+    el.textContent = v == null || v === '' ? '—' : (f ? f(Number(v)) : String(v));
+  });
+
+  // Candidate tally per chapter: binds names, party swatches and votes together from races.csv
+  const shortName = (name) => {
+    const parts = String(name || '').trim().replace(/,?\s+(?:Jr\.?|Sr\.?|II|III|IV)$/i, '').split(/\s+/);
+    return parts[parts.length - 1] || '';
+  };
+  dash.draw('tally', (el) => {
+    const res = dash.data(el.dataset.source || 'races');
+    if (res.status !== 'ok' || !Array.isArray(res.data)) return;
+    const race = res.data.find((r) => String(r.district) === el.dataset.district);
+    if (!race) return;
+    const items = [
+      { name: shortName(race.winner), party: race.winner_party, votes: race.winner_votes },
+      { name: shortName(race.runner_up), party: race.runner_up_party, votes: race.runner_up_votes }
+    ];
+    el.replaceChildren(...items.map(({ name, party, votes }) => {
+      const li = document.createElement('li');
+      const sw = document.createElement('span');
+      sw.className = 'cs-sw' + (party === 'D' || party === 'R' ? ' ' + party : '');
+      const b = document.createElement('b');
+      b.textContent = votes == null || votes === '' ? '—' : fmt.int(Number(votes));
+      li.append(sw, document.createTextNode(name), b);
+      return li;
+    }));
+  });
+})();
+
+// ----- shared map helpers -----
+const cs = {};
+
+cs.color = (race) => (race && race.winner_party === 'D' ? 'var(--dem)' : 'var(--rep)');
+
+cs.isPending = (race) => {
+  if (!race) return false;
+  if (race.recount_pending != null && race.recount_pending !== '') {
+    return /^(yes|true|1)$/i.test(String(race.recount_pending).trim());
+  }
+  const s = String(race.status || '');
+  return /\brecount\b/i.test(s) && !/\bafter\b.*\brecount\b/i.test(s);
+};
+
+cs.motionOK = () => !window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Reads the four core sources (plus optional county results) and builds features, one projection and one path for every map.
+cs.geo = function () {
+  const coreIds = ['districts', 'basemap', 'places', 'races'];
+  const core = coreIds.map((id) => dash.data(id));
+  const c = dash.data('county_results');
+  const ds = [...core, c];
+  if (ds.some((x) => x.status === 'loading')) return { status: 'loading' };
+  const coreSt = core.map((x) => x.status);
+  if (coreSt.some((s) => s !== 'ok')) return { status: coreSt.includes('error') ? 'error' : 'waiting' };
+  const cData = c.status === 'ok' && Array.isArray(c.data) ? c.data : null;
+  const cacheKey = [...core.map((x) => x.data), cData];
+  if (cs._cache && cacheKey.every((v, i) => v === cs._cache.src[i])) return cs._cache.geo;
+  const parse = (g) => {
+    if (typeof g !== 'string') return g;
+    try { return JSON.parse(g); } catch { return null; }
+  };
+  const feat = (row) => ({ type: 'Feature', properties: row, geometry: parse(row.geometry) });
+  const [d, b, p, r] = core;
+  const states = b.data.filter((x) => x.layer === 'state').map(feat).filter((x) => x.geometry);
+  const counties = b.data.filter((x) => x.layer === 'county').map(feat).filter((x) => x.geometry);
+  const districts = d.data.map(feat).filter((x) => x.geometry);
+  if (!states.length || !districts.length) return { status: 'error' };
+  const races = new Map(r.data.map((x) => [x.district, x]));
+  const projection = d3.geoAlbersUsa().fitExtent([[0, 0], [1000, 620]], { type: 'FeatureCollection', features: states });
+  const path = d3.geoPath(projection);
+  const places = p.data
+    .map((x) => ({ ...x, xy: projection([Number(x.lon), Number(x.lat)]) }))
+    .filter((x) => x.xy);
+  const countyPts = (cData || [])
+    .map((x) => ({
+      district: x.district,
+      county: x.county,
+      whole: x.whole_county === 'yes',
+      dem: Number(x.dem_votes),
+      rep: Number(x.rep_votes),
+      other: Number(x.other_votes),
+      total: Number(x.total_votes),
+      xy: projection([Number(x.lon), Number(x.lat)])
+    }))
+    .filter((x) => x.xy);
+  const geo = { status: 'ok', states, counties, districts, races, projection, path, places, countyPts };
+  cs._cache = { src: cacheKey, geo };
+  return geo;
+};
+
+// The view for a step: scale and offset that fit the nation or one district into W x H.
+cs.view = function (geo, step, W, H) {
+  const f = geo.districts.find((x) => x.properties.district === step);
+  const target = f || { type: 'FeatureCollection', features: geo.states };
+  const [[x0, y0], [x1, y1]] = geo.path.bounds(target);
+  const pad = f ? 0.24 : 0.05;
+  const dx = Math.max(1e-6, x1 - x0), dy = Math.max(1e-6, y1 - y0);
+  const k = Math.min(W / (dx * (1 + 2 * pad)), H / (dy * (1 + 2 * pad)));
+  return { step, zoomed: !!f, k, tx: W / 2 - (k * (x0 + x1)) / 2, ty: H / 2 - (k * (y0 + y1)) / 2 };
+};
+
+cs.drawBase = function (g, geo) {
+  g.append('g').attr('class', 'cs-states')
+    .selectAll('path').data(geo.states).join('path').attr('class', 'cs-state').attr('d', geo.path);
+  g.append('g').attr('class', 'cs-counties')
+    .selectAll('path').data(geo.counties).join('path').attr('class', 'cs-county').attr('d', geo.path);
+  return g.append('g').attr('class', 'cs-districts')
+    .selectAll('path').data(geo.districts).join('path')
+    .attr('class', 'cs-district')
+    .attr('d', geo.path)
+    .style('fill', (d) => cs.color(geo.races.get(d.properties.district)))
+    .style('stroke', (d) => cs.color(geo.races.get(d.properties.district)));
+};
+
+// Labels are drawn in screen space so they stay the same size at any zoom.
+cs.drawLabels = function (layer, geo, v, W, H, handlers, topPad) {
+  layer.selectAll('*').remove();
+  const toS = ([x, y]) => [v.tx + v.k * x, v.ty + v.k * y];
+  const minY = Math.max(30, topPad || 36);
+  const textWidth = (node, fallback) => {
+    let w = 0;
+    try { w = node.node().getComputedTextLength(); } catch {}
+    return w || fallback;
+  };
+  if (!v.zoomed) {
+    const marks = geo.districts.map((f) => ({
+      name: f.properties.district,
+      race: geo.races.get(f.properties.district),
+      xy: toS(geo.path.centroid(f))
+    }));
+    const m = layer.selectAll('g').data(marks).join('g')
+      .attr('class', 'cs-mark')
+      .attr('transform', (d) => `translate(${d.xy[0]},${d.xy[1]})`);
+    m.append('circle').attr('r', 11).style('fill', (d) => cs.color(d.race));
+    m.append('text').attr('class', 'cs-mark-n').attr('text-anchor', 'middle').attr('dy', '0.35em')
+      .text((d) => (d.race ? d.race.rank : ''));
+    // name each marker on whichever side is free of other markers and names
+    const taken = marks.map((d) => [d.xy[0] - 12, d.xy[1] - 12, d.xy[0] + 12, d.xy[1] + 12]);
+    const clash = (b) => taken.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+    m.each(function (d) {
+      const node = d3.select(this).append('text').attr('class', 'cs-place').attr('dy', '0.35em').text(d.name);
+      const w = textWidth(node, d.name.length * 7);
+      const [x, y] = d.xy;
+      const spots = [
+        { dx: 15, dy: 0, anchor: 'start', box: [x + 13, y - 8, x + 17 + w, y + 8] },
+        { dx: -15, dy: 0, anchor: 'end', box: [x - 17 - w, y - 8, x - 13, y + 8] },
+        { dx: 0, dy: -20, anchor: 'middle', box: [x - w / 2 - 2, y - 28, x + w / 2 + 2, y - 12] },
+        { dx: 0, dy: 20, anchor: 'middle', box: [x - w / 2 - 2, y + 12, x + w / 2 + 2, y + 28] }
+      ];
+      const spot = spots.find((s) => s.box[0] >= 0 && s.box[2] <= W && s.box[1] >= minY && s.box[3] <= H && !clash(s.box));
+      if (!spot) { node.remove(); return; }
+      taken.push(spot.box);
+      node.attr('x', spot.dx).attr('y', spot.dy).attr('text-anchor', spot.anchor);
+    });
+    return;
+  }
+  // county circles: area shows votes cast, color shows who carried it, strength shows the margin
+  const pts = geo.countyPts.filter((c) => c.district === v.step);
+  const dotBoxes = [];
+  if (pts.length) {
+    const rMax = Math.max(14, Math.min(34, Math.min(W, H) * 0.075));
+    const size = d3.scaleSqrt().domain([0, d3.max(pts, (c) => c.total) || 1]).range([0, rMax]);
+    const data = pts
+      .map((c) => ({ ...c, s: toS(c.xy), r: Math.max(3, size(c.total)) }))
+      .sort((a, b) => b.r - a.r);
+    const nFmt = d3.format(',');
+    const dots = layer.append('g').selectAll('circle').data(data).join('circle')
+      .attr('class', 'cs-cdot')
+      .attr('cx', (d) => d.s[0]).attr('cy', (d) => d.s[1]).attr('r', (d) => d.r)
+      .style('fill', (d) => (d.dem === d.rep ? 'var(--color-fg-muted)' : d.dem > d.rep ? 'var(--dem)' : 'var(--rep)'))
+      .style('fill-opacity', (d) => 0.4 + 0.55 * Math.min(1, Math.abs(d.dem - d.rep) / Math.max(1, d.total) / 0.5));
+    data.forEach((d) => {
+      const pad = Math.min(d.r, 10);
+      dotBoxes.push([d.s[0] - pad, d.s[1] - pad, d.s[0] + pad, d.s[1] + pad]);
+    });
+    if (handlers) {
+      dots
+        .attr('tabindex', 0)
+        .attr('role', 'button')
+        .attr('aria-label', (d) => `${d.county} County${d.whole ? '' : ' (part in district)'}: Democrat ${nFmt(d.dem)}, Republican ${nFmt(d.rep)}`)
+        .on('pointerenter pointermove pointerdown', (event, d) => handlers.enter(event, d, dots))
+        .on('focus', (event, d) => handlers.focus(d, dots))
+        .on('pointerleave blur', () => handlers.leave(dots));
+    }
+  }
+  const boxes = [];
+  const overlaps = (list, b) => list.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  const inBounds = (b) => b[0] >= 4 && b[2] <= W - 4 && b[1] >= minY && b[3] <= H - 4;
+  geo.places.forEach((p) => {
+    const [x, y] = toS(p.xy);
+    if (x < 8 || x > W - 8 || y < minY || y > H - 8) return;
+    const g = layer.append('g').attr('transform', `translate(${x},${y})`);
+    g.append('circle').attr('class', 'cs-dot').attr('r', 2.6);
+    const label = g.append('text').attr('class', 'cs-place').attr('dy', '0.35em').text(p.name);
+    const w = textWidth(label, p.name.length * 6.8) + 2;
+    const spots = [
+      { dx: 6, dy: 0, anchor: 'start', box: [x + 4, y - 8, x + 8 + w, y + 8] },
+      { dx: -6, dy: 0, anchor: 'end', box: [x - 8 - w, y - 8, x - 4, y + 8] },
+      { dx: 0, dy: -12, anchor: 'middle', box: [x - w / 2 - 2, y - 20, x + w / 2 + 2, y - 4] },
+      { dx: 0, dy: 12, anchor: 'middle', box: [x - w / 2 - 2, y + 4, x + w / 2 + 2, y + 20] }
+    ];
+    const valid = spots.filter((s) => inBounds(s.box) && !overlaps(boxes, s.box));
+    const spot = valid.find((s) => !overlaps(dotBoxes, s.box)) || valid[0];
+    if (!spot) { g.remove(); return; }
+    boxes.push(spot.box);
+    label.attr('x', spot.dx).attr('y', spot.dy).attr('text-anchor', spot.anchor);
+  });
+};
+
+cs.caption = function (cap, geo, step) {
+  cap.selectAll('*').remove();
+  const f = geo.districts.find((x) => x.properties.district === step);
+  if (!f) {
+    cap.append('strong').text('The five closest races');
+    cap.append('span').text(' · numbered by rank, closest first');
+    return;
+  }
+  const p = f.properties;
+  cap.append('strong').text(`${p.district} · ${p.state_name}`);
+  cap.append('span').text(` · 2026 lines · ${d3.format(',')(p.land_sq_mi)} square miles of land`);
+};
+
+cs.ariaFor = function (geo, step) {
+  const f = geo.districts.find((x) => x.properties.district === step);
+  return f
+    ? `Map of ${f.properties.district}, ${f.properties.state_name}, showing its 2026 boundary and nearby towns.`
+    : 'Map of the United States marking the five closest 2026 House races: ' + geo.districts.map((x) => x.properties.district).join(', ') + '.';
+};
+
+cs.fillTip = function (tip, race, name) {
+  tip.selectAll('*').remove();
+  tip.append('strong').text(name);
+  if (!race) return;
+  tip.append('span').text(`${race.winner} (${race.winner_party}) ${cs.isPending(race) ? 'leads' : 'won'}`);
+  tip.append('span').text(`over ${race.runner_up} (${race.runner_up_party})`);
+  tip.append('span').text(`by ${d3.format(',')(Number(race.vote_margin))} votes`);
+};
+
+cs.fillCountyTip = function (tip, c) {
+  const n = d3.format(',');
+  const lead = c.dem - c.rep;
+  tip.selectAll('*').remove();
+  tip.append('strong').text(`${c.county} County${c.whole ? '' : ' (part in district)'}`);
+  tip.append('span').text(`Democrat ${n(c.dem)} · Republican ${n(c.rep)}`);
+  if (c.other > 0) tip.append('span').text(`Others ${n(c.other)}`);
+  tip.append('span').text(lead === 0 ? 'Tied' : `${lead > 0 ? 'Democrat' : 'Republican'} by ${n(Math.abs(lead))} votes (${d3.format('.1f')((100 * Math.abs(lead)) / Math.max(1, c.total))} pts)`);
+};
+// ----- the sticky map that follows the chapters -----
+dash.draw('stage', {
+  mount(el) {
+    const svg = d3.select(el).append('svg');
+    const cap = d3.select(el).append('div').attr('class', 'cs-cap');
+    const tip = d3.select(el).append('div').attr('class', 'cs-tip').attr('hidden', '');
+    const made = { svg, cap, tip, step: 'overview', go: null, size: [0, 0], redraw: null };
+    const stepsBox = document.querySelector('.cs-steps');
+    if (stepsBox) stepsBox.classList.add('is-live');
+    const steps = Array.from(document.querySelectorAll('.cs-step[data-step]'));
+    made.io = new IntersectionObserver((entries) => {
+      const visible = entries.filter((e) => e.isIntersecting);
+      if (!visible.length) return;
+      const mid = window.innerHeight / 2;
+      visible.sort((a, b) => {
+        const da = Math.abs((a.boundingClientRect.top + a.boundingClientRect.bottom) / 2 - mid);
+        const db = Math.abs((b.boundingClientRect.top + b.boundingClientRect.bottom) / 2 - mid);
+        return da - db;
+      });
+      const hit = visible[0].target;
+      steps.forEach((s) => s.classList.toggle('is-active', s === hit));
+      const step = hit.dataset.step === 'overview-end' ? 'overview' : hit.dataset.step;
+      made.step = step;
+      if (made.go) made.go(step, true);
+    }, { root: null, rootMargin: '-35% 0px -45% 0px' });
+    steps.forEach((s) => made.io.observe(s));
+    if (steps[0]) steps[0].classList.add('is-active');
+    if (typeof ResizeObserver !== 'undefined') {
+      made.ro = new ResizeObserver(() => {
+        if (el.clientWidth && el.clientHeight && (el.clientWidth !== made.size[0] || el.clientHeight !== made.size[1])) {
+          if (made.redraw) made.redraw();
+        }
+      });
+      made.ro.observe(el);
+    }
+    return made;
+  },
+  update(el, made) {
+    made.redraw = () => {
+      const geo = cs.geo();
+      if (geo.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      const { svg, cap, tip } = made;
+      svg.selectAll('*').remove();
+      tip.attr('hidden', '');
+      const W = el.clientWidth, H = el.clientHeight;
+      if (!W || !H) return;
+      made.size = [W, H];
+      if (geo.status !== 'ok') {
+        cap.selectAll('*').remove();
+        svg.attr('viewBox', `0 0 ${W} 60`).attr('role', 'img').attr('aria-label', 'The map could not be loaded.');
+        svg.append('text').attr('class', 'cs-msg').attr('x', 16).attr('y', 36).text('The map could not be loaded.');
+        made.go = null;
+        return;
+      }
+      svg.attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img');
+      const zoom = svg.append('g');
+      const districts = cs.drawBase(zoom, geo);
+      const labels = svg.append('g');
+      let shown = null;
+      let current = null;
+
+      const placeTipAt = (px, py) => {
+        tip.attr('hidden', null);
+        const node = tip.node();
+        let lx = px + 14;
+        if (lx + node.offsetWidth > W) lx = Math.max(0, px - node.offsetWidth - 14);
+        let ly = py - node.offsetHeight - 10;
+        if (ly < 0) ly = Math.min(H - node.offsetHeight, py + 16);
+        tip.style('left', lx + 'px').style('top', Math.max(0, ly) + 'px');
+      };
+      const placeTip = (event) => {
+        const [px, py] = d3.pointer(event, el);
+        placeTipAt(px, py);
+      };
+      const capPad = () => {
+        const h = cap.node() ? cap.node().offsetHeight : 0;
+        return h ? h + 18 : 36;
+      };
+      const countyTips = {
+        enter: (event, d, dots) => {
+          cs.fillCountyTip(tip, d);
+          placeTip(event);
+          dots.classed('is-on', (x) => x === d);
+        },
+        focus: (d, dots) => {
+          cs.fillCountyTip(tip, d);
+          placeTipAt(d.s[0], d.s[1]);
+          dots.classed('is-on', (x) => x === d);
+        },
+        leave: (dots) => {
+          tip.attr('hidden', '');
+          dots.classed('is-on', false);
+        }
+      };
+
+      const place = (v) => {
+        current = { k: v.k, tx: v.tx, ty: v.ty };
+        zoom.attr('transform', `translate(${v.tx},${v.ty}) scale(${v.k})`);
+      };
+      const layers = (v, dur) => {
+        const states = zoom.select('.cs-states').interrupt();
+        const counties = zoom.select('.cs-counties').interrupt();
+        if (dur > 0) {
+          states.transition().duration(dur).style('opacity', v.zoomed ? 0 : 1);
+          counties.transition().duration(dur).style('opacity', v.zoomed ? 1 : 0);
+        } else {
+          states.style('opacity', v.zoomed ? 0 : 1);
+          counties.style('opacity', v.zoomed ? 1 : 0);
+        }
+        districts.classed('is-on', (d) => d.properties.district === v.step);
+      };
+
+      made.go = (step, animate) => {
+        const v = cs.view(geo, step, W, H);
+        if (shown && shown.step === v.step && shown.k === v.k) return;
+        svg.attr('aria-label', cs.ariaFor(geo, step));
+        cs.caption(cap, geo, step);
+        tip.attr('hidden', '');
+        const from = current || shown;
+        shown = v;
+        labels.interrupt().style('opacity', 1).selectAll('*').remove();
+        if (!animate || !from || !cs.motionOK()) {
+          zoom.interrupt();
+          place(v);
+          layers(v, 0);
+          cs.drawLabels(labels, geo, v, W, H, countyTips, capPad());
+          return;
+        }
+        // fly between the live view and the target view
+        const asZoom = (s) => [(W / 2 - s.tx) / s.k, (H / 2 - s.ty) / s.k, W / s.k];
+        const i = d3.interpolateZoom(asZoom(from), asZoom(v));
+        const dur = Math.max(700, Math.min(1800, i.duration * 0.8));
+        layers(v, dur);
+        zoom.interrupt().transition().duration(dur).ease(d3.easeCubicInOut)
+          .attrTween('transform', () => (t) => {
+            const [cx, cy, w] = i(t);
+            const k = W / w;
+            const tx = W / 2 - cx * k;
+            const ty = H / 2 - cy * k;
+            current = { k, tx, ty };
+            return `translate(${tx},${ty}) scale(${k})`;
+          })
+          .on('end', () => {
+            current = { k: v.k, tx: v.tx, ty: v.ty };
+            cs.drawLabels(labels, geo, v, W, H, countyTips, capPad());
+            labels.style('opacity', 0).transition().duration(250).style('opacity', 1);
+          });
+      };
+
+      svg.on('keydown', (event) => {
+        if (event.key === 'Escape') {
+          tip.attr('hidden', '');
+          labels.selectAll('.cs-cdot').classed('is-on', false);
+        }
+      });
+
+      districts
+        .attr('tabindex', 0)
+        .attr('role', 'button')
+        .attr('aria-label', (d) => `${d.properties.district}, ${d.properties.state_name}`)
+        .on('pointerenter pointermove pointerdown', (event, d) => {
+          cs.fillTip(tip, geo.races.get(d.properties.district), d.properties.district);
+          placeTip(event);
+        })
+        .on('focus', (event, d) => {
+          cs.fillTip(tip, geo.races.get(d.properties.district), d.properties.district);
+          const v = current || shown;
+          if (v) {
+            const [cx, cy] = geo.path.centroid(d);
+            placeTipAt(Math.max(0, Math.min(W, v.tx + v.k * cx)), Math.max(0, Math.min(H, v.ty + v.k * cy)));
+          }
+        })
+        .on('pointerleave blur', () => tip.attr('hidden', ''));
+
+      made.go(made.step, false);
+    };
+    made.redraw();
+  },
+  unmount(el, made) {
+    if (made.io) made.io.disconnect();
+    if (made.ro) made.ro.disconnect();
+  }
+});
+
+// ----- one still map per chapter, for phones and print -----
+dash.draw('mini', {
+  mount(el) {
+    const made = { lastW: 0, lastHidden: true, lastGeo: null, render: null };
+    if (typeof ResizeObserver !== 'undefined') {
+      made.ro = new ResizeObserver(() => {
+        if (el.clientWidth && (made.lastHidden || el.clientWidth !== made.lastW)) {
+          if (made.render) made.render(false);
+        }
+      });
+      made.ro.observe(el);
+    }
+    made.onPrint = () => {
+      if (made.render) made.render(true);
+    };
+    window.addEventListener('beforeprint', made.onPrint);
+    return made;
+  },
+  update(el, made) {
+    made.render = (force) => {
+      const geo = cs.geo();
+      if (geo.status === 'loading') return;
+      const hidden = !el.clientWidth;
+      const W = el.clientWidth || 640;
+      if (!force && made.lastW === W && made.lastHidden === hidden && made.lastGeo === geo) return;
+      made.lastW = W;
+      made.lastHidden = hidden;
+      made.lastGeo = geo;
+      el.classList.remove('dash-skeleton');
+      el.replaceChildren();
+      const H = Math.round((W * 10) / 16);
+      const frame = d3.select(el).append('div').attr('class', 'cs-mini-frame');
+      const svg = frame.append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img');
+      if (geo.status !== 'ok') {
+        svg.attr('aria-label', 'The map could not be loaded.');
+        svg.append('text').attr('class', 'cs-msg').attr('x', 12).attr('y', 28).text('The map could not be loaded.');
+        return;
+      }
+      const step = el.dataset.step;
+      const cap = frame.append('div').attr('class', 'cs-cap');
+      cs.caption(cap, geo, step);
+      const v = cs.view(geo, step, W, H);
+      svg.attr('aria-label', cs.ariaFor(geo, step));
+      const zoom = svg.append('g').attr('transform', `translate(${v.tx},${v.ty}) scale(${v.k})`);
+      const districts = cs.drawBase(zoom, geo);
+      zoom.select('.cs-states').style('opacity', v.zoomed ? 0 : 1);
+      zoom.select('.cs-counties').style('opacity', v.zoomed ? 1 : 0);
+      districts.classed('is-on', (d) => d.properties.district === step);
+      const miniPad = cap.node() && cap.node().offsetHeight ? cap.node().offsetHeight + 18 : 36;
+      cs.drawLabels(svg.append('g'), geo, v, W, H, null, miniPad);
+      if (geo.countyPts.some((c) => c.district === step)) {
+        const srcKey = document.getElementById('map-key');
+        if (srcKey) {
+          const key = srcKey.cloneNode(true);
+          key.removeAttribute('id');
+          el.appendChild(key);
+        }
+      }
+    };
+    made.render(false);
+  },
+  unmount(el, made) {
+    if (made.ro) made.ro.disconnect();
+    if (made.onPrint) window.removeEventListener('beforeprint', made.onPrint);
+  }
+});
+})();
+</script>

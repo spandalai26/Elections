@@ -1,0 +1,20 @@
+# Virtual environments and Python bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Large re-downloadable raw datasets (keep hand-saved TN-4 & FL-27 recount PDF)
+*/data/raw/*
+!*/data/raw/tn_sos_tn4/
+*/data/raw/tn_sos_tn4/*
+!*/data/raw/tn_sos_tn4/TN04.csv
+!*/data/raw/tn_sos_tn4/SOURCE.txt
+!*/data/raw/miamidade_results_4087/
+*/data/raw/miamidade_results_4087/*
+!*/data/raw/miamidade_results_4087/fl27-recount-certificate.pdf
+
+# Temporary files and OS metadata
+*.tmp
+.DS_Store
+Thumbs.db
