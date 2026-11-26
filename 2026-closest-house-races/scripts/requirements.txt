@@ -1,2 +1,3 @@
 pyshp>=3.0
 shapely>=2.1
+pyproj>=3.6

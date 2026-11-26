@@ -27,7 +27,8 @@ $files = @(
     'https://www2.census.gov/geo/tiger/TIGER2026/CD/tl_2026_47_cd120.zip',  # Tennessee
     'https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip',
     'https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_20m.zip',
-    'https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip'
+    'https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip',
+    'https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_cd119_500k.zip'
 )
 
 foreach ($url in $files) {

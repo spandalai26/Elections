@@ -126,7 +126,9 @@ body {
 
     const sources = [
       ['districts', () => fetchJson('./data/districts.geo.json')],
+      ['districts_2024', () => fetchJson('./data/districts_2024.geo.json')],
       ['basemap', () => fetchJson('./data/basemap.geo.json')],
+      ['precincts', () => fetchJson('./data/precincts.geo.json')],
       ['places', () => fetchCsv('./data/places.csv')],
       ['races', () => fetchCsv('./data/races.csv')],
       ['county_results', () => fetchJson('./data/county_results.json').then((j) => j.rows)]

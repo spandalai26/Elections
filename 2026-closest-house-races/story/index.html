@@ -52,19 +52,42 @@
 .cs-county { stroke-width: .7; }
 .cs-district { fill-opacity: .16; stroke-opacity: .6; stroke-width: 1.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .cs-district.is-on { fill-opacity: .34; stroke-opacity: 1; stroke-width: 2.4; }
+.cs-district.is-on.is-hollow { fill-opacity: 0; stroke-width: 2.2; pointer-events: none; }
 .cs-district:focus-visible { outline: none; stroke: var(--color-fg); stroke-width: 2.6; stroke-opacity: 1; }
-.cs-place { fill: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); paint-order: stroke; stroke: var(--color-bg); stroke-width: 3px; stroke-linejoin: round; }
-.cs-dot { fill: var(--color-fg); }
+.cs-prev-district { fill: color-mix(in srgb, var(--color-fg) 7%, transparent); stroke: var(--color-fg-muted); stroke-width: 1.5; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; stroke-linejoin: round; pointer-events: none; }
+.cs-precinct { stroke: var(--color-bg); stroke-width: .45; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.cs-precinct.is-on, .cs-precinct:focus-visible { outline: none; stroke: var(--color-fg); stroke-width: 1.8; }
+.cs-place { fill: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); paint-order: stroke; stroke: var(--color-bg); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.cs-dot { fill: var(--color-fg); pointer-events: none; }
 .cs-mark circle { stroke: var(--color-bg); stroke-width: 2; }
 .cs-mark-n { fill: #fff; font-family: var(--font-anthropic-sans); font-size: 12px; font-weight: var(--cds-font-weight-medium); }
 .cs-mark .cs-place { font-weight: var(--cds-font-weight-medium); }
 .cs-cdot { stroke: var(--color-bg); stroke-width: 1.2; }
 .cs-cdot.is-on, .cs-cdot:focus-visible { outline: none; stroke: var(--color-fg); stroke-width: 2.2; }
+.cs-controls { position: absolute; left: var(--cds-pad-sm); bottom: var(--cds-pad-sm); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; z-index: 2; max-width: calc(100% - 128px); }
+.cs-seg { display: inline-flex; background: color-mix(in srgb, var(--color-bg) 90%, transparent); backdrop-filter: blur(4px); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 2px; gap: 2px; }
+.cs-btn { appearance: none; border: 0; background: transparent; color: var(--color-fg-muted); font: inherit; font-size: var(--cds-font-size-caption); line-height: 1.2; padding: 4px 10px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.cs-btn:hover { color: var(--color-fg); }
+.cs-btn:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 1px; }
+.cs-btn[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); font-weight: var(--cds-font-weight-medium); }
+.cs-pill { border: 1px solid var(--color-border-line); background: color-mix(in srgb, var(--color-bg) 90%, transparent); backdrop-filter: blur(4px); }
+.cs-pill[aria-pressed="true"] { border-color: var(--color-fg); }
+.cs-dash-sw { width: 14px; height: 0; border-top: 2px dashed currentColor; display: inline-block; }
+.cs-hud-right { position: absolute; right: var(--cds-pad-sm); bottom: var(--cds-pad-sm); display: flex; flex-direction: column; align-items: flex-end; gap: 6px; pointer-events: none; z-index: 1; }
+.cs-inset { width: 96px; height: 74px; background: color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter: blur(3px); border: 1px solid var(--color-border-line); border-radius: calc(var(--cds-radius) - 2px); overflow: hidden; }
+.cs-mini-frame .cs-inset { width: 76px; height: 58px; }
+.cs-inset svg { display: block; width: 100%; height: 100%; }
+.cs-inset-state { fill: var(--cs-land); stroke: var(--color-fg-muted); stroke-width: .9; vector-effect: non-scaling-stroke; }
+.cs-inset-dist { stroke-width: .8; vector-effect: non-scaling-stroke; }
+.cs-scale { background: color-mix(in srgb, var(--color-bg) 86%, transparent); backdrop-filter: blur(3px); padding: 2px 6px 4px; border-radius: 4px; font-size: 11px; line-height: 1.2; color: var(--color-fg); font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.cs-scale-bar { height: 5px; border: 1.5px solid var(--color-fg); border-top: 0; }
 .cs-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px var(--cds-gap-md); margin: 0; padding: 0; list-style: none; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .cs-key li { display: flex; align-items: center; gap: 6px; }
 .cs-key svg { width: auto; height: 14px; display: block; overflow: visible; }
 .cs-key-d { fill: var(--dem); }
 .cs-key-r { fill: var(--rep); }
+.cs-key-prev { stroke: var(--color-fg-muted); stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
+.cs-key-note { flex-basis: 100%; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .cs-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); width: max-content; max-width: 230px; line-height: 1.45; z-index: 2; }
 .cs-tip strong { display: block; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
 .cs-tip span { display: block; color: var(--cds-text-secondary); }
@@ -85,7 +108,7 @@
 }
 @media print {
   .cs-story { grid-template-columns: minmax(0, 1fr); }
-  .cs-stage { display: none; }
+  .cs-stage, .cs-controls { display: none; }
   .cs-mini { display: flex; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .cs-mini-credit { display: block; }
   .cs-sw { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
@@ -110,7 +133,7 @@
         <p>Two of the five are in North Carolina. The others are in southern Minnesota, Middle Tennessee and Miami. North Carolina, Tennessee and Florida all redrew their congressional maps in the middle of the decade, in 2025 or 2026, though not every district on those maps changed.</p>
         <p>Inside each district, the vote splits sharply by place. In the close-ups, each circle is one county, or the part of a county inside the district, sized by how many people voted there.</p>
         <p>Scroll to count down from the fifth-closest race to the closest, which is still being recounted.</p>
-        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="overview" data-source="districts basemap places races county_results"></div>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="overview" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
       <section class="cs-step" id="fl-27" data-step="FL-27">
@@ -121,7 +144,7 @@
         <p>The margin was close enough for a recount under Florida law, and Miami-Dade certified the result on November 13. Florida redrew its congressional map in April 2026, but left the lines of this district nearly as they were.</p>
         <p>The whole district sits inside Miami-Dade County, so a county view shows nothing here. Miami-Dade's results site has not published this race's precinct results since the recount, so this map has no breakdown yet.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="FL-27"></ul>
-        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="FL-27" data-source="districts basemap places races county_results"></div>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="FL-27" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
       <section class="cs-step" id="tn-4" data-step="TN-4">
@@ -132,7 +155,7 @@
         <p>Tennessee's legislature drew a new map in May 2026 that was meant to favor Republicans in all nine districts. The new 4th runs from Murfreesboro and the Cumberland Plateau up into part of Nashville.</p>
         <p>Broderick carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=TN-4" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=TN-4" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=TN-4">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=TN-4" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="TN-4"></ul>
-        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="TN-4" data-source="districts basemap places races county_results"></div>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="TN-4" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
       <section class="cs-step" id="nc-5" data-step="NC-5">
@@ -143,7 +166,7 @@
         <p>Libertarian Robert Luffman drew <b data-draw="n" data-source="races" data-field="other_pct" data-where="district=NC-5" data-fmt="pct">—</b> of the vote, many times the gap between the top two.</p>
         <p>Hubbard carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-5" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-5" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-5">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-5" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-5"></ul>
-        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-5" data-source="districts basemap places races county_results"></div>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-5" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
       <section class="cs-step" id="nc-3" data-step="NC-3">
@@ -154,7 +177,7 @@
         <p>North Carolina redrew this district in October 2025. It gave its coastal counties, from Craven out to Dare, to the 1st District, and took in Greene, Lenoir, Wayne and Wilson counties inland.</p>
         <p>Smith carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-3" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-3" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-3">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-3" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-3"></ul>
-        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-3" data-source="districts basemap places races county_results"></div>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-3" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
       <section class="cs-step" id="mn-1" data-step="MN-1">
@@ -165,7 +188,7 @@
         <p>Finstad asked for a recount, which begins November 30. Recounts rarely change who wins. The last one in Minnesota that did was the 2008 U.S. Senate race.</p>
         <p>Johnson carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=MN-1" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=MN-1" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=MN-1">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=MN-1" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="MN-1"></ul>
-        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="MN-1" data-source="districts basemap places races county_results"></div>
+        <div class="cs-mini dash-skeleton" data-draw="mini" data-step="MN-1" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
       <section class="cs-step" id="whats-next" data-step="overview-end">
@@ -178,7 +201,7 @@
 
     <div class="cs-stage">
       <div class="cs-stage-in">
-        <div class="cs-map dash-skeleton" id="story-map" data-draw="stage" data-source="districts basemap places races county_results"></div>
+        <div class="cs-map dash-skeleton" id="story-map" data-draw="stage" data-source="districts districts_2024 basemap precincts places races county_results"></div>
         <ul class="cs-key" id="map-key">
           <li><svg viewBox="0 0 30 14" aria-hidden="true"><circle cx="4" cy="10" r="3" class="cs-key-d"></circle><circle cx="20" cy="7" r="7" class="cs-key-d"></circle></svg>County carried by the Democrat</li>
           <li><svg viewBox="0 0 30 14" aria-hidden="true"><circle cx="4" cy="10" r="3" class="cs-key-r"></circle><circle cx="20" cy="7" r="7" class="cs-key-r"></circle></svg>by the Republican</li>
@@ -193,8 +216,8 @@
     <h2>About these numbers</h2>
     <p>Vote counts and shares are as reported on November 24, 2026. The five races are ranked by the winner's lead as a share of all votes cast, which is why MN-1 ranks first even though NC-3 and TN-4 were decided by fewer votes.</p>
     <ul>
-      <li>District boundaries are the Census Bureau's 2026 files for the 120th Congress, the lines used in this election. They include North Carolina's October 2025 map and the Tennessee and Florida maps of spring 2026. Open water has been trimmed away, and the shapes are lightly simplified.</li>
-      <li>County circles add up each county's votes, or only the votes from the part of a county inside the district. Minnesota and North Carolina figures come from the states' precinct results files, and Tennessee's from the Secretary of State's county breakdown. North Carolina's file, dated November 14, gives Hubbard one more vote than the final count.</li>
+      <li>District boundaries are the Census Bureau's 2026 files for the 120th Congress, the lines used in this election, shown alongside the 2024 (119th Congress) dashed outlines on districts redrawn in 2025–2026 (NC-3, TN-4 and FL-27). Open water has been trimmed away, and the shapes are lightly simplified.</li>
+      <li>County circles add up each county's votes, or only the votes from the part of a county inside the district. On MN-1, NC-3 and NC-5, use the <b>Precincts</b> toggle to inspect precinct-level shading (Minnesota LCC-GIS 2024 voting districts covering 749 of 750 MN-1 precincts, and North Carolina SBE 2026 precincts for geographic precinct votes; centralized early and mail ballots in NC are included in the county totals). North Carolina's November 14 file gives Hubbard one more vote than the final count.</li>
       <li>Results: <a href="https://www.callthemap.com/results/house/mn-01">Call the Map (MN-1)</a>, <a href="https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/">Minnesota Secretary of State</a>, <a href="https://99chambers.app/elections/2026-general/house">99chambers (NC-3, NC-5, FL-27)</a>, <a href="https://tnfirefly.com/results/november-2026-general/us-house-4">Tennessee Firefly (TN-4)</a> and the <a href="https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204">Tennessee Secretary of State (TN-4 by county)</a>.</li>
       <li>Background: <a href="https://www.npr.org/2025/10/23/nx-s1-5582482/north-carolina-republicans-approve-trump-backed-congressional-maps">NPR on North Carolina's 2025 map</a>, <a href="https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/">Tennessee Lookout on TN-4</a>, <a href="https://www.wusf.org/politics-issues/2026-05-01/florida-redistricting-how-new-congressional-map-could-cost-democrats-seats/">WUSF on Florida's 2026 map</a> and <a href="https://www.fox9.com/news/mn-1st-congressional-district-race-results-certified-recount-lingers-nov-19-2026">FOX 9 on the MN-1 recount</a>.</li>
     </ul>
@@ -208,8 +231,16 @@ dash.loader('districts', {
   description: 'Turns the GeoJSON features into one row per district, keeping each shape in a geometry column.',
   fn: ({ answer }) => (answer && answer.features ? answer.features : []).map((f) => ({ ...f.properties, geometry: f.geometry }))
 });
+dash.loader('districts_2024', {
+  description: 'Turns the 2024 (119th Congress) GeoJSON features into one row per district for redistricting comparison.',
+  fn: ({ answer }) => (answer && answer.features ? answer.features : []).map((f) => ({ ...f.properties, geometry: f.geometry }))
+});
 dash.loader('basemap', {
   description: 'Turns the GeoJSON features into one row per state or county outline, keeping each shape in a geometry column.',
+  fn: ({ answer }) => (answer && answer.features ? answer.features : []).map((f) => ({ ...f.properties, geometry: f.geometry }))
+});
+dash.loader('precincts', {
+  description: 'Turns the precinct GeoJSON features into one row per precinct, keeping each shape in a geometry column.',
   fn: ({ answer }) => (answer && answer.features ? answer.features : []).map((f) => ({ ...f.properties, geometry: f.geometry }))
 });
 
@@ -314,17 +345,17 @@ cs.isPending = (race) => {
 
 cs.motionOK = () => !window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Reads the four core sources (plus optional county results) and builds features, one projection and one path for every map.
+// Reads the four core sources (plus optional county, 2024 district, and precinct layers) and builds features, projection and path.
 cs.geo = function () {
   const coreIds = ['districts', 'basemap', 'places', 'races'];
+  const optIds = ['county_results', 'districts_2024', 'precincts'];
   const core = coreIds.map((id) => dash.data(id));
-  const c = dash.data('county_results');
-  const ds = [...core, c];
-  if (ds.some((x) => x.status === 'loading')) return { status: 'loading' };
+  const opt = optIds.map((id) => dash.data(id));
+  if ([...core, ...opt].some((x) => x.status === 'loading')) return { status: 'loading' };
   const coreSt = core.map((x) => x.status);
   if (coreSt.some((s) => s !== 'ok')) return { status: coreSt.includes('error') ? 'error' : 'waiting' };
-  const cData = c.status === 'ok' && Array.isArray(c.data) ? c.data : null;
-  const cacheKey = [...core.map((x) => x.data), cData];
+  const [cData, p24Data, pctData] = opt.map((x) => (x.status === 'ok' && Array.isArray(x.data) ? x.data : null));
+  const cacheKey = [...core.map((x) => x.data), cData, p24Data, pctData];
   if (cs._cache && cacheKey.every((v, i) => v === cs._cache.src[i])) return cs._cache.geo;
   const parse = (g) => {
     if (typeof g !== 'string') return g;
@@ -336,6 +367,15 @@ cs.geo = function () {
   const counties = b.data.filter((x) => x.layer === 'county').map(feat).filter((x) => x.geometry);
   const districts = d.data.map(feat).filter((x) => x.geometry);
   if (!states.length || !districts.length) return { status: 'error' };
+  const prevDistricts = (p24Data || []).map(feat).filter((x) => x.geometry);
+  const prevByDist = new Map(prevDistricts.map((f) => [f.properties.district, f]));
+  const precinctsByDist = new Map();
+  (pctData || []).map(feat).filter((x) => x.geometry).forEach((f) => {
+    const key = f.properties.d;
+    if (!precinctsByDist.has(key)) precinctsByDist.set(key, []);
+    precinctsByDist.get(key).push(f);
+  });
+  const stateByAbbr = new Map(states.map((f) => [f.properties.abbr, f]));
   const races = new Map(r.data.map((x) => [x.district, x]));
   const projection = d3.geoAlbersUsa().fitExtent([[0, 0], [1000, 620]], { type: 'FeatureCollection', features: states });
   const path = d3.geoPath(projection);
@@ -354,20 +394,31 @@ cs.geo = function () {
       xy: projection([Number(x.lon), Number(x.lat)])
     }))
     .filter((x) => x.xy);
-  const geo = { status: 'ok', states, counties, districts, races, projection, path, places, countyPts };
+  const geo = {
+    status: 'ok', states, counties, districts, prevDistricts, prevByDist,
+    precinctsByDist, stateByAbbr, races, projection, path, places, countyPts
+  };
   cs._cache = { src: cacheKey, geo };
   return geo;
 };
 
-// The view for a step: scale and offset that fit the nation or one district into W x H.
-cs.view = function (geo, step, W, H) {
+cs.isRedrawn = (geo, step) => {
+  const prev = geo.prevByDist.get(step);
+  return !!(prev && prev.properties.redrawn);
+};
+
+// The view for a step: scale and offset that fit the nation, one district, or its 2024+2026 union into W x H.
+cs.view = function (geo, step, W, H, includePrev) {
   const f = geo.districts.find((x) => x.properties.district === step);
-  const target = f || { type: 'FeatureCollection', features: geo.states };
+  const prev = includePrev && cs.isRedrawn(geo, step) ? geo.prevByDist.get(step) : null;
+  const target = f
+    ? (prev ? { type: 'FeatureCollection', features: [f, prev] } : f)
+    : { type: 'FeatureCollection', features: geo.states };
   const [[x0, y0], [x1, y1]] = geo.path.bounds(target);
-  const pad = f ? 0.24 : 0.05;
+  const pad = f ? (prev ? 0.16 : 0.24) : 0.05;
   const dx = Math.max(1e-6, x1 - x0), dy = Math.max(1e-6, y1 - y0);
   const k = Math.min(W / (dx * (1 + 2 * pad)), H / (dy * (1 + 2 * pad)));
-  return { step, zoomed: !!f, k, tx: W / 2 - (k * (x0 + x1)) / 2, ty: H / 2 - (k * (y0 + y1)) / 2 };
+  return { step, zoomed: !!f, k, tx: W / 2 - (k * (x0 + x1)) / 2, ty: H / 2 - (k * (y0 + y1)) / 2, includePrev: !!prev };
 };
 
 cs.drawBase = function (g, geo) {
@@ -375,6 +426,12 @@ cs.drawBase = function (g, geo) {
     .selectAll('path').data(geo.states).join('path').attr('class', 'cs-state').attr('d', geo.path);
   g.append('g').attr('class', 'cs-counties')
     .selectAll('path').data(geo.counties).join('path').attr('class', 'cs-county').attr('d', geo.path);
+  g.append('g').attr('class', 'cs-prev-districts')
+    .selectAll('path').data(geo.prevDistricts).join('path')
+    .attr('class', 'cs-prev-district')
+    .attr('d', geo.path)
+    .style('display', 'none');
+  g.append('g').attr('class', 'cs-precincts');
   return g.append('g').attr('class', 'cs-districts')
     .selectAll('path').data(geo.districts).join('path')
     .attr('class', 'cs-district')
@@ -383,8 +440,14 @@ cs.drawBase = function (g, geo) {
     .style('stroke', (d) => cs.color(geo.races.get(d.properties.district)));
 };
 
+cs.PRECINCT_NOTES = {
+  'MN-1': '749 of 750 MN-1 precincts (99.5% of votes, including early and mail ballots).',
+  'NC-3': 'Geographic precincts only (70% of NC-3 votes); centralized early and mail ballots are in the county view.',
+  'NC-5': 'Geographic precincts only (46% of NC-5 votes); centralized early and mail ballots are in the county view.'
+};
+
 // Labels are drawn in screen space so they stay the same size at any zoom.
-cs.drawLabels = function (layer, geo, v, W, H, handlers, topPad) {
+cs.drawLabels = function (layer, geo, v, W, H, handlers, topPad, hideCountyDots) {
   layer.selectAll('*').remove();
   const toS = ([x, y]) => [v.tx + v.k * x, v.ty + v.k * y];
   const minY = Math.max(30, topPad || 36);
@@ -426,7 +489,7 @@ cs.drawLabels = function (layer, geo, v, W, H, handlers, topPad) {
     return;
   }
   // county circles: area shows votes cast, color shows who carried it, strength shows the margin
-  const pts = geo.countyPts.filter((c) => c.district === v.step);
+  const pts = hideCountyDots ? [] : geo.countyPts.filter((c) => c.district === v.step);
   const dotBoxes = [];
   if (pts.length) {
     const rMax = Math.max(14, Math.min(34, Math.min(W, H) * 0.075));
@@ -516,13 +579,117 @@ cs.fillCountyTip = function (tip, c) {
   if (c.other > 0) tip.append('span').text(`Others ${n(c.other)}`);
   tip.append('span').text(lead === 0 ? 'Tied' : `${lead > 0 ? 'Democrat' : 'Republican'} by ${n(Math.abs(lead))} votes (${d3.format('.1f')((100 * Math.abs(lead)) / Math.max(1, c.total))} pts)`);
 };
+
+cs.fillPrecinctTip = function (tip, p) {
+  const n = d3.format(',');
+  const lead = p.dem - p.rep;
+  tip.selectAll('*').remove();
+  tip.append('strong').text(p.n || 'Precinct');
+  tip.append('span').text(`${p.c} County`);
+  tip.append('span').text(`Democrat ${n(p.dem)} · Republican ${n(p.rep)}`);
+  if (p.oth > 0) tip.append('span').text(`Others ${n(p.oth)}`);
+  tip.append('span').text(lead === 0 ? 'Tied' : `${lead > 0 ? 'Democrat' : 'Republican'} by ${n(Math.abs(lead))} votes (${d3.format('.1f')((100 * Math.abs(lead)) / Math.max(1, p.tot))} pts)`);
+};
+
+// Dynamic geodesic mile scale bar for the current view.
+cs.drawScale = function (el, geo, v, W, H) {
+  el.selectAll('*').remove();
+  let center = null;
+  if (v.zoomed) {
+    const px = (W / 2 - v.tx) / v.k;
+    const py = (H / 2 - v.ty) / v.k;
+    center = geo.projection.invert([px, py]);
+  }
+  const [lon, lat] = center && Number.isFinite(center[0]) && Number.isFinite(center[1]) ? center : [-96, 39];
+  const dLon = v.zoomed ? 0.2 : 4;
+  const p1 = geo.projection([lon, lat]);
+  const p2 = geo.projection([lon + dLon, lat]);
+  if (!p1 || !p2) { el.attr('hidden', ''); return; }
+  const miles = d3.geoDistance([lon, lat], [lon + dLon, lat]) * 3958.7613;
+  const pxPerMile = (Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) * v.k) / miles;
+  if (!Number.isFinite(pxPerMile) || pxPerMile <= 0) { el.attr('hidden', ''); return; }
+  const steps = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
+  const maxPx = Math.min(110, W * 0.24);
+  const chosen = steps.find((m) => m * pxPerMile >= 42 && m * pxPerMile <= maxPx)
+    || steps.reduce((best, m) => (Math.abs(m * pxPerMile - 72) < Math.abs(best * pxPerMile - 72) ? m : best), steps[0]);
+  const barPx = Math.max(24, Math.min(maxPx, Math.round(chosen * pxPerMile)));
+  el.attr('hidden', null);
+  el.append('span').text(`${d3.format(',')(chosen)} mi`);
+  el.append('span').attr('class', 'cs-scale-bar').style('width', barPx + 'px');
+};
+
+// Corner state locator inset showing where the active district sits inside its state.
+cs.drawInset = function (el, geo, step) {
+  el.selectAll('*').remove();
+  const f = geo.districts.find((x) => x.properties.district === step);
+  if (!f) { el.attr('hidden', ''); return; }
+  const st = geo.stateByAbbr.get(f.properties.state);
+  if (!st) { el.attr('hidden', ''); return; }
+  el.attr('hidden', null);
+  const IW = 96, IH = 74, pad = 7;
+  const [[x0, y0], [x1, y1]] = geo.path.bounds(st);
+  const k = Math.min((IW - 2 * pad) / Math.max(1e-6, x1 - x0), (IH - 2 * pad) / Math.max(1e-6, y1 - y0));
+  const tx = IW / 2 - (k * (x0 + x1)) / 2;
+  const ty = IH / 2 - (k * (y0 + y1)) / 2;
+  const color = cs.color(geo.races.get(step));
+  const svg = el.append('svg').attr('viewBox', `0 0 ${IW} ${IH}`).attr('aria-hidden', 'true');
+  const g = svg.append('g').attr('transform', `translate(${tx},${ty}) scale(${k})`);
+  g.append('path').datum(st).attr('class', 'cs-inset-state').attr('d', geo.path);
+  g.append('path').datum(f).attr('class', 'cs-inset-dist').attr('d', geo.path)
+    .style('fill', color).style('stroke', color);
+};
+
+// Keeps the legend aligned with Counties vs Precincts mode and 2024 boundary overlays.
+cs.renderKey = function (keyEl, { mode, show2024, step, hasCounties }) {
+  if (!keyEl) return;
+  const key = d3.select(keyEl);
+  key.selectAll('*').remove();
+  if (mode === 'precincts') {
+    const liD = key.append('li');
+    liD.append('span').attr('class', 'cs-sw D');
+    liD.append('span').text('Precinct led by Democrat');
+    const liR = key.append('li');
+    liR.append('span').attr('class', 'cs-sw R');
+    liR.append('span').text('by Republican');
+    key.append('li').text('Stronger color means a wider margin.');
+  } else if (hasCounties !== false) {
+    const liD = key.append('li');
+    const sD = liD.append('svg').attr('viewBox', '0 0 30 14').attr('aria-hidden', 'true');
+    sD.append('circle').attr('cx', 4).attr('cy', 10).attr('r', 3).attr('class', 'cs-key-d');
+    sD.append('circle').attr('cx', 20).attr('cy', 7).attr('r', 7).attr('class', 'cs-key-d');
+    liD.append('span').text('County carried by the Democrat');
+    const liR = key.append('li');
+    const sR = liR.append('svg').attr('viewBox', '0 0 30 14').attr('aria-hidden', 'true');
+    sR.append('circle').attr('cx', 4).attr('cy', 10).attr('r', 3).attr('class', 'cs-key-r');
+    sR.append('circle').attr('cx', 20).attr('cy', 7).attr('r', 7).attr('class', 'cs-key-r');
+    liR.append('span').text('by the Republican');
+    key.append('li').text('Circle size shows votes cast. Stronger color means a wider margin.');
+  }
+  if (show2024) {
+    const liP = key.append('li');
+    const sP = liP.append('svg').attr('viewBox', '0 0 22 14').attr('aria-hidden', 'true');
+    sP.append('line').attr('x1', 0).attr('y1', 7).attr('x2', 22).attr('y2', 7).attr('class', 'cs-key-prev');
+    liP.append('span').text('2024 boundary (119th Congress)');
+  }
+  if (mode === 'precincts' && cs.PRECINCT_NOTES[step]) {
+    key.append('li').attr('class', 'cs-key-note').text(cs.PRECINCT_NOTES[step]);
+  }
+};
 // ----- the sticky map that follows the chapters -----
 dash.draw('stage', {
   mount(el) {
     const svg = d3.select(el).append('svg');
     const cap = d3.select(el).append('div').attr('class', 'cs-cap');
+    const controls = d3.select(el).append('div').attr('class', 'cs-controls').attr('hidden', '');
+    const hud = d3.select(el).append('div').attr('class', 'cs-hud-right');
+    const inset = hud.append('div').attr('class', 'cs-inset').attr('hidden', '');
+    const scale = hud.append('div').attr('class', 'cs-scale').attr('hidden', '');
     const tip = d3.select(el).append('div').attr('class', 'cs-tip').attr('hidden', '');
-    const made = { svg, cap, tip, step: 'overview', go: null, size: [0, 0], redraw: null };
+    const made = {
+      svg, cap, controls, inset, scale, tip,
+      step: 'overview', mode: 'counties', show2024: true,
+      go: null, size: [0, 0], redraw: null
+    };
     const stepsBox = document.querySelector('.cs-steps');
     if (stepsBox) stepsBox.classList.add('is-live');
     const steps = Array.from(document.querySelectorAll('.cs-step[data-step]'));
@@ -558,8 +725,11 @@ dash.draw('stage', {
       const geo = cs.geo();
       if (geo.status === 'loading') return;
       el.classList.remove('dash-skeleton');
-      const { svg, cap, tip } = made;
+      const { svg, cap, controls, inset, scale, tip } = made;
       svg.selectAll('*').remove();
+      controls.selectAll('*').remove().attr('hidden', '');
+      inset.attr('hidden', '');
+      scale.attr('hidden', '');
       tip.attr('hidden', '');
       const W = el.clientWidth, H = el.clientHeight;
       if (!W || !H) return;
@@ -574,6 +744,8 @@ dash.draw('stage', {
       svg.attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img');
       const zoom = svg.append('g');
       const districts = cs.drawBase(zoom, geo);
+      const prevLayer = zoom.select('.cs-prev-districts').selectAll('.cs-prev-district');
+      const precinctLayer = zoom.select('.cs-precincts');
       const labels = svg.append('g');
       let shown = null;
       let current = null;
@@ -612,6 +784,94 @@ dash.draw('stage', {
         }
       };
 
+      const activeMode = (step) => (made.mode === 'precincts' && geo.precinctsByDist.has(step) ? 'precincts' : 'counties');
+
+      const syncPrecincts = (step) => {
+        const isPct = activeMode(step) === 'precincts';
+        precinctLayer.selectAll('*').remove();
+        districts.classed('is-hollow', (d) => isPct && d.properties.district === step);
+        if (!isPct) return;
+        const feats = geo.precinctsByDist.get(step) || [];
+        const nFmt = d3.format(',');
+        const paths = precinctLayer.selectAll('path').data(feats).join('path')
+          .attr('class', 'cs-precinct')
+          .attr('d', geo.path)
+          .style('fill', (d) => {
+            const p = d.properties;
+            return p.dem === p.rep ? 'var(--color-fg-muted)' : p.dem > p.rep ? 'var(--dem)' : 'var(--rep)';
+          })
+          .style('fill-opacity', (d) => {
+            const p = d.properties;
+            return 0.22 + 0.68 * Math.min(1, Math.abs(p.dem - p.rep) / Math.max(1, p.tot) / 0.55);
+          })
+          .attr('tabindex', 0)
+          .attr('role', 'button')
+          .attr('aria-label', (d) => `${d.properties.n}, ${d.properties.c} County: Democrat ${nFmt(d.properties.dem)}, Republican ${nFmt(d.properties.rep)}`)
+          .on('pointerenter pointermove pointerdown', (event, d) => {
+            cs.fillPrecinctTip(tip, d.properties);
+            placeTip(event);
+            paths.classed('is-on', (x) => x === d);
+          })
+          .on('focus', (event, d) => {
+            cs.fillPrecinctTip(tip, d.properties);
+            const v = current || shown;
+            if (v) {
+              const [cx, cy] = geo.path.centroid(d);
+              placeTipAt(Math.max(0, Math.min(W, v.tx + v.k * cx)), Math.max(0, Math.min(H, v.ty + v.k * cy)));
+            }
+            paths.classed('is-on', (x) => x === d);
+          })
+          .on('pointerleave blur', () => {
+            tip.attr('hidden', '');
+            paths.classed('is-on', false);
+          });
+      };
+
+      const syncControls = (step) => {
+        controls.selectAll('*').remove();
+        const hasPct = geo.precinctsByDist.has(step);
+        const hasRedraw = cs.isRedrawn(geo, step);
+        if (!hasPct && !hasRedraw) {
+          controls.attr('hidden', '');
+        } else {
+          controls.attr('hidden', null);
+          if (hasPct) {
+            const mode = activeMode(step);
+            const seg = controls.append('div').attr('class', 'cs-seg').attr('role', 'group').attr('aria-label', 'Map detail level');
+            [['counties', 'Counties'], ['precincts', 'Precincts']].forEach(([val, label]) => {
+              seg.append('button')
+                .attr('type', 'button')
+                .attr('class', 'cs-btn')
+                .attr('aria-pressed', String(mode === val))
+                .text(label)
+                .on('click', () => {
+                  if (made.mode === val) return;
+                  made.mode = val;
+                  made.go(made.step, false, true);
+                });
+            });
+          }
+          if (hasRedraw) {
+            const btn = controls.append('button')
+              .attr('type', 'button')
+              .attr('class', 'cs-btn cs-pill')
+              .attr('aria-pressed', String(made.show2024))
+              .on('click', () => {
+                made.show2024 = !made.show2024;
+                made.go(made.step, true, true);
+              });
+            btn.append('span').attr('class', 'cs-dash-sw').attr('aria-hidden', 'true');
+            btn.append('span').text('2024 lines');
+          }
+        }
+        cs.renderKey(document.getElementById('map-key'), {
+          mode: activeMode(step),
+          show2024: hasRedraw && made.show2024,
+          step,
+          hasCounties: true
+        });
+      };
+
       const place = (v) => {
         current = { k: v.k, tx: v.tx, ty: v.ty };
         zoom.attr('transform', `translate(${v.tx},${v.ty}) scale(${v.k})`);
@@ -627,13 +887,19 @@ dash.draw('stage', {
           counties.style('opacity', v.zoomed ? 1 : 0);
         }
         districts.classed('is-on', (d) => d.properties.district === v.step);
+        prevLayer.style('display', (d) => (v.includePrev && d.properties.district === v.step ? null : 'none'));
       };
 
-      made.go = (step, animate) => {
-        const v = cs.view(geo, step, W, H);
-        if (shown && shown.step === v.step && shown.k === v.k) return;
+      made.go = (step, animate, force) => {
+        const v = cs.view(geo, step, W, H, made.show2024);
+        const mode = activeMode(step);
+        if (!force && shown && shown.step === v.step && shown.k === v.k && shown.includePrev === v.includePrev) return;
         svg.attr('aria-label', cs.ariaFor(geo, step));
         cs.caption(cap, geo, step);
+        syncControls(step);
+        syncPrecincts(step);
+        cs.drawInset(inset, geo, step);
+        cs.drawScale(scale, geo, v, W, H);
         tip.attr('hidden', '');
         const from = current || shown;
         shown = v;
@@ -642,7 +908,7 @@ dash.draw('stage', {
           zoom.interrupt();
           place(v);
           layers(v, 0);
-          cs.drawLabels(labels, geo, v, W, H, countyTips, capPad());
+          cs.drawLabels(labels, geo, v, W, H, countyTips, capPad(), mode === 'precincts');
           return;
         }
         // fly between the live view and the target view
@@ -661,7 +927,7 @@ dash.draw('stage', {
           })
           .on('end', () => {
             current = { k: v.k, tx: v.tx, ty: v.ty };
-            cs.drawLabels(labels, geo, v, W, H, countyTips, capPad());
+            cs.drawLabels(labels, geo, v, W, H, countyTips, capPad(), activeMode(step) === 'precincts');
             labels.style('opacity', 0).transition().duration(250).style('opacity', 1);
           });
       };
@@ -670,6 +936,7 @@ dash.draw('stage', {
         if (event.key === 'Escape') {
           tip.attr('hidden', '');
           labels.selectAll('.cs-cdot').classed('is-on', false);
+          precinctLayer.selectAll('.cs-precinct').classed('is-on', false);
         }
       });
 
@@ -678,6 +945,7 @@ dash.draw('stage', {
         .attr('role', 'button')
         .attr('aria-label', (d) => `${d.properties.district}, ${d.properties.state_name}`)
         .on('pointerenter pointermove pointerdown', (event, d) => {
+          if (activeMode(made.step) === 'precincts' && d.properties.district === made.step) return;
           cs.fillTip(tip, geo.races.get(d.properties.district), d.properties.district);
           placeTip(event);
         })
@@ -691,7 +959,7 @@ dash.draw('stage', {
         })
         .on('pointerleave blur', () => tip.attr('hidden', ''));
 
-      made.go(made.step, false);
+      made.go(made.step, false, true);
     };
     made.redraw();
   },
@@ -740,24 +1008,27 @@ dash.draw('mini', {
         return;
       }
       const step = el.dataset.step;
+      const hasRedraw = cs.isRedrawn(geo, step);
       const cap = frame.append('div').attr('class', 'cs-cap');
       cs.caption(cap, geo, step);
-      const v = cs.view(geo, step, W, H);
+      const v = cs.view(geo, step, W, H, hasRedraw);
       svg.attr('aria-label', cs.ariaFor(geo, step));
       const zoom = svg.append('g').attr('transform', `translate(${v.tx},${v.ty}) scale(${v.k})`);
       const districts = cs.drawBase(zoom, geo);
       zoom.select('.cs-states').style('opacity', v.zoomed ? 0 : 1);
       zoom.select('.cs-counties').style('opacity', v.zoomed ? 1 : 0);
+      zoom.select('.cs-prev-districts').selectAll('.cs-prev-district')
+        .style('display', (d) => (hasRedraw && d.properties.district === step ? null : 'none'));
       districts.classed('is-on', (d) => d.properties.district === step);
       const miniPad = cap.node() && cap.node().offsetHeight ? cap.node().offsetHeight + 18 : 36;
       cs.drawLabels(svg.append('g'), geo, v, W, H, null, miniPad);
-      if (geo.countyPts.some((c) => c.district === step)) {
-        const srcKey = document.getElementById('map-key');
-        if (srcKey) {
-          const key = srcKey.cloneNode(true);
-          key.removeAttribute('id');
-          el.appendChild(key);
-        }
+      const hud = frame.append('div').attr('class', 'cs-hud-right');
+      cs.drawInset(hud.append('div').attr('class', 'cs-inset'), geo, step);
+      cs.drawScale(hud.append('div').attr('class', 'cs-scale'), geo, v, W, H);
+      const hasCounties = geo.countyPts.some((c) => c.district === step);
+      if (hasCounties || hasRedraw) {
+        const keyUl = d3.select(el).append('ul').attr('class', 'cs-key');
+        cs.renderKey(keyUl.node(), { mode: 'counties', show2024: hasRedraw, step, hasCounties });
       }
     };
     made.render(false);

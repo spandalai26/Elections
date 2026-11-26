@@ -15,13 +15,17 @@ Everything shown is in this folder.
 | `story/index.html` | The story page: text, layout, and the map code (d3). |
 | `data/races.csv` | Results for the five races, with a source URL per row. Compiled by hand from the sources below, as of Nov 24, 2026. |
 | `data/districts.geo.json` | The five district boundaries, as GeoJSON (built by `scripts/build_geo.py`). |
-| `data/basemap.geo.json` | State outlines for the national view, and county outlines around each district, as GeoJSON. |
+| `data/districts_2024.geo.json` | Previous 2024 (119th Congress) district boundaries for redistricting overlays on NC-3, TN-4 and FL-27 (built by `scripts/build_geo.py`). |
+| `data/basemap.geo.json` | State outlines for the national view and locator insets, plus county outlines around each district, as GeoJSON. |
+| `data/precincts.geo.json` | Precinct-level polygons and vote tallies for MN-1, NC-3 and NC-5 (built by `scripts/build_precincts.py`). |
 | `data/places.csv` | Town labels for the close-up maps (name, state, latitude, longitude). |
 | `data/county_results.csv` | Votes by county (or the part of a county inside the district) for MN-1, NC-3, NC-5 and TN-4, with a point inside each county part for the map's circles. Built by `scripts/build_results.py`. |
 | `data/county_results.json` | The same rows plus the build script's code, which is the file the artifact reads. |
 | `scripts/build_results.py` | Adds up the precinct or county results into county parts and places each circle. |
-| `scripts/fetch_census.ps1` | Downloads the Census boundary files into `data/raw/` (skips existing files unless `-Force` is passed). |
-| `scripts/build_geo.py` | Builds the two GeoJSON files from `data/raw/`. |
+| `scripts/build_precincts.py` | Joins MN-1, NC-3 and NC-5 precinct results to official precinct boundaries and writes `data/precincts.geo.json`. |
+| `scripts/fetch_census.ps1` | Downloads the Census boundary files (including 2024 CD119) into `data/raw/` (skips existing files unless `-Force` is passed). |
+| `scripts/fetch_precincts.ps1` | Downloads official MN (LCC-GIS) and NC (NCSBE) voting precinct shapefiles into `data/raw/`. |
+| `scripts/build_geo.py` | Builds the district (2026 & 2024) and basemap GeoJSON files from `data/raw/`. |
 | `scripts/preview.py` | Local HTTP preview server with a lightweight `dash` shim for viewing `story/index.html` in a browser. |
 | `scripts/requirements.txt` | Python packages for the build scripts. |
 | `data/raw/` | Raw downloads (Census shapefiles, state/county election results, and Miami-Dade precincts), one folder per source. Not edited. |
