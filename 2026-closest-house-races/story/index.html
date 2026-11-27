@@ -6,6 +6,7 @@
 .cs {
   --dem: #3b6dd6;
   --rep: #d2443a;
+  --other: #b58428;
   --cs-land: color-mix(in srgb, var(--color-fg) 6%, var(--color-bg));
   display: flex; flex-direction: column; gap: var(--cds-gap-xl);
   max-width: 1120px;
@@ -88,6 +89,53 @@
 .cs-key-r { fill: var(--rep); }
 .cs-key-prev { stroke: var(--color-fg-muted); stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
 .cs-key-note { flex-basis: 100%; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+
+.cs-viz { max-width: 34rem; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); background: color-mix(in srgb, var(--color-fg) 2.5%, var(--color-bg)); display: flex; flex-direction: column; gap: 7px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; break-inside: avoid; }
+.cs-viz-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; color: var(--color-fg-muted); }
+.cs-viz-head strong { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.cs-viz-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--color-fg-muted); border-top: 1px solid var(--color-border-line); padding-top: 6px; margin-top: 2px; }
+.cs-viz-more { appearance: none; border: 0; background: transparent; padding: 0; color: var(--color-fg); font: inherit; font-weight: var(--cds-font-weight-medium); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.cs-viz-more:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; border-radius: 2px; }
+
+.cs-mrows { display: flex; flex-direction: column; gap: 5px; }
+.cs-mrow { display: grid; grid-template-columns: 22px 46px minmax(0, 1fr) auto; align-items: center; gap: 8px; color: inherit; text-decoration: none; padding: 3px 4px; margin: 0 -4px; border-radius: 4px; }
+.cs-mrow:hover, .cs-mrow:focus-visible { background: color-mix(in srgb, var(--color-fg) 6%, transparent); outline: none; }
+.cs-mrank { color: var(--color-fg-muted); }
+.cs-mdist { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+.cs-mtrack { height: 10px; border-radius: 3px; background: color-mix(in srgb, var(--color-fg) 7%, transparent); overflow: hidden; }
+.cs-mbar { height: 100%; border-radius: 3px; min-width: 3px; }
+.cs-mbar.D { background: var(--dem); }
+.cs-mbar.R { background: var(--rep); }
+.cs-mval { white-space: nowrap; color: var(--color-fg-muted); text-align: right; }
+.cs-mval b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+
+.cs-caxis { display: grid; grid-template-columns: minmax(76px, 98px) minmax(0, 1fr) 58px; gap: 8px; color: var(--color-fg-muted); font-size: 11px; }
+.cs-caxis-mid { display: flex; justify-content: space-between; }
+.cs-crows { display: flex; flex-direction: column; gap: 4px; }
+.cs-crow { display: grid; grid-template-columns: minmax(76px, 98px) minmax(0, 1fr) 58px; align-items: center; gap: 8px; }
+.cs-cname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-fg); }
+.cs-cname.is-group { color: var(--color-fg-muted); font-style: italic; }
+.cs-ctrack { display: grid; grid-template-columns: 1fr 1fr; align-items: center; position: relative; height: 10px; }
+.cs-ctrack::after { content: ''; position: absolute; left: 50%; top: -1px; bottom: -1px; width: 1px; background: var(--color-border-line); }
+.cs-chalf { display: flex; height: 8px; }
+.cs-chalf.L { justify-content: flex-end; }
+.cs-chalf.R { justify-content: flex-start; }
+.cs-cbar { height: 100%; border-radius: 2px; min-width: 2px; }
+.cs-cbar.D { background: var(--dem); border-radius: 2px 0 0 2px; }
+.cs-cbar.R { background: var(--rep); border-radius: 0 2px 2px 0; }
+.cs-cval { text-align: right; white-space: nowrap; }
+.cs-cval.D { color: var(--dem); }
+.cs-cval.R { color: var(--rep); }
+
+.cs-trows { display: flex; flex-direction: column; gap: 6px; }
+.cs-trow { display: grid; grid-template-columns: minmax(90px, 145px) minmax(0, 1fr) auto; align-items: center; gap: 8px; }
+.cs-tlabel { color: var(--color-fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cs-ttrack { height: 10px; border-radius: 3px; background: color-mix(in srgb, var(--color-fg) 7%, transparent); overflow: hidden; }
+.cs-tbar { height: 100%; border-radius: 3px; min-width: 3px; }
+.cs-tbar.D { background: var(--dem); }
+.cs-tbar.R { background: var(--rep); }
+.cs-tbar.O { background: var(--other); }
+.cs-tval { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); white-space: nowrap; text-align: right; }
 .cs-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); width: max-content; max-width: 230px; line-height: 1.45; z-index: 2; }
 .cs-tip strong { display: block; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
 .cs-tip span { display: block; color: var(--cds-text-secondary); }
@@ -108,10 +156,10 @@
 }
 @media print {
   .cs-story { grid-template-columns: minmax(0, 1fr); }
-  .cs-stage, .cs-controls { display: none; }
+  .cs-stage, .cs-controls, .cs-viz-more { display: none; }
   .cs-mini { display: flex; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .cs-mini-credit { display: block; }
-  .cs-sw { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .cs-sw, .cs-viz, .cs-mbar, .cs-cbar, .cs-tbar { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .cs-step, .cs-step:first-of-type, .cs-step:last-of-type { min-height: 0; break-before: page; }
   .cs-steps.is-live .cs-step:not(.is-active) { opacity: 1; }
 }
@@ -133,6 +181,7 @@
         <p>Two of the five are in North Carolina. The others are in southern Minnesota, Middle Tennessee and Miami. North Carolina, Tennessee and Florida all redrew their congressional maps in the middle of the decade, in 2025 or 2026, though not every district on those maps changed.</p>
         <p>Inside each district, the vote splits sharply by place. In the close-ups, each circle is one county, or the part of a county inside the district, sized by how many people voted there.</p>
         <p>Scroll to count down from the fifth-closest race to the closest, which is still being recounted.</p>
+        <div class="cs-viz" data-draw="margin-chart" data-source="races"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="overview" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
@@ -155,6 +204,8 @@
         <p>Tennessee's legislature drew a new map in May 2026 that was meant to favor Republicans in all nine districts. The new 4th runs from Murfreesboro and the Cumberland Plateau up into part of Nashville.</p>
         <p>Broderick carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=TN-4" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=TN-4" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=TN-4">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=TN-4" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="TN-4"></ul>
+        <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="TN-4"></div>
+        <div class="cs-viz" data-draw="third-party" data-source="races" data-district="TN-4"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="TN-4" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
@@ -166,6 +217,8 @@
         <p>Libertarian Robert Luffman drew <b data-draw="n" data-source="races" data-field="other_pct" data-where="district=NC-5" data-fmt="pct">—</b> of the vote, many times the gap between the top two.</p>
         <p>Hubbard carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-5" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-5" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-5">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-5" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-5"></ul>
+        <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="NC-5"></div>
+        <div class="cs-viz" data-draw="third-party" data-source="races" data-district="NC-5"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-5" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
@@ -177,6 +230,8 @@
         <p>North Carolina redrew this district in October 2025. It gave its coastal counties, from Craven out to Dare, to the 1st District, and took in Greene, Lenoir, Wayne and Wilson counties inland.</p>
         <p>Smith carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-3" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-3" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-3">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-3" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-3"></ul>
+        <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="NC-3"></div>
+        <div class="cs-viz" data-draw="third-party" data-source="races" data-district="NC-3"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-3" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
@@ -188,6 +243,7 @@
         <p>Finstad asked for a recount, which begins November 30. Recounts rarely change who wins. The last one in Minnesota that did was the 2008 U.S. Senate race.</p>
         <p>Johnson carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=MN-1" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=MN-1" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=MN-1">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=MN-1" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="MN-1"></ul>
+        <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="MN-1"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="MN-1" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
@@ -326,6 +382,163 @@ dash.calc('county_summary', {
       li.append(sw, document.createTextNode(name), b);
       return li;
     }));
+  });
+
+  // 1. Vote-margin comparison chart in #overview (margin share % + raw vote gap, clickable to jump)
+  dash.draw('margin-chart', (el) => {
+    const res = dash.data(el.dataset.source || 'races');
+    if (res.status !== 'ok' || !Array.isArray(res.data) || !res.data.length) return;
+    const rows = res.data
+      .map((r) => {
+        const margin = Number(r.vote_margin);
+        const total = Number(r.total_votes);
+        const share = total > 0 ? (100 * margin) / total : Number(r.margin_pts);
+        return { rank: Number(r.rank), district: r.district, party: r.winner_party, margin, share };
+      })
+      .sort((a, b) => a.rank - b.rank);
+    const maxShare = d3.max(rows, (r) => r.share) || 1;
+    const pct2 = d3.format('.2f');
+    const root = d3.select(el);
+    root.selectAll('*').remove();
+    const head = root.append('div').attr('class', 'cs-viz-head');
+    head.append('strong').text('Margin of victory (% of all votes)');
+    head.append('span').text('Share · raw votes');
+    const list = root.append('div').attr('class', 'cs-mrows');
+    rows.forEach((r) => {
+      const a = list.append('a')
+        .attr('class', 'cs-mrow')
+        .attr('href', '#' + r.district.toLowerCase())
+        .attr('aria-label', `No. ${r.rank} ${r.district}: ${pct2(r.share)} percent margin, ${fmt.int(r.margin)} votes`);
+      a.append('span').attr('class', 'cs-mrank').text(`#${r.rank}`);
+      a.append('span').attr('class', 'cs-mdist').text(r.district);
+      a.append('span').attr('class', 'cs-mtrack')
+        .append('span').attr('class', `cs-mbar ${r.party}`)
+        .style('width', `${Math.max(2, (100 * r.share) / maxShare).toFixed(1)}%`);
+      const val = a.append('span').attr('class', 'cs-mval');
+      val.append('b').text(`${pct2(r.share)}%`);
+      val.append('span').text(` · ${fmt.int(r.margin)}`);
+    });
+    root.append('div').attr('class', 'cs-viz-foot')
+      .append('span').text('Ranked by share of total votes cast; click any race to jump.');
+  });
+
+  // 2. County net-margin diverging bars (Democrat left vs Republican right)
+  dash.draw('county-bars', (el) => {
+    const res = dash.data(el.dataset.source || 'county_results');
+    if (res.status !== 'ok' || !Array.isArray(res.data)) return;
+    const dist = el.dataset.district;
+    const counties = res.data
+      .filter((c) => c.district === dist)
+      .map((c) => ({
+        county: c.county,
+        whole: c.whole_county === 'yes',
+        lead: Number(c.dem_votes) - Number(c.rep_votes)
+      }))
+      .sort((a, b) => b.lead - a.lead);
+    if (!counties.length) return;
+    const dSum = counties.filter((c) => c.lead > 0).reduce((s, c) => s + c.lead, 0);
+    const rSum = counties.filter((c) => c.lead < 0).reduce((s, c) => s + Math.abs(c.lead), 0);
+    const net = dSum - rSum;
+    const canCollapse = counties.length > 12;
+    let expanded = false;
+
+    const render = () => {
+      let display = counties;
+      if (canCollapse && !expanded) {
+        const dList = counties.filter((c) => c.lead >= 0);
+        const rList = counties.filter((c) => c.lead < 0).sort((a, b) => a.lead - b.lead);
+        const topR = rList.slice(0, 4);
+        const restR = rList.slice(4);
+        display = [...dList, ...topR.reverse()];
+        if (restR.length) {
+          display.push({
+            county: `${restR.length} other R counties`,
+            whole: true,
+            lead: restR.reduce((s, c) => s + c.lead, 0),
+            isGroup: true
+          });
+        }
+      }
+      const maxAbs = d3.max(display, (c) => Math.abs(c.lead)) || 1;
+      const root = d3.select(el);
+      root.selectAll('*').remove();
+      const head = root.append('div').attr('class', 'cs-viz-head');
+      head.append('strong').text('Net vote margin by county');
+      head.append('span').text(`${counties.length} counties`);
+      const axis = root.append('div').attr('class', 'cs-caxis').attr('aria-hidden', 'true');
+      axis.append('span');
+      const mid = axis.append('span').attr('class', 'cs-caxis-mid');
+      mid.append('span').text('← Democrat');
+      mid.append('span').text('Republican →');
+      axis.append('span');
+
+      const list = root.append('div').attr('class', 'cs-crows');
+      display.forEach((c) => {
+        const isD = c.lead >= 0;
+        const pct = Math.max(2, (100 * Math.abs(c.lead)) / maxAbs).toFixed(1);
+        const row = list.append('div').attr('class', 'cs-crow');
+        row.append('span')
+          .attr('class', c.isGroup ? 'cs-cname is-group' : 'cs-cname')
+          .attr('title', c.whole ? c.county : `${c.county} (part in district)`)
+          .text(c.whole ? c.county : `${c.county} (pt)`);
+        const track = row.append('span').attr('class', 'cs-ctrack').attr('aria-hidden', 'true');
+        const left = track.append('span').attr('class', 'cs-chalf L');
+        const right = track.append('span').attr('class', 'cs-chalf R');
+        if (c.lead > 0) left.append('span').attr('class', 'cs-cbar D').style('width', pct + '%');
+        if (c.lead < 0) right.append('span').attr('class', 'cs-cbar R').style('width', pct + '%');
+        row.append('span')
+          .attr('class', `cs-cval ${isD ? 'D' : 'R'}`)
+          .text(c.lead === 0 ? '0' : `${isD ? '+' : '−'}${fmt.int(Math.abs(c.lead))}`);
+      });
+
+      const foot = root.append('div').attr('class', 'cs-viz-foot');
+      foot.append('span').text(`D counties +${fmt.int(dSum)} · R counties −${fmt.int(rSum)} · Net ${net >= 0 ? '+' : '−'}${fmt.int(Math.abs(net))}`);
+      if (canCollapse) {
+        foot.append('button')
+          .attr('type', 'button')
+          .attr('class', 'cs-viz-more')
+          .text(expanded ? 'Show fewer' : `Show all ${counties.length} counties`)
+          .on('click', () => { expanded = !expanded; render(); });
+      }
+    };
+    render();
+  });
+
+  // 3. Third-party / other-candidate vote impact vs winning margin
+  dash.draw('third-party', (el) => {
+    const res = dash.data(el.dataset.source || 'races');
+    if (res.status !== 'ok' || !Array.isArray(res.data)) return;
+    const race = res.data.find((r) => String(r.district) === el.dataset.district);
+    if (!race) return;
+    const margin = Number(race.vote_margin);
+    const total = Number(race.total_votes);
+    const other = total - Number(race.winner_votes) - Number(race.runner_up_votes);
+    if (!Number.isFinite(other) || other <= 0 || margin <= 0) {
+      el.setAttribute('hidden', '');
+      return;
+    }
+    const mult = other / margin;
+    const maxV = Math.max(margin, other);
+    const label = race.other_candidate && race.other_candidate !== 'Other candidates'
+      ? race.other_candidate
+      : 'Independent candidates';
+    const root = d3.select(el);
+    root.selectAll('*').remove();
+    const head = root.append('div').attr('class', 'cs-viz-head');
+    head.append('strong').text(`${d3.format('.0f')(mult)}× the winning margin`);
+    head.append('span').text('Third-party votes vs. gap');
+    const rows = root.append('div').attr('class', 'cs-trows');
+    [
+      { name: 'Winning margin', votes: margin, cls: race.winner_party },
+      { name: label, votes: other, cls: 'O' }
+    ].forEach((item) => {
+      const r = rows.append('div').attr('class', 'cs-trow');
+      r.append('span').attr('class', 'cs-tlabel').attr('title', item.name).text(item.name);
+      r.append('span').attr('class', 'cs-ttrack')
+        .append('span').attr('class', `cs-tbar ${item.cls}`)
+        .style('width', `${Math.max(1.5, (100 * item.votes) / maxV).toFixed(1)}%`);
+      r.append('span').attr('class', 'cs-tval').text(fmt.int(item.votes));
+    });
   });
 })();
 
