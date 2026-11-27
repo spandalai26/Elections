@@ -1,0 +1,89 @@
+{
+  "old_2022/house": {
+    "seats": {
+      "D": 9,
+      "R": 19
+    },
+    "statewide_d_share": 0.4947,
+    "efficiency_gap": -0.2101,
+    "mean_median": 0.0321,
+    "competitive_seats": 6
+  },
+  "new_2026/house": {
+    "seats": {
+      "D": 8,
+      "R": 20
+    },
+    "statewide_d_share": 0.4947,
+    "efficiency_gap": -0.2346,
+    "mean_median": 0.0245,
+    "competitive_seats": 11
+  },
+  "old_2022/senate": {
+    "seats": {
+      "D": 9,
+      "R": 19
+    },
+    "statewide_d_share": 0.4854,
+    "efficiency_gap": -0.1901,
+    "mean_median": 0.0327,
+    "competitive_seats": 4
+  },
+  "new_2026/senate": {
+    "seats": {
+      "D": 7,
+      "R": 21
+    },
+    "statewide_d_share": 0.4854,
+    "efficiency_gap": -0.2502,
+    "mean_median": 0.0289,
+    "competitive_seats": 9
+  },
+  "old_2022/governor": {
+    "seats": {
+      "D": 10,
+      "R": 18
+    },
+    "statewide_d_share": 0.4934,
+    "efficiency_gap": -0.1695,
+    "mean_median": 0.0305,
+    "competitive_seats": 5
+  },
+  "new_2026/governor": {
+    "seats": {
+      "D": 8,
+      "R": 20
+    },
+    "statewide_d_share": 0.4934,
+    "efficiency_gap": -0.2295,
+    "mean_median": 0.0218,
+    "competitive_seats": 9
+  },
+  "_meta": {
+    "house_minus_pres_logit_gap_2024": -0.0231,
+    "imputed_old_districts": [
+      20
+    ],
+    "house_minus_senate_logit_gap_2026": 0.0376,
+    "imputed_new_districts": {
+      "10": "ORA"
+    },
+    "anchored_districts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      27,
+      28
+    ],
+    "backtest_mean_abs_error_pts": 1.61,
+    "statewide_two_party_d_share_2026": {
+      "senate": 0.4854,
+      "governor": 0.4934,
+      "house": 0.4947
+    }
+  }
+}

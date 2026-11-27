@@ -2,6 +2,7 @@
 .venv/
 venv/
 __pycache__/
+.pytest_cache/
 *.py[cod]
 
 # Large re-downloadable raw datasets (keep hand-saved TN-4 & FL-27 recount PDF)

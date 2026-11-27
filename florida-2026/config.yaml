@@ -1,0 +1,22 @@
+# Paths are relative to the repo root. Swap files in data/ as certified results arrive.
+data:
+  results_csv: data/results/fl_2026_precinct_long.csv     # county,precinct,contest,party,votes[,district]
+  precincts: data/precincts/fl_2026_precincts.gpkg        # columns: county, precinct, geometry
+  blocks: data/census/fl_blocks_2020_vap.gpkg             # columns: GEOID20, VAP, geometry
+  bef_old: data/plans/P000C0109.txt                       # 2022–2024 enacted plan
+  bef_new: data/plans/EOGPCRP2026.txt                     # 2026 plan
+  districts_old: data/plans/P000C0109_shapes.gpkg         # optional, map only; column: district
+  districts_new: data/plans/EOGPCRP2026_shapes.gpkg       # optional, map only; column: district
+
+contests:
+  house: "U.S. House"          # value in the `contest` column; rows must carry `district`
+  proxies:                     # top-of-ticket proxies, each run separately
+    governor: "Governor"
+    senate: "U.S. Senate"
+
+weight_column: VAP             # any per-block weight: VAP, registered voters, 2024 turnout
+validation_tolerance_pts: 0.5  # max allowed gap on two-party margin when rebuilding the new map
+swing_range: [-20, 10]         # uniform swing, D-share points
+competitive_margin_pts: 5
+
+output_dir: out

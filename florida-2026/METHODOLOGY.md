@@ -1,0 +1,108 @@
+# Florida 2026: What If the Map Hadn't Changed?
+
+Counterfactual analysis of Florida's 2026 U.S. House results under the 2022–2024 enacted map (plan `P000C0109`) versus the 2026 mid-decade map (plan `EOGPCRP2026`).
+
+## Question
+
+Florida's 2026 map reworked 21 of 28 districts and targeted four Democratic seats (FL-9, 14, 22, 25). Democrats appear to have held them. That outcome does not mean the map had no effect. It means the effect was smaller than the national swing in this environment. The analysis answers three things:
+
+1. **Seat count under the old map.** Re-aggregate 2026 votes onto the 2022 lines and count winners.
+2. **District-level margin shifts.** For each old district, how did its 2026 two-party margin compare to its nearest new district?
+3. **Protection curve.** Under a range of statewide environments (uniform swing from D+10 to R+20), how many seats does each map yield? This shows what the map buys in a neutral or GOP-favorable year, which a single wave election hides.
+
+## Mode A (current): county swing on a 2024 precinct baseline
+
+Used while Florida's 2026 results exist only by county (`run_florida.py`).
+
+1. **Old-district pieces.** Each 2024 precinct is assigned to its 2022-plan district through the House race on its ballot. No geometry is needed because 2024 used the 2022 map. Split precincts are divided by House ballots cast in each piece. Old FL-20 had no 2024 race; its Broward and Palm Beach precincts are assigned directly.
+2. **Baseline lean.** House set: 2024 House votes (FL-20 imputed from presidential lean plus the statewide House-minus-president gap). Senate and Governor sets: 2024 presidential votes.
+3. **County swing.** Each county's 2026 two-party result is imposed on its pieces with one log-odds shift per county, solved by bisection so county totals match exactly. Turnout is scaled to the 2026 county total.
+4. **New map.** House: county × district pieces as reported. Senate/Governor: each piece shifted by its county's (proxy − House) log-odds gap, then re-fitted to county totals. New FL-10 (no 2026 race, Orange County) is the Orange residual after the contested pieces, with Orange's House total rebuilt from its Senate result.
+5. **Backtest.** The within-county uniformity assumption predicts 2024 House results from 2024 presidential precincts with a mean error of 1.6 points (max 8.1, in safe FL-24; 3.3 in FL-27).
+6. **Monte Carlo.** Log-odds noise at the county × district cell (sd σ) and piece level (σ/2), county totals held fixed, 300 draws for σ ∈ {0.05, 0.10, 0.20}.
+
+### Results (unofficial election-night data, Nov 4 2026)
+
+Unchanged districts (`build_geo.py`): 1–7 identical; 27 and 28 within 1.5% of area. These are pinned to their actual 2026 county × district results (`--anchor 1 2 3 4 5 6 7 27 28`).
+
+| Votes | Old 2022 map | New 2026 map | Old-map 90% range (σ = 0.10) |
+|---|---|---|---|
+| House | 9 D / 19 R | 8 D / 20 R | 8–10 D |
+| Senate | 9 D / 19 R | 7 D / 21 R | 8–9 D |
+| Governor | 10 D / 18 R | 8 D / 20 R | 9–11 D |
+
+- The seat the map took on House votes: old FL-15 (Tampa, modeled D+1.7, 75% in simulation), split among new 15, 14, 18 and 12.
+- The four targeted seats (new 9, 14, 22, 25) went from D cores of 20+ points to D+0.5 to D+5.5.
+- Swing curves: at 2024's statewide House vote (42.8% D) the new map gives 4 D and the old map 8 D (its real 2024 result). At 2026's 49.5% the gap is 1. At 50% both give 12.
+
+**Correction log.** The first run used county swing without anchoring and gave 11 D on the old map. Against the unchanged districts it was unbiased on average (mean error 0.0) but overstated D by 0.9 pts in FL-7 and 2.5 in FL-27, flipping both. Anchoring removed those false flips.
+
+**File note:** the election-night file stores tickets as `CanNameFirst` = governor's surname, `CanNameLast` = running mate (e.g. Donalds/Avila, Jolly/Graham). Party totals are unaffected; Governor two-party R share is 50.66%, matching press tallies.
+
+## Mode B (once certified precinct data exists): precinct → block → district
+
+2026 votes are reported by precinct. Precincts don't nest in either district map's legacy lines, so votes are disaggregated to 2020 census blocks and re-aggregated.
+
+```
+precinct results (2026, unofficial → certified)
+      │  join on county + precinct ID
+precinct polygons (2026)
+      │  block representative point ∈ precinct polygon
+2020 census blocks (with VAP)
+      │  votes split ∝ block VAP within precinct
+block-level votes
+      ├── Block Equivalency File, 2022 plan  →  old-district totals
+      └── Block Equivalency File, 2026 plan  →  new-district totals (validation)
+```
+
+**Weighting.** Each precinct's votes go to its blocks in proportion to voting-age population (2020 P3). Better weights exist (registered voters geocoded from the voter file, or 2024 turnout), and the pipeline accepts any per-block weight column.
+
+**Validation gate.** Aggregating block votes to the *new* map must reproduce the officially reported 2026 district totals. Target: every district within 0.5 points on two-party margin. If it misses, the crosswalk is wrong and the counterfactual is not trustworthy. This is the single most important check.
+
+**Split precincts.** Florida reports precincts split by district lines as separate units (e.g. `0123.1`, `0123.2`). Each split should map to its own polygon. If only whole-precinct polygons exist, splits are recombined before disaggregation, which costs some precision in exactly the districts being studied.
+
+## Vote proxies (both run, compared)
+
+| Proxy | What it measures | Weakness |
+|---|---|---|
+| **House votes** | Actual congressional vote | Candidate quality and incumbency don't transfer across districts. Uncontested races need imputation. |
+| **Top-of-ticket** (Governor: Donalds v. Jolly; also U.S. Senate) | Partisan lean of the precinct in 2026 | Ignores real House candidate effects. Statewide candidates have their own home bases. |
+
+Where the two proxies disagree on a seat's winner, that seat is reported as **proxy-sensitive** rather than assigned.
+
+**Uncontested House races.** Imputed from the top-of-ticket two-party share in the same precincts, adjusted by the statewide House-minus-governor gap in contested districts. Flagged in all outputs.
+
+## Partisan metrics (both maps, same votes)
+
+- **Seats won** (D/R)
+- **Efficiency gap:** (wasted R − wasted D) / total two-party votes. Positive favors D.
+- **Mean–median difference:** statewide-mean D share minus median district D share. Positive means the median district is to the right of the state, favoring R.
+- **Seats–votes curve** via uniform swing: shift every district's D share by Δ, count seats, Δ ∈ [−20, +10].
+- **Competitive seats:** districts with margin < 5 points.
+
+## Caveats to publish with the results
+
+1. **Behavioral counterfactual is unknowable.** Under the old map, different candidates would have run (Moskowitz, Castor and Soto would have faced different challengers or none). Money would have moved differently. This analysis holds 2026 voter behavior fixed and changes only the lines.
+2. **Unofficial data first.** Preliminary results change. The pipeline reruns on certified files without code changes.
+3. **Ecological assumption.** Votes are assumed spread evenly by VAP within a precinct. Large rural precincts with uneven settlement are the main error source.
+4. **Incumbency is baked into House votes.** An incumbent's personal vote in their 2026 district gets redistributed into old-map districts they weren't running in.
+5. **Five seats uncalled** as of Nov 4. Final seat counts for the actual map can still move.
+
+## Data sources
+
+| Data | Source | Notes |
+|---|---|---|
+| 2026 precinct results | County Supervisor of Elections sites (unofficial); FL Division of Elections statewide precinct file (after certification) | Normalize to `county, precinct, contest, party, votes` |
+| 2026 precinct polygons | County SOE GIS portals; Redistricting Data Hub / VEST once released | Polygons must match the 2026 precinct IDs |
+| 2020 census blocks + VAP | Census TIGER/Line `tl_2020_12_tabblock20` + PL 94-171 P3 | 2020 blocks underlie both plans |
+| 2022 plan BEF | FL Office of Economic & Demographic Research, plan `P000C0109` | Block → old district |
+| 2026 plan BEF | FL EDR, `EOGPCRP2026.txt` | Block → new district; used for validation |
+| District shapes (both plans) | FL EDR shapefiles | Map rendering only |
+
+## Outputs
+
+- `out/district_comparison.csv`: old vs new district, D/R votes, margin, winner, per proxy
+- `out/metrics.json`: seats, efficiency gap, mean–median, per map per proxy
+- `out/swing_curve.csv`: seats by uniform swing, per map
+- `out/validation.csv`: reconstructed vs reported new-map totals
+- `out/map.html`: interactive map, toggle old/new lines, colored by 2026 margin
