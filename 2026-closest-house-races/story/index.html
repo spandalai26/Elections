@@ -136,6 +136,23 @@
 .cs-tbar.R { background: var(--rep); }
 .cs-tbar.O { background: var(--other); }
 .cs-tval { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); white-space: nowrap; text-align: right; }
+
+.cs-shift-pill { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; max-width: 34rem; padding: 6px 10px; border-radius: var(--cds-radius); border: 1px solid var(--color-border-line); background: color-mix(in srgb, var(--color-fg) 2.5%, var(--color-bg)); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; color: var(--color-fg-muted); }
+.cs-shift-track { display: inline-flex; align-items: center; gap: 6px; color: var(--color-fg); }
+.cs-shift-arrow { display: inline-block; width: 22px; height: 10px; vertical-align: middle; }
+.cs-shift-delta { font-weight: var(--cds-font-weight-medium); color: var(--dem); }
+.cs-shift-tag { margin-left: auto; font-size: 11px; color: var(--color-fg-muted); }
+
+.cs-srows { display: flex; flex-direction: column; gap: 8px; }
+.cs-srow { display: grid; grid-template-columns: 46px minmax(0, 1fr) 56px; align-items: center; gap: 8px; }
+.cs-srow-dist { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+.cs-srow-svg { display: block; width: 100%; height: 22px; overflow: visible; }
+.cs-srow-delta { text-align: right; font-weight: var(--cds-font-weight-medium); color: var(--dem); white-space: nowrap; }
+.cs-srow-delta.is-muted { color: var(--color-fg-muted); font-weight: 400; }
+.cs-srow-note { grid-column: 2 / 4; font-size: 11px; color: var(--color-fg-muted); margin-top: -5px; }
+.cs-saxis { display: grid; grid-template-columns: 46px minmax(0, 1fr) 56px; gap: 8px; font-size: 11px; color: var(--color-fg-muted); }
+.cs-saxis-bar { position: relative; height: 14px; }
+.cs-saxis-bar span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
 .cs-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); width: max-content; max-width: 230px; line-height: 1.45; z-index: 2; }
 .cs-tip strong { display: block; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
 .cs-tip span { display: block; color: var(--cds-text-secondary); }
@@ -193,6 +210,7 @@
         <p>The margin was close enough for a recount under Florida law, and Miami-Dade certified the result on November 13. Florida redrew its congressional map in April 2026, but left the lines of this district nearly as they were.</p>
         <p>The whole district sits inside Miami-Dade County, so a county view shows nothing here. Miami-Dade's results site has not published this race's precinct results since the recount, so this map has no breakdown yet.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="FL-27"></ul>
+        <div class="cs-shift-pill" data-draw="shift-badge" data-source="races" data-district="FL-27"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="FL-27" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
 
@@ -204,6 +222,7 @@
         <p>Tennessee's legislature drew a new map in May 2026 that was meant to favor Republicans in all nine districts. The new 4th runs from Murfreesboro and the Cumberland Plateau up into part of Nashville.</p>
         <p>Broderick carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=TN-4" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=TN-4" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=TN-4">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=TN-4" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="TN-4"></ul>
+        <div class="cs-shift-pill" data-draw="shift-badge" data-source="races" data-district="TN-4"></div>
         <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="TN-4"></div>
         <div class="cs-viz" data-draw="third-party" data-source="races" data-district="TN-4"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="TN-4" data-source="districts districts_2024 basemap precincts places races county_results"></div>
@@ -217,6 +236,7 @@
         <p>Libertarian Robert Luffman drew <b data-draw="n" data-source="races" data-field="other_pct" data-where="district=NC-5" data-fmt="pct">—</b> of the vote, many times the gap between the top two.</p>
         <p>Hubbard carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-5" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-5" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-5">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-5" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-5"></ul>
+        <div class="cs-shift-pill" data-draw="shift-badge" data-source="races" data-district="NC-5"></div>
         <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="NC-5"></div>
         <div class="cs-viz" data-draw="third-party" data-source="races" data-district="NC-5"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-5" data-source="districts districts_2024 basemap precincts places races county_results"></div>
@@ -230,6 +250,7 @@
         <p>North Carolina redrew this district in October 2025. It gave its coastal counties, from Craven out to Dare, to the 1st District, and took in Greene, Lenoir, Wayne and Wilson counties inland.</p>
         <p>Smith carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=NC-3" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=NC-3" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=NC-3">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=NC-3" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="NC-3"></ul>
+        <div class="cs-shift-pill" data-draw="shift-badge" data-source="races" data-district="NC-3"></div>
         <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="NC-3"></div>
         <div class="cs-viz" data-draw="third-party" data-source="races" data-district="NC-3"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="NC-3" data-source="districts districts_2024 basemap precincts places races county_results"></div>
@@ -243,6 +264,7 @@
         <p>Finstad asked for a recount, which begins November 30. Recounts rarely change who wins. The last one in Minnesota that did was the 2008 U.S. Senate race.</p>
         <p>Johnson carried <b data-draw="n" data-source="county_summary" data-field="winner_counties" data-where="district=MN-1" data-fmt="int">—</b> of the district's <b data-draw="n" data-source="county_summary" data-field="counties" data-where="district=MN-1" data-fmt="int">—</b> counties, <span data-draw="n" data-source="county_summary" data-field="winner_county_names" data-where="district=MN-1">—</span>, which together cast <b data-draw="n" data-source="county_summary" data-field="winner_counties_share" data-where="district=MN-1" data-fmt="pct0">—</b> of the vote.</p>
         <ul class="cs-tally" data-draw="tally" data-source="races" data-district="MN-1"></ul>
+        <div class="cs-shift-pill" data-draw="shift-badge" data-source="races" data-district="MN-1"></div>
         <div class="cs-viz" data-draw="county-bars" data-source="county_results" data-district="MN-1"></div>
         <div class="cs-mini dash-skeleton" data-draw="mini" data-step="MN-1" data-source="districts districts_2024 basemap precincts places races county_results"></div>
       </section>
@@ -250,7 +272,8 @@
       <section class="cs-step" id="whats-next" data-step="overview-end">
         <p class="cs-kicker">What comes next</p>
         <h2 class="cs-h">One recount, then the new House</h2>
-        <p>The Minnesota recount decides the last of the five. Elsewhere, Louisiana's 5th and 6th districts go to runoffs on December 12. Every other House seat has been called, and Democrats will hold the majority when the new Congress meets in January.</p>
+        <p>Every one of these five seats had a double-digit Republican margin in 2024—three of them on the same or nearly the same lines. The Minnesota recount decides the last of the five. Elsewhere, Louisiana's 5th and 6th districts go to runoffs on December 12, and Democrats will hold the majority when the new Congress meets in January.</p>
+        <div class="cs-viz" data-draw="shift-chart" data-source="races"></div>
       </section>
       <p class="cs-credit cs-mini-credit">District lines: U.S. Census Bureau, 2026 TIGER/Line (120th Congress). County results: Minnesota, North Carolina and Tennessee election offices.</p>
     </div>
@@ -275,6 +298,7 @@
       <li>District boundaries are the Census Bureau's 2026 files for the 120th Congress, the lines used in this election, shown alongside the 2024 (119th Congress) dashed outlines on districts redrawn in 2025–2026 (NC-3, TN-4 and FL-27). Open water has been trimmed away, and the shapes are lightly simplified.</li>
       <li>County circles add up each county's votes, or only the votes from the part of a county inside the district. On MN-1, NC-3 and NC-5, use the <b>Precincts</b> toggle to inspect precinct-level shading (Minnesota LCC-GIS 2024 voting districts covering 749 of 750 MN-1 precincts, and North Carolina SBE 2026 precincts for geographic precinct votes; centralized early and mail ballots in NC are included in the county totals). North Carolina's November 14 file gives Hubbard one more vote than the final count.</li>
       <li>Results: <a href="https://www.callthemap.com/results/house/mn-01">Call the Map (MN-1)</a>, <a href="https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/">Minnesota Secretary of State</a>, <a href="https://99chambers.app/elections/2026-general/house">99chambers (NC-3, NC-5, FL-27)</a>, <a href="https://tnfirefly.com/results/november-2026-general/us-house-4">Tennessee Firefly (TN-4)</a> and the <a href="https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204">Tennessee Secretary of State (TN-4 by county)</a>.</li>
+      <li>2024 House benchmarks come from certified November 5, 2024 results reported by the Minnesota, North Carolina, Tennessee and Florida election offices. NC-3 had no Democratic nominee in 2024 (Rep. Murphy won 77.4% over a Libertarian), and NC-3 and TN-4 were redrawn before the 2026 election.</li>
       <li>Background: <a href="https://www.npr.org/2025/10/23/nx-s1-5582482/north-carolina-republicans-approve-trump-backed-congressional-maps">NPR on North Carolina's 2025 map</a>, <a href="https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/">Tennessee Lookout on TN-4</a>, <a href="https://www.wusf.org/politics-issues/2026-05-01/florida-redistricting-how-new-congressional-map-could-cost-democrats-seats/">WUSF on Florida's 2026 map</a> and <a href="https://www.fox9.com/news/mn-1st-congressional-district-race-results-certified-recount-lingers-nov-19-2026">FOX 9 on the MN-1 recount</a>.</li>
     </ul>
   </footer>
@@ -538,6 +562,132 @@ dash.calc('county_summary', {
         .append('span').attr('class', `cs-tbar ${item.cls}`)
         .style('width', `${Math.max(1.5, (100 * item.votes) / maxV).toFixed(1)}%`);
       r.append('span').attr('class', 'cs-tval').text(fmt.int(item.votes));
+    });
+  });
+
+  // 4. Per-chapter 2024 -> 2026 shift benchmark pill
+  const raceMarginR2026 = (r) => {
+    const total = Number(r.total_votes);
+    const gap = total > 0 ? (100 * Number(r.vote_margin)) / total : Number(r.margin_pts);
+    return r.winner_party === 'R' ? gap : -gap;
+  };
+  const fmtSignedMargin = (mR) => `${mR >= 0 ? 'R' : 'D'}+${d3.format('.1f')(Math.abs(mR))}`;
+
+  dash.draw('shift-badge', (el) => {
+    const res = dash.data(el.dataset.source || 'races');
+    if (res.status !== 'ok' || !Array.isArray(res.data)) return;
+    const r = res.data.find((x) => String(x.district) === el.dataset.district);
+    if (!r || r.prev_2024_margin_r == null || r.prev_2024_margin_r === '') {
+      el.setAttribute('hidden', '');
+      return;
+    }
+    const m24 = Number(r.prev_2024_margin_r);
+    const m26 = raceMarginR2026(r);
+    const contested = r.prev_2024_contested_d !== 'no';
+    const shiftD = m24 - m26;
+    const root = d3.select(el);
+    root.selectAll('*').remove();
+    const track = root.append('span').attr('class', 'cs-shift-track');
+    track.append('span').text(contested ? `2024: ${fmtSignedMargin(m24)}` : '2024: No D ran');
+    const arrow = track.append('svg').attr('class', 'cs-shift-arrow').attr('viewBox', '0 0 22 10').attr('aria-hidden', 'true');
+    arrow.append('line').attr('x1', 1).attr('y1', 5).attr('x2', 17).attr('y2', 5).attr('stroke', 'var(--dem)').attr('stroke-width', 1.6);
+    arrow.append('path').attr('d', 'M14 2 L19 5 L14 8').attr('fill', 'none').attr('stroke', 'var(--dem)').attr('stroke-width', 1.6).attr('stroke-linejoin', 'round');
+    track.append('span').text(`2026: ${fmtSignedMargin(m26)}`);
+    if (contested) {
+      root.append('span').attr('class', 'cs-shift-delta').text(`D+${d3.format('.1f')(shiftD)} pts`);
+    }
+    if (r.prev_2024_note) {
+      root.append('span').attr('class', 'cs-shift-tag').text(r.prev_2024_note);
+    }
+  });
+
+  // 5. Story-wide 2024 -> 2026 shift arrow plot in #whats-next
+  dash.draw('shift-chart', (el) => {
+    const res = dash.data(el.dataset.source || 'races');
+    if (res.status !== 'ok' || !Array.isArray(res.data) || !res.data.length) return;
+    const rows = res.data
+      .filter((r) => r.prev_2024_margin_r != null && r.prev_2024_margin_r !== '')
+      .map((r) => {
+        const m24 = Number(r.prev_2024_margin_r);
+        const m26 = raceMarginR2026(r);
+        const contested = r.prev_2024_contested_d !== 'no';
+        return {
+          district: r.district,
+          party26: r.winner_party,
+          m24, m26,
+          shiftD: m24 - m26,
+          contested,
+          note: r.prev_2024_note || ''
+        };
+      })
+      .sort((a, b) => (a.contested !== b.contested ? (a.contested ? -1 : 1) : a.shiftD - b.shiftD));
+    if (!rows.length) return;
+
+    const minX = -8, maxX = 58;
+    const xPct = (v) => ((v - minX) / (maxX - minX)) * 100;
+    const VW = 240, VH = 22;
+    const sx = (v) => ((v - minX) / (maxX - minX)) * VW;
+    const x0 = sx(0);
+
+    const root = d3.select(el);
+    root.selectAll('*').remove();
+    const head = root.append('div').attr('class', 'cs-viz-head');
+    head.append('strong').text('2024 → 2026 partisan shift');
+    head.append('span').text('Hollow = 2024 · Solid = 2026');
+
+    const axis = root.append('div').attr('class', 'cs-saxis').attr('aria-hidden', 'true');
+    axis.append('span');
+    const bar = axis.append('span').attr('class', 'cs-saxis-bar');
+    [[0, 'Even'], [20, 'R+20'], [40, 'R+40'], [55, 'R+55']].forEach(([val, lbl]) => {
+      bar.append('span').style('left', xPct(val).toFixed(1) + '%').text(lbl);
+    });
+    axis.append('span').style('text-align', 'right').text('Shift');
+
+    const list = root.append('div').attr('class', 'cs-srows');
+    rows.forEach((r) => {
+      const row = list.append('div').attr('class', 'cs-srow');
+      row.append('span').attr('class', 'cs-srow-dist').text(r.district);
+      const svg = row.append('svg')
+        .attr('class', 'cs-srow-svg')
+        .attr('viewBox', `0 0 ${VW} ${VH}`)
+        .attr('role', 'img')
+        .attr('aria-label', r.contested
+          ? `${r.district}: shifted from ${fmtSignedMargin(r.m24)} in 2024 to ${fmtSignedMargin(r.m26)} in 2026, a D+${d3.format('.1f')(r.shiftD)} point shift (${r.note}).`
+          : `${r.district}: ${fmtSignedMargin(r.m26)} in 2026; ${r.note}.`);
+      // baseline & even line
+      svg.append('line').attr('x1', 0).attr('y1', VH / 2).attr('x2', VW).attr('y2', VH / 2)
+        .attr('stroke', 'var(--color-border-line)').attr('stroke-width', 1);
+      svg.append('line').attr('x1', x0).attr('y1', 2).attr('x2', x0).attr('y2', VH - 2)
+        .attr('stroke', 'var(--color-fg-muted)').attr('stroke-width', 1).attr('stroke-dasharray', '2 2');
+
+      const x24 = sx(r.m24), x26 = sx(r.m26);
+      // arrow shaft from 2024 to 2026
+      svg.append('line')
+        .attr('x1', x24 - 4).attr('y1', VH / 2)
+        .attr('x2', x26 + 5).attr('y2', VH / 2)
+        .attr('stroke', 'var(--dem)')
+        .attr('stroke-width', r.contested ? 2.2 : 1.5)
+        .attr('stroke-dasharray', r.contested ? null : '3 3');
+      // leftward arrowhead pointing into 2026 dot
+      svg.append('path')
+        .attr('d', `M${x26 + 9} ${VH / 2 - 3.5} L${x26 + 4} ${VH / 2} L${x26 + 9} ${VH / 2 + 3.5}`)
+        .attr('fill', 'none').attr('stroke', 'var(--dem)').attr('stroke-width', 1.8).attr('stroke-linejoin', 'round');
+      // 2024 hollow dot
+      svg.append('circle')
+        .attr('cx', x24).attr('cy', VH / 2).attr('r', 3.6)
+        .attr('fill', 'var(--color-bg)').attr('stroke', 'var(--rep)').attr('stroke-width', 1.8);
+      // 2026 solid dot
+      svg.append('circle')
+        .attr('cx', x26).attr('cy', VH / 2).attr('r', 4.2)
+        .attr('fill', r.party26 === 'D' ? 'var(--dem)' : 'var(--rep)')
+        .attr('stroke', 'var(--color-bg)').attr('stroke-width', 1.2);
+
+      row.append('span')
+        .attr('class', r.contested ? 'cs-srow-delta' : 'cs-srow-delta is-muted')
+        .text(r.contested ? `D+${d3.format('.1f')(r.shiftD)}` : 'No D ’24');
+      if (r.note) {
+        row.append('span').attr('class', 'cs-srow-note').text(`${fmtSignedMargin(r.m24)} → ${fmtSignedMargin(r.m26)} · ${r.note}`);
+      }
     });
   });
 })();
