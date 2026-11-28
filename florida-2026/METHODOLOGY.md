@@ -21,21 +21,24 @@ Used while Florida's 2026 results exist only by county (`run_florida.py`).
 5. **Backtest.** The within-county uniformity assumption predicts 2024 House results from 2024 presidential precincts with a mean error of 1.6 points (max 8.1, in safe FL-24; 3.3 in FL-27).
 6. **Monte Carlo.** Log-odds noise at the county × district cell (sd σ) and piece level (σ/2), county totals held fixed, 300 draws for σ ∈ {0.05, 0.10, 0.20}.
 
-### Results (unofficial election-night data, Nov 4 2026)
+### Results (certified county returns, Nov 16 2026)
 
-Unchanged districts (`build_geo.py`): 1–7 identical; 27 and 28 within 1.5% of area. These are pinned to their actual 2026 county × district results (`--anchor 1 2 3 4 5 6 7 27 28`).
+Unchanged districts (`build_geo.py`): 1–7 and 28 identical; 27 within 1.5% of area. On House votes, these are pinned to their actual 2026 county × district results (`--anchor 1 2 3 4 5 6 7 27 28`). Senate and Governor are left unanchored by default because district-level 2026 returns are not reported for statewide races (pinning them to House-derived proxy pieces injects 2026 House incumbency splits and zeroes out Monte Carlo variance).
 
 | Votes | Old 2022 map | New 2026 map | Old-map 90% range (σ = 0.10) |
 |---|---|---|---|
 | House | 9 D / 19 R | 8 D / 20 R | 8–10 D |
-| Senate | 9 D / 19 R | 7 D / 21 R | 8–9 D |
+| Senate | 10 D / 18 R | 7 D / 21 R | 9–11 D |
 | Governor | 10 D / 18 R | 8 D / 20 R | 9–11 D |
 
-- The seat the map took on House votes: old FL-15 (Tampa, modeled D+1.7, 75% in simulation), split among new 15, 14, 18 and 12.
+- The seat the map took on House votes: old FL-15 (Tampa, modeled D+1.7, 77% in simulation), split among new 15, 14, 18 and 12.
 - The four targeted seats (new 9, 14, 22, 25) went from D cores of 20+ points to D+0.5 to D+5.5.
+- On Senate and Governor, unchanged districts (notably FL-27) can differ between the old-map column (2024 presidential baseline, unanchored) and the new-map column (2026 House pieces shifted by county proxy gap), reflecting 2026 House candidate/incumbency effects rather than line changes.
 - Swing curves: at 2024's statewide House vote (42.8% D) the new map gives 4 D and the old map 8 D (its real 2024 result). At 2026's 49.5% the gap is 1. At 50% both give 12.
 
-**Correction log.** The first run used county swing without anchoring and gave 11 D on the old map. Against the unchanged districts it was unbiased on average (mean error 0.0) but overstated D by 0.9 pts in FL-7 and 2.5 in FL-27, flipping both. Anchoring removed those false flips.
+**Correction log.**
+- **Nov 4:** The first run used county swing without anchoring and gave 11 D on the old map. Against the unchanged districts it was unbiased on average (mean error 0.0) but overstated D by 0.9 pts in FL-7 and 2.5 in FL-27, flipping both. Anchoring removed those false flips.
+- **Nov 28 (certified rerun):** Reran on the Nov 16 DOS certified county file (+9,621 two-party House votes, post FL-27 machine recount) and restricted default anchoring to House so Senate/Governor Monte Carlo uncertainty is preserved. House seat counts are unchanged (9 D old vs 8 D new; all 28 seats certified).
 
 **File note:** the election-night file stores tickets as `CanNameFirst` = governor's surname, `CanNameLast` = running mate (e.g. Donalds/Avila, Jolly/Graham). Party totals are unaffected; Governor two-party R share is 50.66%, matching press tallies.
 
@@ -86,7 +89,7 @@ Where the two proxies disagree on a seat's winner, that seat is reported as **pr
 2. **Unofficial data first.** Preliminary results change. The pipeline reruns on certified files without code changes.
 3. **Ecological assumption.** Votes are assumed spread evenly by VAP within a precinct. Large rural precincts with uneven settlement are the main error source.
 4. **Incumbency is baked into House votes.** An incumbent's personal vote in their 2026 district gets redistributed into old-map districts they weren't running in.
-5. **Five seats uncalled** as of Nov 4. Final seat counts for the actual map can still move.
+5. **County-level returns only.** All 28 seats are certified (as of Nov 16, including FL-27 after its Nov 10 machine recount), but Florida DOS has not yet published the 2026 statewide precinct-level archive needed for Mode B.
 
 ## Data sources
 
