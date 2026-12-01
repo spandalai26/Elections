@@ -1,0 +1,3 @@
+source: https://www.nj.gov/state/elections/assets/pdf/periodic-report/2026/2026-1118-atlantic-periodic-report.pdf
+accessed: 2026-11-30
+status: unofficial

@@ -1,0 +1,5137 @@
+[
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "C": "U.S. Senator",
+  "K": "0004",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 649,
+  "PR": 617,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Cory BOOKER",
+   "Justin MURPHY",
+   "Veronica FERNANDEZ",
+   "Joanne KUNIANSKY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   "IND",
+   "SWP",
+   ""
+  ],
+  "PCT": [
+   66.2349154950257,
+   30.0944058857844,
+   2.11431088465339,
+   1.26390393536431,
+   0.292463799172212
+  ],
+  "V": [
+   166910,
+   75837,
+   5328,
+   3185,
+   737
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   251997
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "C": "House of Representatives CD6",
+  "K": "0005",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 391,
+  "PR": 375,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Frank PALLONE, Jr.",
+   "Hillary HERZIG",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   73.5026790168984,
+   25.9752561516157,
+   0.52206483148586
+  ],
+  "V": [
+   101652,
+   35923,
+   722
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   138297
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "C": "House of Representatives CD12",
+  "K": "0006",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 258,
+  "PR": 242,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Adam HAMAWY",
+   "Gregg MELE",
+   "Winston JORDAN",
+   "Andres JINETE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   "IND",
+   "GRE",
+   ""
+  ],
+  "PCT": [
+   62.8596268663337,
+   35.5594787129284,
+   0.658262435571012,
+   0.605920813335581,
+   0.316711171831336
+  ],
+  "V": [
+   70856,
+   40083,
+   742,
+   683,
+   357
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   112721
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "C": "County Surrogate",
+  "K": "0007",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 647,
+  "PR": 617,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Claribel CORTES",
+   "Harold V. KANE, Jr.",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   68.9499581535824,
+   30.8612275757784,
+   0.188814270639179
+  ],
+  "V": [
+   170536,
+   76330,
+   467
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   247333
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "C": "County Commissioners",
+  "K": "0008",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 647,
+  "PR": 617,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Leslie KOPPEL",
+   "Charles TOMARO",
+   "John 'Jack' MIKOLAJCZYK",
+   "Andrew ZABORNEY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   34.6777738927024,
+   34.5411828214235,
+   15.3906238817628,
+   15.2102745930384,
+   0.180144811072874
+  ],
+  "V": [
+   169592,
+   168924,
+   75268,
+   74386,
+   881
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   489051
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_1",
+  "SUBCAT": "Carteret",
+  "C": "Carteret Mayor",
+  "K": "0009",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 20,
+  "PR": 19,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Daniel J. REIMAN",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   98.4251968503937,
+   1.5748031496063,
+   0
+  ],
+  "V": [
+   4750,
+   76,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4826
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_1",
+  "SUBCAT": "Carteret",
+  "C": "Carteret Borough Council",
+  "K": "0010",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 20,
+  "PR": 19,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Susan R. NAPLES",
+   "Randy KRUM",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "",
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   49.851253718657,
+   49.3306417339567,
+   0.818104547386315,
+   0,
+   0
+  ],
+  "V": [
+   4692,
+   4643,
+   77,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9412
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_2",
+  "SUBCAT": "Cranbury",
+  "C": "Cranbury Township Committee",
+  "K": "0011",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Thomas SZCZUR, Jr.",
+   "Carol HARING",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   63.2482826300294,
+   36.702649656526,
+   0.0490677134445535
+  ],
+  "V": [
+   1289,
+   748,
+   1
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2038
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_3",
+  "SUBCAT": "Dunellen",
+  "C": "Dunellen Borough Council",
+  "K": "0012",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Douglas L. MEYER",
+   "David A. KRAEMER",
+   "Elizabeth VANDERMARK",
+   "Crisol-Iris LANTZ",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   31.1796488068438,
+   30.6393516434039,
+   19.2931112111661,
+   18.7303016659163,
+   0.157586672669968
+  ],
+  "V": [
+   1385,
+   1361,
+   857,
+   832,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4442
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "East Brunswick",
+  "C": "East Brunswick Township Council",
+  "K": "0013",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 41,
+  "PR": 40,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kevin T. McEVOY",
+   "Dana M. CONSOLI-WINSTON",
+   "James E. WENDELL",
+   "Vincent LE BLON",
+   "Girish VAZIRANI",
+   "Mina ABDO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   20.8242337525416,
+   20.3610964681075,
+   20.3102643271331,
+   13.3424956698547,
+   12.5762482114617,
+   12.4576398825213,
+   0.128021688380149
+  ],
+  "V": [
+   11061,
+   10815,
+   10788,
+   7087,
+   6680,
+   6617,
+   68
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   53116
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Helmetta",
+  "C": "Helmetta Borough Council",
+  "K": "0014",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sandra BOHINSKI",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "IND",
+   "",
+   "REP",
+   "REP",
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   92.798353909465,
+   7.20164609053498,
+   0,
+   0,
+   0,
+   0
+  ],
+  "V": [
+   451,
+   35,
+   0,
+   0,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   486
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_6",
+  "SUBCAT": "Highland Park",
+  "C": "Highland Park Borough Council",
+  "K": "0015",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Matthew B. HERSH",
+   "Jason S. POSTELNIK",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "",
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   49.1829144595965,
+   49.1040234419024,
+   1.71306209850107,
+   0,
+   0
+  ],
+  "V": [
+   4364,
+   4357,
+   152,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8873
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Jamesburg",
+  "C": "Jamesburg Borough Council",
+  "K": "0016",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Pamela E. PARKER",
+   "Thomas T. GOLETZ, Jr.",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "",
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   48.7712665406427,
+   48.4877126654064,
+   2.74102079395085,
+   0,
+   0
+  ],
+  "V": [
+   1032,
+   1026,
+   58,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2116
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Metuchen",
+  "C": "Metuchen Borough Council",
+  "K": "0017",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Chuck LOPEZ",
+   "Vinita JETHWANI",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "",
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   49.3782383419689,
+   48.6632124352332,
+   1.95854922279793,
+   0,
+   0
+  ],
+  "V": [
+   4765,
+   4696,
+   189,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9650
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_9",
+  "SUBCAT": "Middlesex Borough",
+  "C": "Middlesex Borough Council",
+  "K": "0018",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 11,
+  "PR": 10,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Vincent ROUSE",
+   "Vinnie LELLA",
+   "Michael CONAHAN",
+   "Kevin DOTEY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   27.2435210965946,
+   26.4189333904476,
+   23.4525594345684,
+   22.6493895909188,
+   0.23559648747055
+  ],
+  "V": [
+   2544,
+   2467,
+   2190,
+   2115,
+   22
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9338
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_10",
+  "SUBCAT": "Milltown",
+  "C": "Milltown Borough Council",
+  "K": "0019",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Keith W. COOK",
+   "Rachel FRIED",
+   "Kenneth GRAULICH",
+   "Gary S. POSNANSKY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   29.7864573827341,
+   27.3772586238365,
+   23.0516517612703,
+   19.6203686804161,
+   0.164263551743019
+  ],
+  "V": [
+   1632,
+   1500,
+   1263,
+   1075,
+   9
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5479
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_11",
+  "SUBCAT": "New Brunswick",
+  "C": "New Brunswick Mayor",
+  "K": "0020",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 29,
+  "PR": 28,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jim CAHILL",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   96.986301369863,
+   3.01369863013699,
+   0
+  ],
+  "V": [
+   5664,
+   176,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5840
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_11",
+  "SUBCAT": "New Brunswick",
+  "C": "New Brunswick City Council",
+  "K": "0021",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 29,
+  "PR": 28,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Rebecca H. ESCOBAR",
+   "Petra N. GASKINS",
+   "Matthew B. FERGUSON",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "DEM",
+   "",
+   "REP",
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   33.4052603954044,
+   32.8512276199918,
+   32.6646060535371,
+   1.07890593106666,
+   0,
+   0,
+   0
+  ],
+  "V": [
+   5728,
+   5633,
+   5601,
+   185,
+   0,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17147
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_12",
+  "SUBCAT": "North Brunswick",
+  "C": "North Brunswick Township Council",
+  "K": "0022",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 28,
+  "PR": 27,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Robert 'Bob' DAVIS",
+   "Rajesh MEHTA",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "",
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   49.7058823529412,
+   49.1331269349845,
+   1.1609907120743,
+   0,
+   0
+  ],
+  "V": [
+   9633,
+   9522,
+   225,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   19380
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_13",
+  "SUBCAT": "Perth Amboy",
+  "C": "Perth Amboy City Council",
+  "K": "0023",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 33,
+  "PR": 32,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Hailey CRUZ BATISTA",
+   "Milady TEJEDA",
+   "Kenneth L. GONZALEZ",
+   "Maria E. RODRIGUEZ",
+   "Jose AMARANTE",
+   "Aaron YUNES",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   27.8543945354719,
+   27.7376680645022,
+   25.5328347239635,
+   6.54100557693139,
+   6.23838139293589,
+   5.49479054083265,
+   0.600925165362501
+  ],
+  "V": [
+   6443,
+   6416,
+   5906,
+   1513,
+   1443,
+   1271,
+   139
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   23131
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Piscataway",
+  "C": "Piscataway Township Council Ward 1",
+  "K": "0024",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 12,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Shantell M. CHERRY",
+   "William LAWRENCE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   76.6653209527654,
+   22.9511505853855,
+   0.383528461849011
+  ],
+  "V": [
+   3798,
+   1137,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4954
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Piscataway",
+  "C": "Piscataway Township Council Ward 2",
+  "K": "0025",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 12,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dennis ESPINOSA",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   98.2549149547161,
+   1.74508504528385,
+   0
+  ],
+  "V": [
+   4448,
+   79,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4527
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Piscataway",
+  "C": "Piscataway Township Council Ward 3",
+  "K": "0026",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sharon CARMICHAEL",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   98.2531311799604,
+   1.74686882003955,
+   0
+  ],
+  "V": [
+   2981,
+   53,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3034
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Piscataway",
+  "C": "Piscataway Township Council Ward 4",
+  "K": "0027",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michele LOMBARDI",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   98.6153846153846,
+   1.38461538461538,
+   0
+  ],
+  "V": [
+   2564,
+   36,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2600
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_15",
+  "SUBCAT": "Plainsboro",
+  "C": "Plainsboro Township Committee",
+  "K": "0028",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Reeta N. SHARMA",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   98.4048209854661,
+   1.59517901453385,
+   0
+  ],
+  "V": [
+   5552,
+   90,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5642
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_16",
+  "SUBCAT": "Sayreville",
+  "C": "Sayreville Borough Council",
+  "K": "0029",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 36,
+  "PR": 35,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Bernie BAILEY",
+   "Dexter THOMAS",
+   "John ZEBROWSKI",
+   "Michael COLACI",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   32.1685434071922,
+   31.7471848892118,
+   18.5034507809662,
+   17.3519796585543,
+   0.228841264075554
+  ],
+  "V": [
+   8856,
+   8740,
+   5094,
+   4777,
+   63
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   27530
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_17",
+  "SUBCAT": "South Amboy",
+  "C": "South Amboy Mayor",
+  "K": "0030",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anthony CONRAD",
+   "Christopher J. SMIGA",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "IND",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   53.1885073580939,
+   46.5662228451296,
+   0.245269796776454,
+   0
+  ],
+  "V": [
+   1518,
+   1329,
+   7,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2854
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_17",
+  "SUBCAT": "South Amboy",
+  "C": "South Amboy City Council At-Large",
+  "K": "0031",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael 'Mickey' GROSS",
+   "Judith RASKOSHIN",
+   "Luis D. CRUZ",
+   "Brian H. McLAUGHLIN",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "IND",
+   "",
+   "REP"
+  ],
+  "PCT": [
+   32.0082120194102,
+   27.6969018290407,
+   20.3994027622247,
+   19.5035460992908,
+   0.391937290033595,
+   0
+  ],
+  "V": [
+   1715,
+   1484,
+   1093,
+   1045,
+   21,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5358
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_18",
+  "SUBCAT": "South Brunswick",
+  "C": "South Brunswick Mayor",
+  "K": "0032",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 31,
+  "PR": 30,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Charlie CARLEY",
+   "John G. O'SULLIVAN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   73.4394050231651,
+   26.2679834186784,
+   0.292611558156547
+  ],
+  "V": [
+   12047,
+   4309,
+   48
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16404
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_18",
+  "SUBCAT": "South Brunswick",
+  "C": "South Brunswick Township Council",
+  "K": "0033",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 31,
+  "PR": 30,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ken BIERMAN",
+   "Michael J. HAVARDANSKY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   73.239090350338,
+   26.5212046711739,
+   0.239704978488015
+  ],
+  "V": [
+   11916,
+   4315,
+   39
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16270
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_19",
+  "SUBCAT": "South Plainfield",
+  "C": "South Plainfield Mayor",
+  "K": "0034",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Matthew P. ANESH",
+   "Write-in",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "",
+   "DEM"
+  ],
+  "PCT": [
+   96.5969659696597,
+   3.4030340303403,
+   0
+  ],
+  "V": [
+   4712,
+   166,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4878
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_19",
+  "SUBCAT": "South Plainfield",
+  "C": "South Plainfield Borough Council",
+  "K": "0035",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 16,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Derryck C. WHITE",
+   "Christine NOONAN FAUSTINI",
+   "Write-in",
+   "No Nomination Made",
+   "No Nomination Made"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "",
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   49.0359897172237,
+   48.6932305055698,
+   2.27077977720651,
+   0,
+   0
+  ],
+  "V": [
+   4578,
+   4546,
+   212,
+   0,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9336
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_20",
+  "SUBCAT": "South River",
+  "C": "South River Borough Council",
+  "K": "0036",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 15,
+  "PR": 14,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Madelina RIVERA",
+   "Anita CHADHA",
+   "James F. HUTCHISON",
+   "Henry DZIEMIAN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   27.8046232205825,
+   27.3083453049497,
+   22.8157241739585,
+   21.9276479038788,
+   0.143659396630534
+  ],
+  "V": [
+   2129,
+   2091,
+   1747,
+   1679,
+   11
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7657
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_21",
+  "SUBCAT": "Spotswood",
+  "C": "Spotswood Borough Council",
+  "K": "0037",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 8,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dawn SCHWARTZ",
+   "Jose RIVERA",
+   "Collene WRONKO",
+   "Julian LEWIS",
+   "William KOKOSZKA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NON",
+   "NON",
+   "NON",
+   "NON",
+   "NON",
+   ""
+  ],
+  "PCT": [
+   27.3299527889491,
+   19.5139010316489,
+   19.0068193740164,
+   18.062598356356,
+   15.0900507081658,
+   0.996677740863787
+  ],
+  "V": [
+   1563,
+   1116,
+   1087,
+   1033,
+   863,
+   57
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5719
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_1",
+  "SUBCAT": "Carteret",
+  "C": "Carteret Board of Education",
+  "K": "0038",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 20,
+  "PR": 19,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dennis CHEREPSKI",
+   "Jeannie BELLINO",
+   "Claire PANAZZOLO",
+   "Bridget TURNER",
+   "Khalimah POOLE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   28.5981612562037,
+   28.4842567732487,
+   28.3378081523066,
+   7.51769587503051,
+   6.42746725246115,
+   0.634610690749329
+  ],
+  "V": [
+   3515,
+   3501,
+   3483,
+   924,
+   790,
+   78
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12291
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_1",
+  "SUBCAT": "Carteret",
+  "C": "Carteret Board of Education Unexpired",
+  "K": "0039",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 20,
+  "PR": 19,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Elham HUSSAIN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   98.9693446088795,
+   1.03065539112051
+  ],
+  "V": [
+   3745,
+   39
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3784
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_2",
+  "SUBCAT": "Cranbury",
+  "C": "Cranbury Board of Education",
+  "K": "0040",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 4,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Daniel SHINDELL",
+   "Christian GUIRNALDA",
+   "Write-in",
+   "No Petition Filed"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   45.5845548802288,
+   44.2617089739006,
+   10.1537361458706,
+   0
+  ],
+  "V": [
+   1275,
+   1238,
+   284,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2797
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_3",
+  "SUBCAT": "Dunellen",
+  "C": "Dunellen Board of Education",
+  "K": "0041",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 7,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jason B. ANDERSON",
+   "Shronda Kyi WISE-SCHIMPF",
+   "Write-in",
+   "No Petition Filed"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   52.0958083832335,
+   44.3912175648703,
+   3.51297405189621,
+   0
+  ],
+  "V": [
+   1305,
+   1112,
+   88,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2505
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_3",
+  "SUBCAT": "Dunellen",
+  "C": "Dunellen Board of Education Unexpired",
+  "K": "0042",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 7,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Heather GUIRGUIS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   98.8059701492537,
+   1.19402985074627
+  ],
+  "V": [
+   1324,
+   16
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1340
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_4",
+  "SUBCAT": "East Brunswick",
+  "C": "East Brunswick Board of Education",
+  "K": "0043",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 41,
+  "PR": 40,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Heather JAMES-ZUCKERMAN",
+   "Tim CUMMINGS",
+   "Laurie HERRICK",
+   "Antoinette EVOLA",
+   "Muhammad SAQEEB",
+   "Hena MUGHAL",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   21.4670375947526,
+   20.5099410428524,
+   19.8131747530691,
+   19.1597968403053,
+   10.247313749011,
+   8.47094254868431,
+   0.331793471325387
+  ],
+  "V": [
+   8411,
+   8036,
+   7763,
+   7507,
+   4015,
+   3319,
+   130
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   39181
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_5",
+  "SUBCAT": "Edison",
+  "C": "Edison Board of Education",
+  "K": "0044",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 79,
+  "PR": 78,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anjana R. PATEL",
+   "Wen HUANG",
+   "David T. SUCHOCKI, Sr.",
+   "Chang-Hui SHEN",
+   "Niket MULL",
+   "Bijal PARIKH",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   17.4192018523943,
+   17.0969856746314,
+   16.4567379447908,
+   16.430235315451,
+   16.1596295211393,
+   16.0047983707857,
+   0.432411320807354
+  ],
+  "V": [
+   12488,
+   12257,
+   11798,
+   11779,
+   11585,
+   11474,
+   310
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   71691
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_6",
+  "SUBCAT": "Highland Park",
+  "C": "Highland Park Board of Education",
+  "K": "0045",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sara PIXLEY",
+   "Nicole LONGORIA STANIO",
+   "Ethan SCHOOLMAN",
+   "Max WARREN",
+   "Robert SCOTT",
+   "Tim MacKINNON",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   20.0767472240366,
+   19.2929457870673,
+   16.4598301763553,
+   16.1087524493795,
+   15.4147615937296,
+   11.5529065969954,
+   1.09405617243632
+  ],
+  "V": [
+   2459,
+   2363,
+   2016,
+   1973,
+   1888,
+   1415,
+   134
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12248
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_7",
+  "SUBCAT": "Jamesburg",
+  "C": "Jamesburg Board of Education",
+  "K": "0046",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sarah GRAZIER",
+   "Yarona BOSTER",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   51.0899944102851,
+   47.1212968138625,
+   1.78870877585243
+  ],
+  "V": [
+   914,
+   843,
+   32
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1789
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_8",
+  "SUBCAT": "Metuchen",
+  "C": "Metuchen Board of Education",
+  "K": "0047",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Brian D. GLASSBERG",
+   "Hazel-Anne JOHNSON-MARCUS",
+   "Suneet Kiran BHATT",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   33.589824120603,
+   33.1972361809045,
+   31.4855527638191,
+   1.72738693467337
+  ],
+  "V": [
+   4278,
+   4228,
+   4010,
+   220
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12736
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_8",
+  "SUBCAT": "Metuchen",
+  "C": "Metuchen Board of Education Unexpired",
+  "K": "0048",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Najla AL-SWEEL",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   98.1562348374575,
+   1.84376516254246
+  ],
+  "V": [
+   4046,
+   76
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4122
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_9",
+  "SUBCAT": "Middlesex Borough",
+  "C": "Middlesex Board of Education",
+  "K": "0049",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 11,
+  "PR": 10,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Cheryl TARBOUS",
+   "Toni SICKLE",
+   "Hardik SHAH",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   35.3132310891604,
+   31.7650116974266,
+   31.1281518066025,
+   1.7936054068105
+  ],
+  "V": [
+   2717,
+   2444,
+   2395,
+   138
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7694
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_10",
+  "SUBCAT": "Milltown",
+  "C": "Milltown Board of Education",
+  "K": "0050",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JoAnne DEMETRIO",
+   "Mary O'MARA",
+   "Robert E. SCHAFFHAUSER",
+   "Gisela CIANCIA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   29.4816635935259,
+   28.1704568735915,
+   20.8154066789592,
+   20.3441917639828,
+   1.18828108994059
+  ],
+  "V": [
+   1439,
+   1375,
+   1016,
+   993,
+   58
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4881
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_11",
+  "SUBCAT": "Monroe",
+  "C": "Monroe Board of Education",
+  "K": "0051",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 44,
+  "PR": 43,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Peter TUFANO",
+   "Gail DiPANE",
+   "Christine SKURBE",
+   "Carmen ALVAREZ",
+   "Arsalan KHAN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   24.9060432085956,
+   22.7663646215213,
+   19.5799036222361,
+   16.4280279449402,
+   15.7847409559383,
+   0.534919646768578
+  ],
+  "V": [
+   10802,
+   9874,
+   8492,
+   7125,
+   6846,
+   232
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   43371
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_12",
+  "SUBCAT": "North Brunswick",
+  "C": "North Brunswick Board of Education",
+  "K": "0052",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 28,
+  "PR": 27,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Hayley TOTH",
+   "Richard D. LIGUORI",
+   "Write-in",
+   "No Petition Filed"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   49.037913340935,
+   43.5433295324971,
+   7.41875712656785,
+   0
+  ],
+  "V": [
+   6881,
+   6110,
+   1041,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14032
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_13",
+  "SUBCAT": "Old Bridge",
+  "C": "Old Bridge Board of Education",
+  "K": "0053",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 57,
+  "PR": 54,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kristina MAZZONE",
+   "Elena FRANCISCO",
+   "Salvatore DiPRIMA",
+   "Matthew SULIKOWSKI",
+   "Mireille CAMEAU-WICKS",
+   "Ronald VARRIAL",
+   "Angela CUOZZO",
+   "Anuj SHARMA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   22.2428306463119,
+   15.6227707233557,
+   12.7478955628478,
+   12.5148618442954,
+   12.49346078851,
+   9.78741617919817,
+   9.39268559471156,
+   4.90559756503543,
+   0.292481095734056
+  ],
+  "V": [
+   9354,
+   6570,
+   5361,
+   5263,
+   5254,
+   4116,
+   3950,
+   2063,
+   123
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   42054
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_14",
+  "SUBCAT": "Perth Amboy",
+  "C": "Perth Amboy Board of Education",
+  "K": "0054",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 33,
+  "PR": 32,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Marisol GONZALEZ",
+   "Kevin KOWITSKI",
+   "Yestin A. SURIEL",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   39.9204537084776,
+   29.8666863077263,
+   28.5851071665316,
+   1.62775281726449
+  ],
+  "V": [
+   5420,
+   4055,
+   3881,
+   221
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13577
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_14",
+  "SUBCAT": "Perth Amboy",
+  "C": "Perth Amboy Board of Education Unexpired",
+  "K": "0055",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 33,
+  "PR": 32,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Megan A. ODUYELA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   98.4248523299059,
+   1.57514767009407
+  ],
+  "V": [
+   4499,
+   72
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4571
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_15",
+  "SUBCAT": "Piscataway",
+  "C": "Piscataway Board of Education",
+  "K": "0056",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 43,
+  "PR": 39,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Loretta RIVERS",
+   "Rebecca McLELLAND-CRAWLEY",
+   "Inieka STAFFORD",
+   "John CABICO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   29.7642572852014,
+   29.5193297893067,
+   29.2243034874335,
+   10.5819811294497,
+   0.910128308608645
+  ],
+  "V": [
+   10694,
+   10606,
+   10500,
+   3802,
+   327
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   35929
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_16",
+  "SUBCAT": "Plainsboro",
+  "C": "Plainsboro Board of Education",
+  "K": "0057",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 14,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Loi MOLIGA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   97.819083023544,
+   2.18091697645601
+  ],
+  "V": [
+   3947,
+   88
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4035
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_17",
+  "SUBCAT": "Sayreville",
+  "C": "Sayreville Board of Education",
+  "K": "0058",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 36,
+  "PR": 35,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Eloy FERNANDEZ",
+   "Alison NAPOLITANO",
+   "Eileen PABON",
+   "Atef M. GHALY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   28.4681914280223,
+   28.2990582356333,
+   26.915241206996,
+   15.5948491255045,
+   0.722660003843936
+  ],
+  "V": [
+   7406,
+   7362,
+   7002,
+   4057,
+   188
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   26015
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_17",
+  "SUBCAT": "Sayreville",
+  "C": "Sayreville Board of Education Unexpired",
+  "K": "0059",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 36,
+  "PR": 35,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "John WALSH",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   98.8479839719509,
+   1.15201602804909
+  ],
+  "V": [
+   7894,
+   92
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7986
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_18",
+  "SUBCAT": "South Amboy",
+  "C": "South Amboy Board of Education",
+  "K": "0060",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joseph K. SZARO",
+   "Gabriella GRANDE-PEREZ",
+   "Sodeli MICHELLE",
+   "Louis KWIATEK",
+   "Roberto INCLAN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   24.4183694112887,
+   24.3172162654259,
+   21.646773214647,
+   16.9128059882662,
+   12.1586081327129,
+   0.546226987659316
+  ],
+  "V": [
+   1207,
+   1202,
+   1070,
+   836,
+   601,
+   27
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4943
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_18",
+  "SUBCAT": "South Amboy",
+  "C": "South Amboy Board of Education Unexpired",
+  "K": "0061",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Mitchell HALL",
+   "Nektarios TSOUKAS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   63.573543928924,
+   36.0315893385982,
+   0.394866732477789
+  ],
+  "V": [
+   1288,
+   730,
+   8
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2026
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_19",
+  "SUBCAT": "South Brunswick",
+  "C": "South Brunswick Board of Education",
+  "K": "0062",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 31,
+  "PR": 30,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Mike MITCHELL",
+   "Raja KRISHNA",
+   "Maryam PAL",
+   "Magesh KAMALAKANNAN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   28.7880286100399,
+   27.6047331817133,
+   24.0185899337486,
+   18.962391641122,
+   0.626256633376182
+  ],
+  "V": [
+   8734,
+   8375,
+   7287,
+   5753,
+   190
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   30339
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_20",
+  "SUBCAT": "South Plainfield",
+  "C": "South Plainfield Board of Education",
+  "K": "0063",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 16,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Keith BOTH",
+   "Ernie GIANNAKIS",
+   "Pio PENNISI",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   33.7685541506322,
+   32.8202308960968,
+   31.6176470588235,
+   1.7935678944475
+  ],
+  "V": [
+   4914,
+   4776,
+   4601,
+   261
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14552
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_21",
+  "SUBCAT": "South River",
+  "C": "South River Board of Education",
+  "K": "0064",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 15,
+  "PR": 14,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "John BUDZIN",
+   "Elizabeth DaSILVA LELL",
+   "Jennifer YONG YOW",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   34.5583596214511,
+   34.416403785489,
+   29.8738170347003,
+   1.15141955835962
+  ],
+  "V": [
+   2191,
+   2182,
+   1894,
+   73
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6340
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_22",
+  "SUBCAT": "Spotswood and Helmetta",
+  "C": "Spotswood & Helmetta Board of Education",
+  "K": "0065",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Write-in",
+   "No Petition Filed"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   100,
+   0
+  ],
+  "V": [
+   349,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   349
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Board of Education",
+  "SUBCATKEY": "C_4_23",
+  "SUBCAT": "Woodbridge",
+  "C": "Woodbridge Board of Education",
+  "K": "0066",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 76,
+  "PR": 75,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Marie ANDERSON",
+   "Frank DellaPIETRO III",
+   "Nazam MOHAMMED",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NP",
+   "NP",
+   "NP",
+   "NP"
+  ],
+  "PCT": [
+   35.0733173319349,
+   34.0123842756006,
+   29.4156800258174,
+   1.49861836664717
+  ],
+  "V": [
+   17389,
+   16863,
+   14584,
+   743
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   49579
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Public Question",
+  "SUBCATKEY": "C_5_1",
+  "SUBCAT": "Old Bridge",
+  "C": "Old Bridge Public Question",
+  "K": "0067",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 57,
+  "PR": 54,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No",
+   "Yes"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NO",
+   "YES"
+  ],
+  "PCT": [
+   59.6539875821327,
+   40.3460124178673
+  ],
+  "V": [
+   9896,
+   6693
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16589
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Public Question",
+  "SUBCATKEY": "C_5_2",
+  "SUBCAT": "Sayreville",
+  "C": "Sayreville Public Question",
+  "K": "0068",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 36,
+  "PR": 35,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "YES",
+   "NO"
+  ],
+  "PCT": [
+   75.550446546998,
+   24.449553453002
+  ],
+  "V": [
+   8544,
+   2765
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11309
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ }
+]

@@ -1,0 +1,3 @@
+source: https://unioncountyvotes.com/wp-content/uploads/2026/11/2026-GEN.-District-Report-Official-Results-11-25-26-1.pdf
+accessed: 2026-11-30
+status: certified (county official results)

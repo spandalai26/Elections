@@ -1,0 +1,3 @@
+source: https://www.nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-candidates-us-house-0904.pdf
+accessed: 2026-11-30
+status: certified (candidate list, no votes)

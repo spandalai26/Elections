@@ -1,0 +1,6641 @@
+[
+ {
+  "CATKEY": "C_1",
+  "CAT": "FEDERAL",
+  "C": "MEMBER OF THE UNITED STATES SENATE",
+  "K": "0004",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 420,
+  "PR": 418,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Justin MURPHY",
+   "DEM Cory BOOKER",
+   "IND Veronica FERNANDEZ",
+   "IND Joanne KUNIANSKY",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "NOC",
+   "NOD",
+   ""
+  ],
+  "PCT": [
+   53.1177733157931,
+   44.8618708024649,
+   1.26981928962127,
+   0.594982575180595,
+   0.155554016940156
+  ],
+  "V": [
+   115077,
+   97191,
+   2751,
+   1289,
+   337
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   216645
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "FEDERAL",
+  "C": "HOUSE OF REPRESENTATIVES 2ND CONGRESSIONAL DISTRICT",
+  "K": "0005",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 80,
+  "PR": 79,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Jeff VAN DREW",
+   "DEM Zack MULLOCK",
+   "IND Ramon MORA, JR.",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "NOC",
+   ""
+  ],
+  "PCT": [
+   57.3530688427815,
+   41.572619150968,
+   1.0092021876899,
+   0.0651098185606389
+  ],
+  "V": [
+   26426,
+   19155,
+   465,
+   30
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   46076
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "FEDERAL",
+  "C": "HOUSE OF REPRESENTATIVES 4TH CONGRESSIONAL DISTRICT",
+  "K": "0006",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 340,
+  "PR": 339,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Christopher H. SMITH",
+   "DEM Rachel PEACE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   62.6783203318727,
+   37.2009031979509,
+   0.12077647017638
+  ],
+  "V": [
+   107425,
+   63759,
+   207
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   171391
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "COUNTY",
+  "C": "MEMBER OF THE BOARD OF COMMISSIONERS",
+  "K": "0007",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 418,
+  "PR": 418,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Frank SADEGHI",
+   "DEM Kia C. PHUA",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   60.1769234813112,
+   39.6562847980578,
+   0.166791720631037
+  ],
+  "V": [
+   125916,
+   82978,
+   349
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   209243
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - BARNEGAT",
+  "K": "0008",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Alfonso CIRULLI",
+   "REP Joseph MARTE",
+   "DEM Cassandra LICATA-LINK",
+   "DEM Marianne P. CLEMENTE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   26.938200883538,
+   26.9527646973154,
+   23.0156803728336,
+   23.0108257682412,
+   0.0825282780717511
+  ],
+  "V": [
+   5549,
+   5552,
+   4741,
+   4740,
+   17
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   20599
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - BARNEGAT LIGHT",
+  "K": "0009",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Ed WELLINGTON",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.4615384615385,
+   0,
+   1.53846153846154
+  ],
+  "V": [
+   320,
+   0,
+   5
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   325
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - BARNEGAT LIGHT",
+  "K": "0010",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Mary Ellen FOLEY",
+   "REP Daniel MALAY",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   50.4983388704319,
+   47.0099667774086,
+   0,
+   0,
+   2.49169435215947
+  ],
+  "V": [
+   304,
+   283,
+   0,
+   0,
+   15
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   602
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL 1 YR. UNEXPIRED TERM - BARNEGAT LIGHT",
+  "K": "0011",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Joseph SABURN",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.051948051948,
+   0,
+   1.94805194805195
+  ],
+  "V": [
+   302,
+   0,
+   6
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   308
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - BAY HEAD",
+  "K": "0012",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Jennifer BARNES-GAMBERT",
+   "REP James GATES",
+   "DEM Susan DUFFY",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   34.5183486238532,
+   34.2889908256881,
+   28.7844036697248,
+   0,
+   2.40825688073395
+  ],
+  "V": [
+   301,
+   299,
+   251,
+   0,
+   21
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   872
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - BEACH HAVEN",
+  "K": "0013",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Catherine 'Kitty' SNYDER",
+   "Jaime BAUMILLER",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   50.4326328800989,
+   46.4771322620519,
+   3.0902348578492
+  ],
+  "V": [
+   408,
+   376,
+   25
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   809
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - BEACHWOOD",
+  "K": "0014",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Steven KOMSA",
+   "REP Thomas PRINCE",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   48.0290943219146,
+   47.9821679962459,
+   0,
+   0,
+   3.98873768183951
+  ],
+  "V": [
+   2047,
+   2045,
+   0,
+   0,
+   170
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4262
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - EAGLESWOOD",
+  "K": "0015",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Michelle SYSOL",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.1481481481482,
+   0,
+   1.85185185185185
+  ],
+  "V": [
+   477,
+   0,
+   9
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   486
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - ISLAND HEIGHTS",
+  "K": "0016",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Rolf WEBER",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   97.2936400541272,
+   2.7063599458728
+  ],
+  "V": [
+   719,
+   20
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   739
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - ISLAND HEIGHTS",
+  "K": "0017",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kristofor SABEY",
+   "Lynn PENDLETON",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   48.5034535686876,
+   50.4221028396009,
+   1.07444359171144
+  ],
+  "V": [
+   632,
+   657,
+   14
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1303
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - JACKSON",
+  "K": "0018",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 34,
+  "PR": 34,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jennifer KUHN",
+   "Elliott SHEM-TOV",
+   "Brandon A. Rose",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   39.6218966576015,
+   47.1839635055707,
+   12.8783226598824,
+   0.315817176945346
+  ],
+  "V": [
+   9033,
+   10757,
+   2936,
+   72
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   22798
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - JACKSON",
+  "K": "0019",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 34,
+  "PR": 34,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Brian McCARRON",
+   "John 'Pojo' PEJOSKI",
+   "Christopher POLLAK",
+   "Amanda TROMBETTA",
+   "Paul G. SARTI",
+   "Casey V. JACKSON",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   "NOF",
+   "NOF",
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   19.1361851622236,
+   19.2441046129825,
+   28.2680076232463,
+   24.1601800188285,
+   4.4384744322748,
+   4.51654382218548,
+   0.236504328258823
+  ],
+  "V": [
+   8334,
+   8381,
+   12311,
+   10522,
+   1933,
+   1967,
+   103
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   43551
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - LACEY",
+  "K": "0020",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 18,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Peggy Sue JULIANO",
+   "DEM Brett MURPHY",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   60.4955384215542,
+   39.2272372866672,
+   0.277224291778567
+  ],
+  "V": [
+   6983,
+   4528,
+   32
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11543
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - LAKEHURST",
+  "K": "0021",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Hailey RUTLEDGE",
+   "REP Robert McCARTHY",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   48.4137931034483,
+   48.2758620689655,
+   0,
+   0,
+   3.31034482758621
+  ],
+  "V": [
+   351,
+   350,
+   0,
+   0,
+   24
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   725
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - LAKEWOOD",
+  "K": "0022",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 47,
+  "PR": 47,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Deborah FUENTES",
+   "REP Moshe B. RAITZIK",
+   "DEM Raymond COLES",
+   "DEM Samantha L. STOKES",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   33.8257634133991,
+   21.100372074591,
+   35.12252042007,
+   8.97162105633958,
+   0.979723035600273
+  ],
+  "V": [
+   15364,
+   9584,
+   15953,
+   4075,
+   445
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   45421
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "BOARD OF FIRE COMMISSIONERS - LAKEWOOD",
+  "K": "0023",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 47,
+  "PR": 47,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dovid BENDER",
+   "Larry S. 'Levi' LOIGMAN",
+   "Harrison PFEFFER",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   46.8388909596582,
+   16.3345471227457,
+   35.3040685838805,
+   1.52249333371563
+  ],
+  "V": [
+   16336,
+   5697,
+   12313,
+   531
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   34877
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - LAVALLETTE",
+  "K": "0024",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Walter G. LaCICERO",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.5972540045767,
+   0,
+   2.40274599542334
+  ],
+  "V": [
+   853,
+   0,
+   21
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   874
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - LAVALLETTE",
+  "K": "0025",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Anita ZALOM",
+   "REP David FINTER",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   48.8862131246237,
+   49.0668272125226,
+   0,
+   0,
+   2.0469596628537
+  ],
+  "V": [
+   812,
+   815,
+   0,
+   0,
+   34
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1661
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - LITTLE EGG HARBOR",
+  "K": "0026",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP John KEHM",
+   "REP Suzanne A. MUSTO-CARRARA",
+   "DEM Leah POINSETT",
+   "DEM Gabriel FRANCO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   29.3330901574564,
+   29.278375585142,
+   20.7429023040914,
+   20.5605203963767,
+   0.0851115569335522
+  ],
+  "V": [
+   4825,
+   4816,
+   3412,
+   3382,
+   14
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16449
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - MANCHESTER",
+  "K": "0027",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 40,
+  "PR": 40,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kenneth SEDA",
+   "Mariah L. PROKOP",
+   "Joseph T. HANKINS",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   26.2689075630252,
+   19.327731092437,
+   54.1008403361345,
+   0.302521008403361
+  ],
+  "V": [
+   4689,
+   3450,
+   9657,
+   54
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17850
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - MANCHESTER",
+  "K": "0028",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 40,
+  "PR": 40,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sandra L. GRAVATT-DRAKE",
+   "Judith L. NOONAN",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   50.5816601117781,
+   48.4992755123163,
+   0.91906437590561
+  ],
+  "V": [
+   12218,
+   11715,
+   222
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   24155
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - MANTOLOKING",
+  "K": "0029",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP E. Laurence WHITE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.5806451612903,
+   0,
+   2.41935483870968
+  ],
+  "V": [
+   121,
+   0,
+   3
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   124
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - MANTOLOKING",
+  "K": "0030",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Anthony AMARANTE",
+   "REP George S. DIEHL, III",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   50,
+   49.2063492063492,
+   0,
+   0,
+   0.793650793650794
+  ],
+  "V": [
+   126,
+   124,
+   0,
+   0,
+   2
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   252
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - OCEAN",
+  "K": "0031",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Kenneth BAULDERSTONE",
+   "DEM Janet E. BUCCELLA",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   63.8787602552416,
+   35.6882406563355,
+   0.432999088422972
+  ],
+  "V": [
+   2803,
+   1566,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4388
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - OCEAN GATE",
+  "K": "0032",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Robert CURTIN",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   95.4379562043796,
+   0,
+   4.56204379562044
+  ],
+  "V": [
+   523,
+   0,
+   25
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   548
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - OCEAN GATE",
+  "K": "0033",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Mark HAUG",
+   "REP Richard ZIESER",
+   "DEM Susan M. MAURO",
+   "DEM Dennis J. O'LEARY",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   27.9835390946502,
+   27.5034293552812,
+   20.3017832647462,
+   24.2112482853224,
+   0
+  ],
+  "V": [
+   408,
+   401,
+   296,
+   353,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1458
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - PINE BEACH",
+  "K": "0034",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Lori McGEE",
+   "REP Richard 'Ritty' POLHEMUS",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   47.2647702407002,
+   48.5776805251641,
+   0,
+   0,
+   4.15754923413567
+  ],
+  "V": [
+   648,
+   666,
+   0,
+   0,
+   57
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1371
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF THE TOWNSHIP COMMITTEE - PLUMSTED",
+  "K": "0035",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Sebastian D'AMICO",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.2972972972973,
+   0,
+   2.7027027027027
+  ],
+  "V": [
+   2376,
+   0,
+   66
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2442
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "BOARD OF FIRE COMMISSIONERS - PLUMSTED",
+  "K": "0036",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ted HAEFNER",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   98.7676056338028,
+   1.23239436619718
+  ],
+  "V": [
+   2244,
+   28
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2272
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - POINT PLEASANT",
+  "K": "0037",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Robert A. SABOSIK",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.4424552429668,
+   0,
+   2.55754475703325
+  ],
+  "V": [
+   5715,
+   0,
+   150
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5865
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - POINT PLEASANT",
+  "K": "0038",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Joseph P. VENI",
+   "REP Valerie C. COULSON",
+   "DEM Megan JEDRY",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   34.7655381880139,
+   38.7213867693903,
+   25.7204237350915,
+   0,
+   0.79265130750426
+  ],
+  "V": [
+   4693,
+   5227,
+   3472,
+   0,
+   107
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13499
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - POINT PLEASANT BEACH",
+  "K": "0039",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP June S. CUZZO",
+   "REP Arthur GANT",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   48.4346224677716,
+   46.8876611418048,
+   0,
+   0,
+   4.67771639042357
+  ],
+  "V": [
+   1315,
+   1273,
+   0,
+   0,
+   127
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2715
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - SEASIDE HEIGHTS",
+  "K": "0040",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Michael CARBONE",
+   "REP Robert TRIANO",
+   "DEM Daric APAI",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   36.6863905325444,
+   38.4615384615385,
+   23.5502958579882,
+   0,
+   1.30177514792899
+  ],
+  "V": [
+   310,
+   325,
+   199,
+   0,
+   11
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   845
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - SEASIDE PARK",
+  "K": "0041",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Joseph C. CONNOR",
+   "REP Gerald 'Jerry' ROTONDA",
+   "DEM Michael SPADAFINO",
+   "DEM Annette R. DORMAN",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   33.5772707705553,
+   32.8024106758502,
+   17.3913043478261,
+   16.1429186396901,
+   0.086095566078347
+  ],
+  "V": [
+   780,
+   762,
+   404,
+   375,
+   2
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2323
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - SHIP BOTTOM",
+  "K": "0042",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP William FENIMORE",
+   "DEM NO NOMINATION MADE",
+   "IND James F. ULRICH",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "NOC",
+   ""
+  ],
+  "PCT": [
+   60.6153846153846,
+   0,
+   38,
+   1.38461538461538
+  ],
+  "V": [
+   394,
+   0,
+   247,
+   9
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   650
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - SHIP BOTTOM",
+  "K": "0043",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Edward ENGLISH",
+   "REP David HARTMAN",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   47.3799126637555,
+   47.3799126637555,
+   0,
+   0,
+   5.24017467248908
+  ],
+  "V": [
+   434,
+   434,
+   0,
+   0,
+   48
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   916
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - SOUTH TOMS RIVER",
+  "K": "0044",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Oscar CRADLE",
+   "DEM GiGi ESPARZA",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   49.8868778280543,
+   49.7737556561086,
+   0.339366515837104
+  ],
+  "V": [
+   441,
+   440,
+   3
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   884
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - SOUTH TOMS RIVER",
+  "K": "0045",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Sandford ROSS",
+   "REP Crystal WURST",
+   "DEM Christina MERTZ",
+   "DEM Jacqueline A. BURNS",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   23.7209302325581,
+   22.5581395348837,
+   26.5697674418605,
+   26.9186046511628,
+   0.232558139534884
+  ],
+  "V": [
+   408,
+   388,
+   457,
+   463,
+   4
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1720
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - SURF CITY",
+  "K": "0046",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP William HODGSON",
+   "REP Lee LIEBER",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   47.9009687836383,
+   48.6544671689989,
+   0,
+   0,
+   3.44456404736276
+  ],
+  "V": [
+   445,
+   452,
+   0,
+   0,
+   32
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   929
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MAYOR - TUCKERTON",
+  "K": "0047",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Michael DUPUIS, SR.",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   96.6139954853273,
+   0,
+   3.38600451467269
+  ],
+  "V": [
+   856,
+   0,
+   30
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   886
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "MUNICIPAL",
+  "C": "MEMBER OF COUNCIL - TUCKERTON",
+  "K": "0048",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Renee GIOIELLO",
+   "REP Donald ROCHESKEY",
+   "DEM NO NOMINATION MADE",
+   "DEM NO NOMINATION MADE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   48.1781376518219,
+   49.6818970503181,
+   0,
+   0,
+   2.13996529786003
+  ],
+  "V": [
+   833,
+   859,
+   0,
+   0,
+   37
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1729
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - BARNEGAT",
+  "K": "0049",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Doreen CONTINANZA",
+   "Richard QUELCH",
+   "Sandra CHURNEY",
+   "George FEDORCZYK, JR.",
+   "Ronald TOLA",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   23.9870626286386,
+   18.9297265510144,
+   22.6815642458101,
+   19.0414583945898,
+   14.3898853278448,
+   0.970302852102323
+  ],
+  "V": [
+   4079,
+   3219,
+   3857,
+   3238,
+   2447,
+   165
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17005
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - BAY HEAD",
+  "K": "0050",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Christine Marie HESSE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   96.3824289405685,
+   3.61757105943152
+  ],
+  "V": [
+   373,
+   14
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   387
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "SRHSD MEMBER OF THE BOARD OF EDUCATION - BEACH HAVEN",
+  "K": "0051",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Paul F. SHARKEY",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   99.1130820399113,
+   0.886917960088692
+  ],
+  "V": [
+   447,
+   4
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   451
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - BEACH HAVEN",
+  "K": "0052",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jennifer TOMLINSON",
+   "Deborah HARKNESS",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOG",
+   "NOG",
+   ""
+  ],
+  "PCT": [
+   48.1707317073171,
+   51.3414634146341,
+   0.48780487804878
+  ],
+  "V": [
+   395,
+   421,
+   4
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   820
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - BERKELEY",
+  "K": "0053",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 40,
+  "PR": 40,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Thomas GUARASCIO",
+   "Chloe BURRIS",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   50.7817458028039,
+   47.8797669185946,
+   1.33848727860151
+  ],
+  "V": [
+   8802,
+   8299,
+   232
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17333
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - BRICK",
+  "K": "0054",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 57,
+  "PR": 57,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Nicole OROZCO",
+   "Stephanie MURANO",
+   "Alison KENNEDY",
+   "Robert (Bob) SABO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   27.0087015481975,
+   27.3872753983501,
+   28.3817380494971,
+   16.7081026104645,
+   0.51418239349079
+  ],
+  "V": [
+   9560,
+   9694,
+   10046,
+   5914,
+   182
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   35396
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - EAGLESWOOD",
+  "K": "0055",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jennifer ZAPPIA",
+   "Isabella PHARO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   45.3536754507628,
+   52.9819694868239,
+   1.66435506241331
+  ],
+  "V": [
+   327,
+   382,
+   12
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   721
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "CRSD BOARD OF EDUCATION 1 YR. UNEXP TERM - ISLAND HEIGHTS",
+  "K": "0056",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "A. Robert KING",
+   "Arron RUSTICI",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   45.1798561151079,
+   54.6762589928058,
+   0.143884892086331
+  ],
+  "V": [
+   314,
+   380,
+   1
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   695
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - ISLAND HEIGHTS",
+  "K": "0057",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Maureen DeSANTO",
+   "Ashley E. EDWARDS",
+   "Bob PAPAGEORGIOU",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOG",
+   "NOG",
+   "NOG",
+   ""
+  ],
+  "PCT": [
+   41.0336726703211,
+   34.5340642129992,
+   23.9624119028974,
+   0.469851213782302
+  ],
+  "V": [
+   524,
+   441,
+   306,
+   6
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1277
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 1 YR. UNEXPIRED TERM - ISLAND HEIGHTS",
+  "K": "0058",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ralph FLORIO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOG",
+   ""
+  ],
+  "PCT": [
+   98.3498349834984,
+   1.65016501650165
+  ],
+  "V": [
+   596,
+   10
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   606
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - JACKSON",
+  "K": "0059",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 34,
+  "PR": 34,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Tara RIVERA",
+   "Corrine LUCAS",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOG",
+   "NOG",
+   ""
+  ],
+  "PCT": [
+   50.0830531134789,
+   47.2227849126929,
+   2.69416197382814
+  ],
+  "V": [
+   12362,
+   11656,
+   665
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   24683
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - LACEY",
+  "K": "0060",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 18,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Regina C. DISCENZA",
+   "Paul J. VELEZ",
+   "Kerry OPITZ",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   40.8630830255779,
+   34.9678566543564,
+   23.3347011352756,
+   0.834359184790042
+  ],
+  "V": [
+   5975,
+   5113,
+   3412,
+   122
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14622
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 1 YR. UNEXPIRED TERM - LACEY",
+  "K": "0061",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 18,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kimberly S. KLAUS",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   97.5,
+   2.5
+  ],
+  "V": [
+   6474,
+   166
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6640
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - LAKEHURST",
+  "K": "0062",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joel MERKIN",
+   "Deborah PEASE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   51.1940298507463,
+   47.3134328358209,
+   1.49253731343284
+  ],
+  "V": [
+   343,
+   317,
+   10
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   670
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - LAKEWOOD",
+  "K": "0063",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 47,
+  "PR": 47,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Samuel MELNIK",
+   "Harriet GOLDBERG",
+   "NO PETITION FILED",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   39.3019205769089,
+   37.4156834850009,
+   0,
+   23.2823959380902
+  ],
+  "V": [
+   16023,
+   15254,
+   0,
+   9492
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   40769
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - LAVALLETTE",
+  "K": "0064",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Matthew SCHLOSSER",
+   "Steven SHOHFI",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   53.0559167750325,
+   45.6436931079324,
+   1.30039011703511
+  ],
+  "V": [
+   816,
+   702,
+   20
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1538
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 1 YR. UNEXPIRED TERM - LAVALLETTE",
+  "K": "0065",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Carly LaCICERO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   98.3539094650206,
+   1.64609053497942
+  ],
+  "V": [
+   717,
+   12
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   729
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "PRSD MEMBER OF THE BRD OF ED - LITTLE EGG HARBOR",
+  "K": "0066",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Stephanie JOHNSON",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   95.3707336210279,
+   4.62926637897215
+  ],
+  "V": [
+   4862,
+   236
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5098
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "PRSD BOARD OF ED 2 YR. UNEXP TERM - LITTLE EGG HARBOR",
+  "K": "0067",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "NO PETITION FILED",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   278
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   278
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - LITTLE EGG HARBOR",
+  "K": "0068",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dennis S. O'KEEFE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   95.8797770700637,
+   4.12022292993631
+  ],
+  "V": [
+   4817,
+   207
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5024
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "LBICSD MEMBER OF THE BOARD OF EDUCATION - LONG BEACH",
+  "K": "0069",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Danielle R.W. HAGLER",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   98.3792544570502,
+   1.62074554294976
+  ],
+  "V": [
+   1214,
+   20
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1234
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - MANCHESTER",
+  "K": "0070",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 40,
+  "PR": 40,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Laura WINGLER",
+   "Gloria ADKINSON",
+   "PaulaAnn FAZIO",
+   "Timothy POSS",
+   "Paula NOWAKOWSKI",
+   "Steven GIORDANO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOG",
+   "NOG",
+   "NOG",
+   "NOG",
+   "NOG",
+   "NOG",
+   ""
+  ],
+  "PCT": [
+   20.6685669862659,
+   17.9346981083182,
+   18.5384814718839,
+   13.5164550401658,
+   13.6382482508422,
+   15.2889349572428,
+   0.414615185281161
+  ],
+  "V": [
+   7976,
+   6921,
+   7154,
+   5216,
+   5263,
+   5900,
+   160
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   38590
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - OCEAN",
+  "K": "0071",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Patricia FUCHS",
+   "Kelly A. ZUZIC",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   52.0956899960459,
+   46.2633451957295,
+   1.64096480822459
+  ],
+  "V": [
+   2635,
+   2340,
+   83
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5058
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 1 YR. UNEXPIRED TERM - OCEAN",
+  "K": "0072",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "NO PETITION FILED",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   165
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   165
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "CRSD MEMBER OF THE BOARD OF EDUCATION - OCEAN GATE",
+  "K": "0073",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Richard J. CASEY",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   93.3333333333333,
+   6.66666666666667
+  ],
+  "V": [
+   420,
+   30
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   450
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - OCEAN GATE",
+  "K": "0074",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Scott VOSPER",
+   "Alexander LONG",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   48.5714285714286,
+   45.974025974026,
+   5.45454545454545
+  ],
+  "V": [
+   374,
+   354,
+   42
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   770
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 1 YR. UNEXPIRED TERM - OCEAN GATE",
+  "K": "0075",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "NO PETITION FILED",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   97
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   97
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - PLUMSTED",
+  "K": "0076",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kristy WISNIEWSKI",
+   "Kathryn A. KOVACS",
+   "Angelica THOMPSON",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   36.0531803962461,
+   38.6339937434828,
+   22.7320125130344,
+   2.5808133472367
+  ],
+  "V": [
+   1383,
+   1482,
+   872,
+   99
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3836
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 2 YR. UNEXPIRED TERM - PLUMSTED",
+  "K": "0077",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Caroline CONEVERY",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   90.7072792978833,
+   9.29272070211668
+  ],
+  "V": [
+   1757,
+   180
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1937
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - POINT PLEASANT",
+  "K": "0078",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Natalie GAGLIARDI-LEVINE",
+   "Melissa BERMAN",
+   "Joseph MAZZARO",
+   "John A. DAPKINS, JR.",
+   "Daniel GAUDETTE",
+   "Nicole CAPOANO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   21.7798812175204,
+   9.4097995545657,
+   20.1559020044543,
+   13.2145508537491,
+   13.9940608760208,
+   20.898292501856,
+   0.547512991833704
+  ],
+  "V": [
+   2347,
+   1014,
+   2172,
+   1424,
+   1508,
+   2252,
+   59
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   10776
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - POINT PLEASANT BEACH",
+  "K": "0079",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Scott LEE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   95.2,
+   4.8
+  ],
+  "V": [
+   1190,
+   60
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1250
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "CRSD MEMBER OF THE BOARD OF EDUCATION - SEASIDE HEIGHTS",
+  "K": "0080",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael GRAICHEN",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   97.9710144927536,
+   2.02898550724638
+  ],
+  "V": [
+   338,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   345
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - SEASIDE HEIGHTS",
+  "K": "0081",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Erik HERSHEY",
+   "Matthew WRIGHT",
+   "Meghan CABALAR",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   43.6482084690554,
+   27.8501628664495,
+   28.1758957654723,
+   0.325732899022801
+  ],
+  "V": [
+   268,
+   171,
+   173,
+   2
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   614
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "CRSD MEMBER OF THE BOARD OF EDUCATION - SEASIDE PARK",
+  "K": "0082",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "NO PETITION FILED",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   181
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   181
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - SEASIDE PARK",
+  "K": "0083",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jason HANRAHAN",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   92.0689655172414,
+   7.93103448275862
+  ],
+  "V": [
+   534,
+   46
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   580
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "LBICSD MEMBER OF THE BOARD OF EDUCATION - SHIP BOTTOM",
+  "K": "0084",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jason D. CAPELLI",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   98.0629539951574,
+   1.93704600484262
+  ],
+  "V": [
+   405,
+   8
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   413
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "SRHSD MEMBER OF THE BOARD OF EDUCATION - STAFFORD",
+  "K": "0085",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 21,
+  "PR": 21,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Paul METZGER",
+   "Heather TATUR",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   47.7753141167775,
+   51.2860310421286,
+   0.938654841093865
+  ],
+  "V": [
+   6464,
+   6939,
+   127
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13530
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - STAFFORD",
+  "K": "0086",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 21,
+  "PR": 21,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Bonnie STROUSE",
+   "Brian FENLON, JR.",
+   "Gregory GIOE",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   34.7497489561862,
+   32.5405633951694,
+   31.9856244384546,
+   0.724063210189736
+  ],
+  "V": [
+   6575,
+   6157,
+   6052,
+   137
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   18921
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "BOARD OF ED 1 YR. UNEXPIRED TERM - STAFFORD",
+  "K": "0087",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 21,
+  "PR": 21,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Keith MOLLEMA",
+   "Taylor BRENNAN",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   45.4455164585698,
+   53.9585698070375,
+   0.595913734392736
+  ],
+  "V": [
+   3203,
+   3803,
+   42
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7048
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "LBICSD MEMBER OF THE BOARD OF EDUCATION - SURF CITY",
+  "K": "0088",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael RUSSO",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   98.8839285714286,
+   1.11607142857143
+  ],
+  "V": [
+   443,
+   5
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   448
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "TRRSD MEMBER OF THE BOARD OF EDUCATION - TOMS RIVER",
+  "K": "0089",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 63,
+  "PR": 63,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ashley LAMB",
+   "Gerard NAPPI",
+   "James CAPONE",
+   "Anthony L. COLUCCI",
+   "Laura PICURRO",
+   "Elizabeth HUBER",
+   "Kristen HANSON",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   17.1162320306292,
+   13.1098750270895,
+   16.9399696597558,
+   13.394495412844,
+   16.3100483999133,
+   13.5028534277252,
+   8.99516000866864,
+   0.631366033374269
+  ],
+  "V": [
+   11847,
+   9074,
+   11725,
+   9271,
+   11289,
+   9346,
+   6226,
+   437
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   69215
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "PRSD MEMBER OF THE BOARD OF EDUCATION - TUCKERTON",
+  "K": "0090",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "David HEWITT",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOE",
+   ""
+  ],
+  "PCT": [
+   97.3076923076923,
+   2.69230769230769
+  ],
+  "V": [
+   759,
+   21
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   780
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "BOARD OF EDUCATION",
+  "C": "MEMBER OF THE BOARD OF EDUCATION - TUCKERTON",
+  "K": "0091",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "NO PETITION FILED",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "NOF",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   46
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   46
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "PUBLIC QUESTIONS",
+  "C": "COUNTY QUESTION NO. 1",
+  "K": "0092",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 418,
+  "PR": 418,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   60.159118392182,
+   39.840881607818
+  ],
+  "V": [
+   109945,
+   72812
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   182757
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "PUBLIC QUESTIONS",
+  "C": "PUBLIC QUESTION - Twp of Lacey",
+  "K": "0093",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 18,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   16.1583276216587,
+   83.8416723783413
+  ],
+  "V": [
+   1886,
+   9786
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11672
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "PUBLIC QUESTIONS",
+  "C": "PUBLIC QUESTION - Twp of Lakewood",
+  "K": "0094",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 47,
+  "PR": 47,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   30.8833370510819,
+   69.1166629489181
+  ],
+  "V": [
+   5538,
+   12394
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17932
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "PUBLIC QUESTIONS",
+  "C": "PUBLIC QUESTION - Twp of Ocean",
+  "K": "0095",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   53.9029033793432,
+   46.0970966206568
+  ],
+  "V": [
+   2265,
+   1937
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4202
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "PUBLIC QUESTIONS",
+  "C": "PUBLIC QUESTION - Boro of Point Pleasant Beach",
+  "K": "0096",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   64.898177920686,
+   35.101822079314
+  ],
+  "V": [
+   1211,
+   655
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1866
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ }
+]

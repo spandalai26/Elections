@@ -1,0 +1,2739 @@
+[
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "SUBCATKEY": "C_1_1",
+  "SUBCAT": "Federal",
+  "C": "United States Senator",
+  "K": "0004",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 468,
+  "PR": 468,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JUSTIN MURPHY",
+   "CORY BOOKER",
+   "VERONICA FERNANDEZ",
+   "JOANNE KUNIANSKY",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "N-C",
+   "N-D",
+   ""
+  ],
+  "PCT": [
+   17.412876858997,
+   77.162573282672,
+   2.95937952916291,
+   2.11915860394062,
+   0.346011725227519
+  ],
+  "V": [
+   26672,
+   118193,
+   4533,
+   3246,
+   530
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   153174
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "SUBCATKEY": "C_1_1",
+  "SUBCAT": "Federal",
+  "C": "Member of the House of Representatives- 8th Congressional",
+  "K": "0005",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 326,
+  "PR": 326,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ROB MENENDEZ",
+   "CRAIG HONTS",
+   "ARISTOTLE ELIOPOULOS",
+   "Da'SHONE HUGHEY",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "N-D",
+   "N-E",
+   "N-F",
+   ""
+  ],
+  "PCT": [
+   86.8355231590661,
+   4.92481087868672,
+   4.63895950098517,
+   2.75029861259992,
+   0.850407848662113
+  ],
+  "V": [
+   85058,
+   4824,
+   4544,
+   2694,
+   833
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   97953
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "SUBCATKEY": "C_1_1",
+  "SUBCAT": "Federal",
+  "C": "Member of the House of Representatives- 9th Congressional",
+  "K": "0006",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 43,
+  "PR": 43,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ROSIE PINO",
+   "NELIDA POU",
+   "TERRISA BUKOVINAC",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "N-E",
+   ""
+  ],
+  "PCT": [
+   29.9031199938973,
+   68.365245251354,
+   1.5104126935693,
+   0.221222061179342
+  ],
+  "V": [
+   3920,
+   8962,
+   198,
+   29
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13109
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "SUBCATKEY": "C_1_1",
+  "SUBCAT": "Federal",
+  "C": "Member of the House of Representatives- 10th Congressional",
+  "K": "0007",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 99,
+  "PR": 99,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "CARMEN BUCCO",
+   "LaMONICA R. McIVER",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   12.3959905569101,
+   87.2479585123263,
+   0.356050930763574
+  ],
+  "V": [
+   3203,
+   22544,
+   92
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   25839
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Register",
+  "K": "0008",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 468,
+  "PR": 468,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "QAMAR RAZA",
+   "JEFFREY DUBLIN",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   16.1310635796898,
+   83.5351902772822,
+   0.333746143028064
+  ],
+  "V": [
+   23055,
+   119391,
+   477
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   142923
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 1st",
+  "K": "0009",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 57,
+  "PR": 57,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "KENNETH KOPACZ",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.7250118054462,
+   1.27498819455375
+  ],
+  "V": [
+   12544,
+   162
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12706
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 2nd",
+  "K": "0010",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 56,
+  "PR": 56,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "BILL O'DEA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.8729840015545,
+   1.1270159984455
+  ],
+  "V": [
+   15265,
+   174
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   15439
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 3rd",
+  "K": "0011",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 57,
+  "PR": 57,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "PAM JOHNSON",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   99.1410014665829,
+   0.858998533417138
+  ],
+  "V": [
+   14196,
+   123
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14319
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 4th",
+  "K": "0012",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 50,
+  "PR": 50,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YRAIDA APONTE-LIPSKI",
+   "AARON WEINER",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "N-E",
+   ""
+  ],
+  "PCT": [
+   74.0155334514239,
+   25.5211881727756,
+   0.463278375800518
+  ],
+  "V": [
+   10864,
+   3746,
+   68
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14678
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 5th",
+  "K": "0013",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 52,
+  "PR": 52,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "RON BAUTISTA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.016048524673,
+   1.98395147532697
+  ],
+  "V": [
+   15513,
+   314
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   15827
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 6th",
+  "K": "0014",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 45,
+  "PR": 45,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "FANNY CEDE\u00d1O",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   99.3770110221127,
+   0.622988977887314
+  ],
+  "V": [
+   14516,
+   91
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14607
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 7th",
+  "K": "0015",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 46,
+  "PR": 46,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "CARIDAD RODRIGUEZ",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   98.9875506224689,
+   1.01244937753112
+  ],
+  "V": [
+   13199,
+   135
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13334
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 8th",
+  "K": "0016",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 48,
+  "PR": 48,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ROBERT P. BASELICE",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   99.3069797044056,
+   0.693020295594371
+  ],
+  "V": [
+   14043,
+   98
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14141
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "County Commissioner - 9th",
+  "K": "0017",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 57,
+  "PR": 57,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ANMOL GOPALAK",
+   "ALEX VALDEZ",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   24.0692149492944,
+   75.5762002694844,
+   0.35458478122119
+  ],
+  "V": [
+   3394,
+   10657,
+   50
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14101
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_1",
+  "SUBCAT": "Bayonne",
+  "C": "City of Bayonne - BOE-3 YRS ",
+  "K": "0032",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 51,
+  "PR": 51,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "MELISSA ALEXANDER",
+   "ROBYN KOPACZ",
+   "SCOTT CUBBERLY",
+   "REMONDA 'RONA' YACOUB",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   15.3175535278706,
+   29.8626795555154,
+   28.0919685608456,
+   24.8306080043364,
+   1.89719035143193
+  ],
+  "V": [
+   3391,
+   6611,
+   6219,
+   5497,
+   420
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   22138
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_1",
+  "SUBCAT": "Bayonne",
+  "C": "City of Bayonne - BOE-1 YR ",
+  "K": "0039",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 51,
+  "PR": 51,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "AMANDA KLICH",
+   "JOHN 'JACK' HLADIK",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   33.9297910121568,
+   65.018440103811,
+   1.05176888403224
+  ],
+  "V": [
+   2484,
+   4760,
+   77
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7321
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_2",
+  "SUBCAT": "East Newark",
+  "C": "Council at-Large Borough of East Newark",
+  "K": "0019",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ACACIO De OLIVEIRA",
+   "JEANNE ZINCAVAGE",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   50.1831501831502,
+   49.8168498168498,
+   0
+  ],
+  "V": [
+   274,
+   272,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   546
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_2",
+  "SUBCAT": "East Newark",
+  "C": "Borough of East Newark - BOE-3 YRS ",
+  "K": "0033",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "GENESIS SANTOS",
+   "LISA DITCHKUS",
+   "HEATHER LEONE",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   32.2901849217639,
+   29.302987197724,
+   30.0142247510669,
+   8.39260312944523
+  ],
+  "V": [
+   227,
+   206,
+   211,
+   59
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   703
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_2",
+  "SUBCAT": "East Newark",
+  "C": "East Newark Board of Education Question",
+  "K": "0041",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YES",
+   "NO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   27.1341463414634,
+   72.8658536585366
+  ],
+  "V": [
+   89,
+   239
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   328
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_3",
+  "SUBCAT": "Guttenberg",
+  "C": "Council at-Large Town of Guttenberg",
+  "K": "0020",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JUANA MALAVE",
+   "WILLIAM HOKIEN",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   49.7513739858676,
+   49.856058623397,
+   0.39256739073541
+  ],
+  "V": [
+   1901,
+   1905,
+   15
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3821
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_3",
+  "SUBCAT": "Guttenberg",
+  "C": "Town of Guttenberg - BOE-3 YRS ",
+  "K": "0034",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "SUKAINA TEHFA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   86.3868986693961,
+   13.6131013306039
+  ],
+  "V": [
+   844,
+   133
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   977
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_3",
+  "SUBCAT": "Guttenberg",
+  "C": "Town of Guttenberg Public Question",
+  "K": "0042",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YES",
+   "NO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   82.3360184119678,
+   17.6639815880322
+  ],
+  "V": [
+   1431,
+   307
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1738
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Harrison",
+  "C": "Mayor Town of Harrison",
+  "K": "0018",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 12,
+  "PR": 12,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JAMES A. FIFE",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   89.9180619878874,
+   10.0819380121126
+  ],
+  "V": [
+   2524,
+   283
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2807
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Harrison",
+  "C": "Town of Harrison Council - Ward 1",
+  "K": "0021",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JESUS R. HUARANGA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   87.4274661508704,
+   12.5725338491296
+  ],
+  "V": [
+   452,
+   65
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   517
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Harrison",
+  "C": "Town of Harrison Council - Ward 2",
+  "K": "0024",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JOE DIACO",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   93.9644970414201,
+   6.03550295857988
+  ],
+  "V": [
+   794,
+   51
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   845
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Harrison",
+  "C": "Town of Harrison Council - Ward 3",
+  "K": "0027",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JAMES T. WOODS",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   91.820580474934,
+   8.17941952506596
+  ],
+  "V": [
+   696,
+   62
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   758
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Harrison",
+  "C": "Town of Harrison Council - Ward 4",
+  "K": "0030",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JAMES P. DORAN",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   96.9745222929936,
+   3.02547770700637
+  ],
+  "V": [
+   609,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   628
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Hoboken",
+  "C": "City of Hoboken - BOE-3 YRS ",
+  "K": "0035",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 42,
+  "PR": 42,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "SHEILLAH DALLARA",
+   "ADRIAN OXMAN",
+   "SHARYN ANGLEY",
+   "PATRICIA WAITERS",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   29.1681022931741,
+   29.0991922208185,
+   28.7010451360974,
+   11.3778186133762,
+   1.65384173653382
+  ],
+  "V": [
+   7619,
+   7601,
+   7497,
+   2972,
+   432
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   26121
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_6",
+  "SUBCAT": "Jersey City",
+  "C": "City of Jersey City - BOE-3 YRS",
+  "K": "0036",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 191,
+  "PR": 191,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JESSICA TAUBE",
+   "DANIELLE WALKER",
+   "CHLOE WILLIAMS",
+   "GEORGE P. BLOUNT",
+   "DE'JON MORRIS",
+   "ALPA PATEL",
+   "JULIETTA VOGT",
+   "VIDESH A. BAHADUR",
+   "FERNANDO GARCIA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   18.0796040350066,
+   19.3623799003237,
+   17.3534398602477,
+   7.15374471218894,
+   7.43461953450136,
+   6.5166384079193,
+   7.21625648666701,
+   6.88828375207659,
+   7.52710270770179,
+   2.46793060336707
+  ],
+  "V": [
+   21113,
+   22611,
+   20265,
+   8354,
+   8682,
+   7610,
+   8427,
+   8044,
+   8790,
+   2882
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   116778
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_6",
+  "SUBCAT": "Jersey City",
+  "C": "City of Jersey City - BOE-1 YR ",
+  "K": "0040",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 191,
+  "PR": 191,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "GINA VERDIBELLO",
+   "VANESSA RODRIGUEZ",
+   "ZEBEDAYO MASONGO",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   51.0849936350987,
+   31.5284644305634,
+   15.6132508363184,
+   1.77329109801948
+  ],
+  "V": [
+   17256,
+   10650,
+   5274,
+   599
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   33779
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Kearny",
+  "C": "Town of Kearny Council - Ward 1",
+  "K": "0022",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 8,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "GEORGE A. ZAPATA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.3053892215569,
+   2.69461077844311
+  ],
+  "V": [
+   1300,
+   36
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1336
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Kearny",
+  "C": "Town of Kearny Council - Ward 2",
+  "K": "0025",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JULIO HUANCAYA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.7060322854715,
+   2.29396771452846
+  ],
+  "V": [
+   1150,
+   27
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1177
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Kearny",
+  "C": "Town of Kearny Council - Ward 3",
+  "K": "0028",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "DARIUSZ BYSTROWSKI",
+   "SARAH BONILLA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   33.2588454376164,
+   66.4059590316574,
+   0.335195530726257
+  ],
+  "V": [
+   893,
+   1783,
+   9
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2685
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Kearny",
+  "C": "Town of Kearny Council - Ward 4",
+  "K": "0031",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ORLANDO MIRANDA",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   97.8341584158416,
+   2.16584158415842
+  ],
+  "V": [
+   1581,
+   35
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1616
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Kearny",
+  "C": "Town of Kearny - BOE-3 YRS ",
+  "K": "0037",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 30,
+  "PR": 30,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "SAMANTHA PARIS",
+   "LAURA CIFELLI-PETTIGREW",
+   "S.J. ZIBBIE VISCUSO",
+   "ANN RODRIGUES",
+   "MACKENZIE ELLIOTT",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   22.4956861320498,
+   22.8680410498592,
+   20.1979838343475,
+   18.0092634638089,
+   13.9406048496958,
+   2.48842067023885
+  ],
+  "V": [
+   2477,
+   2518,
+   2224,
+   1983,
+   1535,
+   274
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11011
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Secaucus",
+  "C": "Town of Secaucus Council - Ward 1",
+  "K": "0023",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JOHN GERBASIO",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "N-F",
+   ""
+  ],
+  "PCT": [
+   97.1947194719472,
+   2.80528052805281
+  ],
+  "V": [
+   589,
+   17
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   606
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Secaucus",
+  "C": "Town of Secaucus Council - Ward 2",
+  "K": "0026",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "JAMES J. CLANCY Sr.",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "N-F",
+   ""
+  ],
+  "PCT": [
+   96.4533538936006,
+   3.54664610639938
+  ],
+  "V": [
+   1251,
+   46
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1297
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Secaucus",
+  "C": "Town of Secaucus Council - Ward 3",
+  "K": "0029",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ORIETTA TRINGALI",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "N-F",
+   ""
+  ],
+  "PCT": [
+   97.737556561086,
+   2.26244343891403
+  ],
+  "V": [
+   1080,
+   25
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1105
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Secaucus",
+  "C": "Town of Secaucus - BOE-3 YRS ",
+  "K": "0038",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "ANTHONY GRANIERE",
+   "DINA KHIRY GERBASIO",
+   "KATHERINE NGUYEN",
+   "Write-In Vote"
+  ],
+  "CHAggId": null,
+  "P": [
+   "BOE",
+   "BOE",
+   "BOE",
+   ""
+  ],
+  "PCT": [
+   30.7374338624339,
+   33.614417989418,
+   31.9775132275132,
+   3.67063492063492
+  ],
+  "V": [
+   1859,
+   2033,
+   1934,
+   222
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6048
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ }
+]

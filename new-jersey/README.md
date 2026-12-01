@@ -1,0 +1,30 @@
+# New Jersey 2026 County Election Analysis
+
+Data ingestion and analysis pipeline comparing November 3, 2026 New Jersey statewide election results across all 21 counties against 2017–2025 certified baselines.
+
+## Setup & Commands
+
+Requires Python 3.12+ and [`uv`](https://docs.astral.sh/uv/).
+
+```powershell
+# Refresh 2026 Clarity ENR county summaries
+uv run python -m src.clarity
+
+# Parse 2026 Clarity summaries + county clerk PDFs into data/processed/sen26_county_official.csv
+uv run python -m src.county_2026
+
+# Build 2017-2026 county margins table into data/processed/county_margins.csv
+uv run python -m src.build_county_table
+
+# Quality checks
+uv run pytest -q
+uv run ruff check src tests
+uv run ruff format --check src tests
+uv run mypy --strict src tests
+```
+
+## Raw Data Provenance
+
+Small archival sources (2017–2025 NJ DOS certified statewide PDFs, 2026 Clarity ENR JSONs, the hand-transcribed DDHQ fallback CSV, Warren County's browser-saved PDF, and all `.source.txt` provenance sidecars) are committed under `data/raw/`.
+
+Larger re-downloadable PDFs (`data/raw/2026/county_pdf/` except `warren.pdf`, and `data/raw/2026/periodic/*.pdf`) are ignored by git; see each file's corresponding `.source.txt` sidecar for the official source URL to re-download locally.

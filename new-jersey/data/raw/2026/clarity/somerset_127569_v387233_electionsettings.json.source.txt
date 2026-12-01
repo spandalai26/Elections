@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Somerset/127569/387233/json/en/electionsettings.json
+accessed: 2026-11-30
+status: unofficial (county clerk / board of elections Clarity ENR; websiteupdatedat: 11/18/2026 1:08:31 PM EST)

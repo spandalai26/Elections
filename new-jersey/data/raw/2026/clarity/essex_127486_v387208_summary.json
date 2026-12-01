@@ -1,0 +1,3679 @@
+[
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "United States Senator",
+  "K": "1",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 578,
+  "PR": 571,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Justin MURPHY",
+   "Cory BOOKER",
+   "Joanne KUNIANSKY",
+   "Veronica FERNANDEZ"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "",
+   ""
+  ],
+  "PCT": [
+   17.1394027536238,
+   80.1647968950548,
+   1.25590828846904,
+   1.43989206285236
+  ],
+  "V": [
+   39126,
+   183001,
+   2867,
+   3287
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   228281
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Member of the House of Representatives (8th Congressional District)",
+  "K": "2",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 57,
+  "PR": 56,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Rob MENENDEZ",
+   "Aristotle ELIOPOULOS",
+   "Da'Shone HUGHEY",
+   "Craig HONTS"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   92.6767287848452,
+   2.64900662251656,
+   2.82612043739412,
+   1.84814415524411
+  ],
+  "V": [
+   12035,
+   344,
+   367,
+   240
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12986
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Member of the House of Representatives (10th Congressional District)",
+  "K": "3",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 290,
+  "PR": 285,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Carmen BUCCO",
+   "LaMonica R. McIVER"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM"
+  ],
+  "PCT": [
+   10.5095925672686,
+   89.4904074327314
+  ],
+  "V": [
+   10452,
+   89000
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   99452
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Member of the House of Representatives (11th Congressional District)",
+  "K": "4",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 231,
+  "PR": 230,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joe HATHAWAY",
+   "Analilia MEJIA",
+   "Alan B. BOND"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   27.787053336479,
+   71.2102789321816,
+   1.00266773133949
+  ],
+  "V": [
+   30623,
+   78478,
+   1105
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   110206
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "County Executive",
+  "K": "5",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 575,
+  "PR": 571,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Maritza MATHEWS",
+   "Joseph N. DiVINCENZO, Jr."
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM"
+  ],
+  "PCT": [
+   15.4825480520066,
+   84.5174519479934
+  ],
+  "V": [
+   34355,
+   187540
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   221895
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Board of County Comissioners At Large",
+  "K": "6",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 4,
+  "TP": 575,
+  "PR": 571,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Demetrius ELEY",
+   "Daniela FERREIRA ALMEIDA",
+   "Douglas FREEMAN",
+   "Sahwa DeFRANK",
+   "Christine McGRATH",
+   "Abdur R. YASIN",
+   "Deborah ENGEL",
+   "Wayne RICHARDSON",
+   "Wynnie-Fred VICTOR HINDS"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   4.40187571003843,
+   4.82499818713592,
+   4.74897875323294,
+   4.32331826641851,
+   20.7489545817118,
+   19.9523821034058,
+   20.4649392086244,
+   20.0439921684272,
+   0.490561021005052
+  ],
+  "V": [
+   36422,
+   39923,
+   39294,
+   35772,
+   171681,
+   165090,
+   169331,
+   165848,
+   4059
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   827420
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Board of County Comissioners (1st County Commissioner District)",
+  "K": "7",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 86,
+  "PR": 82,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Wilson A. PICHARDO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   16902
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16902
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Board of County Comissioners (2nd County Commissioner District)",
+  "K": "8",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 111,
+  "PR": 111,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "A'Dorian MURRAY- THOMAS"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   35460
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   35460
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Board of County Comissioners (3rd County Commissioner District)",
+  "K": "9",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 115,
+  "PR": 115,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Medinah MUHAMMAD"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   36491
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   36491
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Board of County Comissioners (4th County Commissioner District)",
+  "K": "10",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 134,
+  "PR": 134,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Adam KRAEMER",
+   "Leonard M. LUCIANO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM"
+  ],
+  "PCT": [
+   35.0628729069096,
+   64.9371270930904
+  ],
+  "V": [
+   21861,
+   40487
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   62348
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Board of County Comissioners (5th County Commissioner District)",
+  "K": "11",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 129,
+  "PR": 129,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Frank CONTELLA",
+   "Carlos POMARES"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM"
+  ],
+  "PCT": [
+   21.4350078846587,
+   78.5649921153413
+  ],
+  "V": [
+   11418,
+   41850
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   53268
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Belleville Ward 2 - Township Council (Unexpired Term)",
+  "K": "12",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 8,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Thomas GRAZIANO"
+  ],
+  "CHAggId": null,
+  "P": [
+   ""
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   1892
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1892
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Bloomfield Ward 1 - Township Council",
+  "K": "13",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 11,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Rosalee GONZALEZ"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   4114
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4114
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Bloomfield Ward 2 - Township Council",
+  "K": "14",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 12,
+  "PR": 12,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Greg BABULA"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   5132
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5132
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Bloomfield Ward 3 - Township Council",
+  "K": "15",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 12,
+  "PR": 12,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sarah CRUZ"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   3486
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3486
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Caldwell - Mayor",
+  "K": "16",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Garrett C. JONES",
+   "Kenneth JURGENSEN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM"
+  ],
+  "PCT": [
+   47.8864353312303,
+   52.1135646687697
+  ],
+  "V": [
+   1518,
+   1652
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3170
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Caldwell - Borough Council",
+  "K": "17",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Andrew POLLARA",
+   "Brian BAMBRICK",
+   "Jonathan R. SAGALOW",
+   "Mark HEFTLER"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   24.3536546441111,
+   24.0025534631344,
+   26.0293648260453,
+   25.6144270667092
+  ],
+  "V": [
+   1526,
+   1504,
+   1631,
+   1605
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6266
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Essex Fells - Borough Council",
+  "K": "18",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "John KING",
+   "Bernard J. D'AVELLA"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   49.530007230658,
+   50.469992769342
+  ],
+  "V": [
+   685,
+   698
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1383
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Fairfield - Municipal Public Question",
+  "K": "629",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YES",
+   "NO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   45.3066332916145,
+   54.6933667083855
+  ],
+  "V": [
+   1086,
+   1311
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2397
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Fairfield - Township Council",
+  "K": "19",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Peter CAMPISI",
+   "Michael LATTIMER"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   49.0744821507272,
+   50.9255178492728
+  ],
+  "V": [
+   2227,
+   2311
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4538
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Glen Ridge - Borough Council",
+  "K": "20",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "David LEFKOVITS",
+   "LoriJeane MOODY"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   49.7846465670129,
+   50.2153534329871
+  ],
+  "V": [
+   1965,
+   1982
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3947
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Livingston - Township Council",
+  "K": "21",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 26,
+  "PR": 26,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Timothy S. FOLEY",
+   "Edward MEINHARDT",
+   "Ketan K. BHUPTANI",
+   "Stacey ABENSTEIN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   16.1251828470244,
+   28.1122488259296,
+   27.604126568635,
+   28.158441758411
+  ],
+  "V": [
+   4189,
+   7303,
+   7171,
+   7315
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   25978
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Maplewood - Township Committee",
+  "K": "22",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 21,
+  "PR": 21,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Victor De LUCA",
+   "John T. SULLIVAN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   50.6586114687531,
+   49.3413885312469
+  ],
+  "V": [
+   10230,
+   9964
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   20194
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Millburn - Township Committee",
+  "K": "23",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Frank SACCOMANDI",
+   "Ben STOLLER",
+   "Beth ZALL",
+   "Bill BRAZELL"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   26.4362478439697,
+   26.5689266286321,
+   23.8490115430543,
+   23.1458139843439
+  ],
+  "V": [
+   3985,
+   4005,
+   3595,
+   3489
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   15074
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Montclair - Council-At-Large (Unexpired Term)",
+  "K": "24",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 41,
+  "PR": 41,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Mariana HORTA",
+   "Antoinette (Toni) MARTIN",
+   "Kyle PORRO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   43.2374350086655,
+   37.0883882149047,
+   19.6741767764298
+  ],
+  "V": [
+   6237,
+   5350,
+   2838
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   14425
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "North Caldwell - Mayor",
+  "K": "25",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kenneth TILTON"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   1845
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1845
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "North Caldwell - Borough Council",
+  "K": "26",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anthony FLORIA- CALLORI",
+   "Aimee LUERS- FRANCO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   51.0457885811193,
+   48.9542114188807
+  ],
+  "V": [
+   1806,
+   1732
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3538
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Roseland - Mayor",
+  "K": "27",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "James R. SPANGO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   2151
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2151
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Roseland - Borough Council",
+  "K": "28",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Aaron ZABLOW",
+   "Jennifer ZABLOW",
+   "Chris BARDI",
+   "John BIRONT"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM"
+  ],
+  "PCT": [
+   18.7693898655636,
+   19.4071009996553,
+   31.6959669079628,
+   30.1275422268183
+  ],
+  "V": [
+   1089,
+   1126,
+   1839,
+   1748
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5802
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Verona - Township Council Vacancy (Unexpired Term)",
+  "K": "29",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 11,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jason WOODS",
+   "Katherine HARTWYK",
+   "Jacqueline 'Jackie' ROSA",
+   "Corey SCHOR"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   9.69718186591983,
+   42.8671451076492,
+   16.8562926658498,
+   30.5793803605811
+  ],
+  "V": [
+   554,
+   2449,
+   963,
+   1747
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5713
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Caldwell - Mayor",
+  "K": "30",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joseph TEMPESTA, Jr."
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP"
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   2863
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2863
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Caldwell - Township Council",
+  "K": "31",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael DOCTEROFF",
+   "Kathy L. CANALE"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP"
+  ],
+  "PCT": [
+   50.3802634019662,
+   49.6197365980338
+  ],
+  "V": [
+   2716,
+   2675
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5391
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Orange - Mayor",
+  "K": "32",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 37,
+  "PR": 37,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joe KRAKOVIAK",
+   "Tammy WILLIAMS",
+   "Susan McCARTNEY",
+   "Susan SCARPA",
+   "Joyce L. RUDIN",
+   "Phillip A. ORPHANIDIS",
+   "Brian ROCK"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   9.23315176759586,
+   22.0602371034925,
+   14.5626401794297,
+   4.12261027448467,
+   33.5148990708106,
+   4.83285271814589,
+   11.6736088860408
+  ],
+  "V": [
+   1729,
+   4131,
+   2727,
+   772,
+   6276,
+   905,
+   2186
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   18726
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Orange - Councilmembers At-Large",
+  "K": "33",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 37,
+  "PR": 37,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Matthew DVORIN",
+   "Jackie HENDY",
+   "Justin GOLDSMAN",
+   "Kenneth GIBBONS",
+   "Micaela BENNETT"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   9.44807282325471,
+   25.5625867144936,
+   24.4357212953876,
+   21.0652769787824,
+   19.4883421880816
+  ],
+  "V": [
+   2792,
+   7554,
+   7221,
+   6225,
+   5759
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   29551
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Belleville - Board of Education",
+  "K": "34",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 26,
+  "PR": 26,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Gabrielle BENNETT MEANY",
+   "Kyle LU",
+   "Andrea MALDONADO",
+   "Lissa MISSAGGIA"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   16.0304773287518,
+   9.20295809367297,
+   42.0183760364533,
+   32.748188541122
+  ],
+  "V": [
+   2146,
+   1232,
+   5625,
+   4384
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13387
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Bloomfield - Board of Education",
+  "K": "35",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 35,
+  "PR": 35,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Quan R. MILLER",
+   "Maria A. DIAZ",
+   "Damaso SERRANO",
+   "Kasey DUDLEY",
+   "Nadeisha GREENE",
+   "Stephanie PARRY"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   16.1861799061931,
+   18.9496011710931,
+   14.6237265856063,
+   16.6283273085771,
+   17.1571117019688,
+   16.4550533265617
+  ],
+  "V": [
+   5418,
+   6343,
+   4895,
+   5566,
+   5743,
+   5508
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   33473
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Caldwell - West Caldwell - Board of Education",
+  "K": "36",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Marisa LANDOLFI-JEFFERSON"
+  ],
+  "CHAggId": null,
+  "P": [
+   ""
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   4546
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4546
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Cedar Grove - Board of Education",
+  "K": "37",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 10,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Paul A. PALEK, JR."
+  ],
+  "CHAggId": null,
+  "P": [
+   ""
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   2784
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2784
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Essex Regional School District - Bond Proposal 1",
+  "K": "631",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 18,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YES",
+   "NO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   59.5903614457831,
+   40.4096385542169
+  ],
+  "V": [
+   4946,
+   3354
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8300
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Essex Regional School District - Bond Proposal 2",
+  "K": "632",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 18,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YES",
+   "NO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   58.4549878345499,
+   41.5450121654501
+  ],
+  "V": [
+   4805,
+   3415
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8220
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Fairfield - West Essex Board of Education",
+  "K": "39",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Laila CRISTOBAL",
+   "Jonathan SCHAER",
+   "Jason STREET"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   38.31308077198,
+   15.1536812008578,
+   46.5332380271623
+  ],
+  "V": [
+   1608,
+   636,
+   1953
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4197
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Fairfield - Board of Education",
+  "K": "40",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Melinda STREET",
+   "Anthony DePASCALE"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   51.9559228650138,
+   48.0440771349862
+  ],
+  "V": [
+   1886,
+   1744
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3630
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Glen Ridge - Board of Education",
+  "K": "41",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Darleen L. GEARHART",
+   "Jocelyn M. GOTTLIEB",
+   "Gilbert A. MADDOCK"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   33.0543272267846,
+   34.586228679722,
+   32.3594440934934
+  ],
+  "V": [
+   2093,
+   2190,
+   2049
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6332
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Livingston - Board of Education",
+  "K": "42",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 26,
+  "PR": 26,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Fang GONG",
+   "Neal Adam ASHINSKY"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   55.1958100226164,
+   44.8041899773836
+  ],
+  "V": [
+   4637,
+   3764
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8401
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Maplewood - South Orange - Board of Education",
+  "K": "43",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 33,
+  "PR": 33,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kevin DIAZ",
+   "Elizabeth CALLAHAN",
+   "William MEYER",
+   "Trish AZEEZ"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   24.266846921797,
+   29.4197171381032,
+   25.2989808652246,
+   21.0144550748752
+  ],
+  "V": [
+   9334,
+   11316,
+   9731,
+   8083
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   38464
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Millburn - Board of Education",
+  "K": "44",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 16,
+  "PR": 16,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Gyan S. MISHRA",
+   "Anna OSTROVSKY",
+   "Prasoon SAURABH",
+   "Christian GERMA",
+   "Cynthia LONGLEY RICHARDS",
+   "Priya SHIVANI",
+   "Andrew FINKELSTEIN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   11.0823705236535,
+   16.8592286026326,
+   12.6573547163304,
+   14.4622636086682,
+   17.7386905788354,
+   16.6695407254124,
+   10.5305512444674
+  ],
+  "V": [
+   1928,
+   2933,
+   2202,
+   2516,
+   3086,
+   2900,
+   1832
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17397
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Montclair - Board of Education",
+  "K": "45",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 41,
+  "PR": 41,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "David MOON",
+   "Richard REYNICS",
+   "Corey PIERSON",
+   "Brandie BOOKHART",
+   "George SIMPSON",
+   "Andrew W. GIDEON",
+   "Ayelet HARAN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   21.3633710131083,
+   15.3160324789046,
+   20.3842275646129,
+   7.52003396486759,
+   9.04845300642148,
+   11.7603354030675,
+   14.6075465690177
+  ],
+  "V": [
+   8051,
+   5772,
+   7682,
+   2834,
+   3410,
+   4432,
+   5505
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   37686
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "North Caldwell - Board of Education",
+  "K": "46",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "David VED",
+   "Sapna PATEL MALIGE"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   52.5188536953243,
+   47.4811463046757
+  ],
+  "V": [
+   1741,
+   1574
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3315
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Nutley - Board of Education",
+  "K": "47",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 20,
+  "PR": 20,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lisa DANCHAK-MARTIN",
+   "Joe BATTAGLIA",
+   "Salvatore BALSAMO",
+   "Michael MARSALA",
+   "Chris CORINO",
+   "Desiree M. BERNASCONI",
+   "Janine DELANEY"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   19.8273487005235,
+   20.9707043805675,
+   18.886031775186,
+   7.49839287354211,
+   13.6651666819726,
+   6.60299384700156,
+   12.5493617412067
+  ],
+  "V": [
+   4318,
+   4567,
+   4113,
+   1633,
+   2976,
+   1438,
+   2733
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   21778
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Orange - Board of Education",
+  "K": "48",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 17,
+  "PR": 17,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Fatimah TURNER",
+   "Samantha DAVIS",
+   "Jeff LAMBERT WINGFIELD"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   39.7297604178494,
+   33.0191892812535,
+   27.251050300897
+  ],
+  "V": [
+   3499,
+   2908,
+   2400
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8807
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Roseland - West Essex Board of Education",
+  "K": "49",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ruth DiGIOVANNI"
+  ],
+  "CHAggId": null,
+  "P": [
+   ""
+  ],
+  "PCT": [
+   100
+  ],
+  "V": [
+   1809
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1809
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0
+  ],
+  "CRC": [
+   0
+  ],
+  "CRO": [
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Roseland - Board of Education",
+  "K": "50",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Angelica CIANNI VILLOPOTO",
+   "Allison SCARAGGI"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   49.8861047835991,
+   50.1138952164009
+  ],
+  "V": [
+   1752,
+   1760
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3512
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Verona - Board of Education",
+  "K": "51",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 11,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Daniel FRENKLAKH",
+   "Michael BOONE"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   45.698500394633,
+   54.301499605367
+  ],
+  "V": [
+   2316,
+   2752
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5068
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "Verona - Board of Education (Unexpired Term)",
+  "K": "52",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 11,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anthony J. DEO",
+   "Diana FERRERA",
+   "Robert W. GOMAN III"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   12.8727123174995,
+   67.550894509562,
+   19.5763931729385
+  ],
+  "V": [
+   626,
+   3285,
+   952
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4863
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_0",
+  "CAT": "Results",
+  "C": "West Orange - Board of Education",
+  "K": "53",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 37,
+  "PR": 37,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Brendan T. MIMS",
+   "Maria VERA",
+   "Larry WEINTRAUB"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   20.0658879904163,
+   38.3408206049715,
+   41.5932914046122
+  ],
+  "V": [
+   3350,
+   6401,
+   6944
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16695
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ }
+]

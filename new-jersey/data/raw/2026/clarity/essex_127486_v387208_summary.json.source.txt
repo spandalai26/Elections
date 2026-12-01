@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Essex/127486/387208/json/en/summary.json
+accessed: 2026-11-30
+status: unofficial (county clerk / board of elections Clarity ENR; websiteupdatedat: 11/18/2026 9:14:55 AM EST)

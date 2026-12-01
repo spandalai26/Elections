@@ -1,0 +1,3 @@
+source: https://salemcountyclerk.org/wp-content/uploads/2026/11/2026GeneralElectionSummaryReport-without-Write-Ins.pdf
+accessed: 2026-11-30
+status: certified (county official results)

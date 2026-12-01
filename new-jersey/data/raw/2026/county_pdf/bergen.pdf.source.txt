@@ -1,0 +1,3 @@
+source: https://www.bergencountyclerk.gov/_Content/pdf/ElectionResult/2026%20General%20District%20Report.pdf
+accessed: 2026-11-30
+status: certified (county official results)

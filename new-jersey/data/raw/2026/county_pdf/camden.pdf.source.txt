@@ -1,0 +1,3 @@
+source: https://www.camdencounty.com/wp-content/elections/general2026/2026_General_Election_Canvasser.pdf
+accessed: 2026-11-30
+status: certified (county official results)

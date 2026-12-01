@@ -1,0 +1,26 @@
+# source: https://votes.decisiondeskhq.com/races/2026-11-03/new-jersey-us-senate-general-election
+# accessed: 2026-11-30 (page last updated Nov 20 2026 4:23 PM EST); transcribed from the public county table
+# status: secondary (unofficial media tabulation). Margin = (Booker% - Murphy%) of total votes, rounded by DDHQ to 0.1 pt. Candidate-level counts not public.
+# replace with NJ DOS 2026-official-general-results-us-senate.pdf once posted (state certification pending)
+county,leader,margin_pts,total_votes
+ATLANTIC,Booker,14.8,94006
+BERGEN,Booker,24.8,317448
+BURLINGTON,Booker,33.5,170185
+CAMDEN,Booker,47.4,174177
+CAPE MAY,Murphy,7.6,40864
+CUMBERLAND,Booker,15.8,38842
+ESSEX,Booker,63.0,228281
+GLOUCESTER,Booker,18.8,115712
+HUDSON,Booker,60.0,152644
+HUNTERDON,Booker,7.5,62109
+MERCER,Booker,52.5,118308
+MIDDLESEX,Booker,36.2,251260
+MONMOUTH,Booker,6.8,239140
+MORRIS,Booker,13.4,202787
+OCEAN,Murphy,8.3,216308
+PASSAIC,Booker,28.8,136472
+SALEM,Murphy,3.1,21323
+SOMERSET,Booker,31.7,134272
+SUSSEX,Murphy,5.7,57154
+UNION,Booker,45.9,177759
+WARREN,Murphy,0.6,41988

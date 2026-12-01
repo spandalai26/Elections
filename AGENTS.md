@@ -23,8 +23,10 @@ Elections/
 ├── .nojekyll                        # Required marker disabling Jekyll processing on GitHub Pages
 ├── 2026-closest-house-races/        # Interactive D3 scroll story of the 5 closest 2026 House races
 │   └── AGENTS.md                    # Stack, scripts, GeoJSON winding rules & CSV schemas
-└── florida-2026/                    # Florida 2026 redistricting counterfactual pipeline & inline-SVG story
-    └── AGENTS.md                    # Python modeling CLI, EPSG:3086 rules, pytest & build_story.py
+├── florida-2026/                    # Florida 2026 redistricting counterfactual pipeline & inline-SVG story
+│   └── AGENTS.md                    # Python modeling CLI, EPSG:3086 rules, pytest & build_story.py
+└── new-jersey/                      # New Jersey 2026 county election analysis & ingestion pipeline
+    └── AGENTS.md                    # NJ DOS / Clarity ENR / county PDF parsers, FIPS conventions & pytest
 ```
 
 ---

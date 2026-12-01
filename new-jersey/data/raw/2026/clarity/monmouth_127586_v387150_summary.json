@@ -1,0 +1,11010 @@
+[
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal Offices",
+  "C": "US Senate",
+  "K": "0004",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 488,
+  "PR": 485,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Cory BOOKER",
+   "Justin MURPHY",
+   "Veronica FERNANDEZ",
+   "Joanne KUNIANSKY",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   52.3158646437565,
+   45.5359417348417,
+   1.36976576170252,
+   0.64604501016884,
+   0.132382849530396
+  ],
+  "V": [
+   125274,
+   109039,
+   3280,
+   1547,
+   317
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   239457
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal Offices",
+  "C": "US House of Representatives 3rd Congressional District",
+  "K": "0005",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 125,
+  "PR": 124,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Herb CONAWAY",
+   "Michael P. McGUIRE",
+   "Steven WELZER",
+   "Ryan Michael KELLY",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   49.3987478053467,
+   48.7378672938682,
+   0.735415907509855,
+   1.03852651803757,
+   0.0894424752376851
+  ],
+  "V": [
+   29824,
+   29425,
+   444,
+   627,
+   54
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   60374
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal Offices",
+  "C": "US House of Representatives 4th Congressional District",
+  "K": "0006",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 190,
+  "PR": 189,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Rachel PEACE",
+   "Christopher H. SMITH",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   47.8181613362418,
+   52.0558747324547,
+   0.125963931303573
+  ],
+  "V": [
+   46693,
+   50831,
+   123
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   97647
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal Offices",
+  "C": "US House of Representatives 6th Congressional District",
+  "K": "0007",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 173,
+  "PR": 172,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Frank PALLONE Jr.",
+   "Hillary HERZIG",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   62.2824342673744,
+   37.4534008147142,
+   0.264164917911369
+  ],
+  "V": [
+   50455,
+   30341,
+   214
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   81010
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County Offices",
+  "C": "Surrogate",
+  "K": "0008",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 488,
+  "PR": 485,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anthony L. CHERRY",
+   "Maureen T. RAISCH",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   51.5639419417121,
+   48.3314408678974,
+   0.104617190390528
+  ],
+  "V": [
+   121249,
+   113648,
+   246
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   235143
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County Offices",
+  "C": "Board of County Commissioners",
+  "K": "0009",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 488,
+  "PR": 485,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Chelsey TANNER",
+   "Sofia J. UGARTE",
+   "Erik ANDERSON",
+   "Tony PERRY",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   25.831629689983,
+   25.4676421221475,
+   24.3335581220709,
+   24.2599522199838,
+   0.107217845814781
+  ],
+  "V": [
+   121427,
+   119716,
+   114385,
+   114039,
+   504
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   470071
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_1",
+  "SUBCAT": "Aberdeen Township",
+  "C": "Councilmembers At-Large Aberdeen Twp (1 Year Unexpired",
+  "K": "0010",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Catherine ZAVORSKAS",
+   "Matthew BRAITHWAITE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   60.061875966812,
+   39.839684995078,
+   0.0984390381099705
+  ],
+  "V": [
+   4271,
+   2833,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7111
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_3",
+  "SUBCAT": "Allentown Borough",
+  "C": "Borough Council Allentown Boro",
+  "K": "0011",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Erica DeKRANES",
+   "No Nomination Made",
+   "No Nomination Made",
+   "No Nomination Made",
+   "John A. ELDER III",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.4562211981567,
+   0,
+   0,
+   0,
+   43.1336405529954,
+   3.41013824884793
+  ],
+  "V": [
+   580,
+   0,
+   0,
+   0,
+   468,
+   37
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1085
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Asbury Park City",
+  "C": "Mayor Asbury Park City",
+  "K": "0012",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dan SCIANNAMEO",
+   "Amy QUINN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   42.8571428571429,
+   56.8532818532819,
+   0.28957528957529
+  ],
+  "V": [
+   1776,
+   2356,
+   12
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4144
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Asbury Park City",
+  "C": "Councilmember At-Large Asbury Park City",
+  "K": "0013",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Garrett M. GIBERSON",
+   "Al DiGIULIO",
+   "Angela AHBEZ-ANDERSON",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.1572580645161,
+   46.09375,
+   21.4717741935484,
+   0.277217741935484
+  ],
+  "V": [
+   1276,
+   1829,
+   852,
+   11
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3968
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Atlantic Highlands Borough",
+  "C": "Borough Council Atlantic Highlands Boro",
+  "K": "0014",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Alyson FORBES",
+   "Jon CROWLEY",
+   "Blaise PIAZZA",
+   "Brian BOMS",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   30.2516692347201,
+   30.457113507961,
+   18.9522342064715,
+   20.2619414483821,
+   0.0770416024653313
+  ],
+  "V": [
+   1178,
+   1186,
+   738,
+   789,
+   3
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3894
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Belmar Borough",
+  "C": "Mayor Belmar Boro",
+  "K": "0015",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Caitlin DONOVAN",
+   "Michael DeBLASIO",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   58.3114446529081,
+   41.5759849906191,
+   0.112570356472795
+  ],
+  "V": [
+   1554,
+   1108,
+   3
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2665
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "Belmar Borough",
+  "C": "Borough Council Belmar Boro",
+  "K": "0016",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Johanna ROPER-ROBINSON",
+   "Suzanne ANAN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   56.0818491852975,
+   43.6528988253126,
+   0.26525198938992
+  ],
+  "V": [
+   1480,
+   1152,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2639
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_9",
+  "SUBCAT": "Brielle Borough",
+  "C": "Borough Council Brielle Boro (Full Term)",
+  "K": "0017",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Timothy SHAAK",
+   "John V. VISCEGLIA",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   47.6205003050641,
+   48.4746796827334,
+   3.90482001220256
+  ],
+  "V": [
+   0,
+   0,
+   1561,
+   1589,
+   128
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3278
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_9",
+  "SUBCAT": "Brielle Borough",
+  "C": "Borough Council Brielle Boro (1 Year Unexpired Term)",
+  "K": "0018",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "James E. BOND",
+   "William J. FOLKER",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   52.2690437601297,
+   47.4068071312804,
+   0.324149108589951
+  ],
+  "V": [
+   1290,
+   1170,
+   8
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2468
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_10",
+  "SUBCAT": "Colts Neck Township",
+  "C": "Township Committee Colts Neck Twp",
+  "K": "0019",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 8,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Robert FARRELL",
+   "Thomas SULLIVAN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   48.6820696387895,
+   48.9586723071917,
+   2.35925805401887
+  ],
+  "V": [
+   0,
+   0,
+   2992,
+   3009,
+   145
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6146
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_12",
+  "SUBCAT": "Eatontown Borough",
+  "C": "Mayor Eatontown Boro",
+  "K": "0021",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anthony TALERICO Jr.",
+   "Maria GRAZIA ESCALANTE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   67.4184903974989,
+   32.4698526127736,
+   0.111656989727557
+  ],
+  "V": [
+   3019,
+   1454,
+   5
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4478
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_12",
+  "SUBCAT": "Eatontown Borough",
+  "C": "Borough Council Eatontown Boro",
+  "K": "0022",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Danielle M. JONES",
+   "Candace M. FAUST",
+   "Kevin GONZALEZ",
+   "Ali MEHDAOUI",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   31.3038548752834,
+   32.1541950113379,
+   18.7868480725624,
+   17.5396825396825,
+   0.215419501133787
+  ],
+  "V": [
+   2761,
+   2836,
+   1657,
+   1547,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8820
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_13",
+  "SUBCAT": "Englishtown Borough",
+  "C": "Borough Council Englishtown Boro",
+  "K": "0023",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Janet LEONARDIS",
+   "Neil CALISE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   47.6697736351531,
+   44.2077230359521,
+   8.12250332889481
+  ],
+  "V": [
+   0,
+   0,
+   358,
+   332,
+   61
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   751
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Fair Haven Borough",
+  "C": "Mayor Fair Haven Boro",
+  "K": "0024",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michal DiMICELI",
+   "Elizabeth 'Betsy' KOCH",
+   "Diana ANTTONEN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   "",
+   ""
+  ],
+  "PCT": [
+   39.4352482960078,
+   35.3456669912366,
+   25.0892567348264,
+   0.129827977929244
+  ],
+  "V": [
+   1215,
+   1089,
+   773,
+   4
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3081
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Fair Haven Borough",
+  "C": "Borough Council Fair Haven Boro",
+  "K": "0025",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Marian CROAK",
+   "Christopher RODRIGUEZ",
+   "Brian W. OLSON",
+   "Kristen A. HOEY",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   27.8290993071594,
+   26.905311778291,
+   21.8574727812603,
+   23.2266578686902,
+   0.181458264599142
+  ],
+  "V": [
+   1687,
+   1631,
+   1325,
+   1408,
+   11
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6062
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_15",
+  "SUBCAT": "Farmingdale Borough",
+  "C": "Borough Council Farmingdale Boro",
+  "K": "0026",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Erich A. BRANDL",
+   "Don STEINFELD",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   48.962148962149,
+   48.3516483516484,
+   2.68620268620269
+  ],
+  "V": [
+   0,
+   0,
+   401,
+   396,
+   22
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   819
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_16",
+  "SUBCAT": "Freehold Borough",
+  "C": "Borough Council Freehold Boro",
+  "K": "0027",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael DiBENEDETTO",
+   "Jeffrey FRIEDMAN",
+   "Sara RAZI",
+   "Autumn NONNENMACHER",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   35.41742617572,
+   34.0138534451331,
+   15.730951512942,
+   14.5096609551586,
+   0.3281079110463
+  ],
+  "V": [
+   1943,
+   1866,
+   863,
+   796,
+   18
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5486
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_17",
+  "SUBCAT": "Freehold Township",
+  "C": "Township Committee Freehold Twp",
+  "K": "0028",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 29,
+  "PR": 29,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Alan C. WALKER",
+   "Christopher M. NOVELLA",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   49.0424791086351,
+   48.5259981429898,
+   2.43152274837512
+  ],
+  "V": [
+   0,
+   0,
+   8451,
+   8362,
+   419
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17232
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_18",
+  "SUBCAT": "Hazlet Township",
+  "C": "Township Committee Hazlet Twp",
+  "K": "0029",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 17,
+  "PR": 17,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "David M. O'CHAT",
+   "Michael C. SACHS",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   45.5208476675382,
+   54.2865006192376,
+   0.192651713224164
+  ],
+  "V": [
+   3308,
+   3945,
+   14
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7267
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_19",
+  "SUBCAT": "Highlands Borough",
+  "C": "Borough Council Highlands Borough",
+  "K": "0030",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joseph WALSH",
+   "Melissa CAVALUZZI",
+   "ElenaRose VILLALI",
+   "Alyson SERKIN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   27.4814553161427,
+   28.5058283292123,
+   19.8516425291416,
+   23.5252560932533,
+   0.635817732250088
+  ],
+  "V": [
+   778,
+   807,
+   562,
+   666,
+   18
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2831
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_20",
+  "SUBCAT": "Holmdel Township",
+  "C": "Township Committee Holmdel Twp",
+  "K": "0031",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 10,
+  "PR": 10,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Gary VANDERHAM",
+   "Thomas 'TJ' MANN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   47.5277264325323,
+   47.6201478743068,
+   4.85212569316081
+  ],
+  "V": [
+   0,
+   0,
+   4114,
+   4122,
+   420
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8656
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_21",
+  "SUBCAT": "Howell Township",
+  "C": "Councilmembers At-Large Howell Twp",
+  "K": "0032",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 38,
+  "PR": 38,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "No Nomination Made",
+   "Michael WRUBEL",
+   "Betty Lou VELEZ-GIMBEL",
+   "Brett DRAGUN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   0,
+   32.72435084158,
+   33.0598550847219,
+   32.5495503115397,
+   1.6662437621585
+  ],
+  "V": [
+   0,
+   0,
+   0,
+   11607,
+   11726,
+   11545,
+   591
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   35469
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_22",
+  "SUBCAT": "Interlaken Borough",
+  "C": "Borough Council Interlaken Boro",
+  "K": "0033",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Ryan SULZBACH",
+   "Gerard MOLLO",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   48.1546572934974,
+   47.1001757469244,
+   4.74516695957821
+  ],
+  "V": [
+   0,
+   0,
+   274,
+   268,
+   27
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   569
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_24",
+  "SUBCAT": "Keyport Borough",
+  "C": "Mayor Keyport Boro",
+  "K": "0034",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kathleen McNAMARA",
+   "Rose P. ARANEO",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   54.8731151158514,
+   44.6487679293858,
+   0.47811695476278
+  ],
+  "V": [
+   1492,
+   1214,
+   13
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2719
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_24",
+  "SUBCAT": "Keyport Borough",
+  "C": "Borough Council Keyport Boro",
+  "K": "0035",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Robert J. BERGEN",
+   "Danielle MASTROPIERO",
+   "Judith K. SCIBETTI",
+   "Joseph A. PICCINICH",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   27.7746793084216,
+   27.9977691020636,
+   21.8627997769102,
+   22.2346160996468,
+   0.130135712957799
+  ],
+  "V": [
+   1494,
+   1506,
+   1176,
+   1196,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5379
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_25",
+  "SUBCAT": "Lake Como Borough",
+  "C": "Mayor Lake Como Boro",
+  "K": "0036",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kevin HIGGINS",
+   "No Nomination Made",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   96.4944649446495,
+   0,
+   3.50553505535055
+  ],
+  "V": [
+   523,
+   0,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   542
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_25",
+  "SUBCAT": "Lake Como Borough",
+  "C": "Borough Council Lake Como Boro",
+  "K": "0037",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Peter VENTRICE",
+   "Shannon McINTYRE",
+   "No Nomination Made",
+   "No Nomination Made",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   49.2202729044834,
+   49.0253411306043,
+   0,
+   0,
+   1.75438596491228
+  ],
+  "V": [
+   505,
+   503,
+   0,
+   0,
+   18
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1026
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal Office Aberdeen Township to Loch Arbour Village",
+  "SUBCATKEY": "C_3_26",
+  "SUBCAT": "Little Silver Borough",
+  "C": "Borough Council Little Silver Boro",
+  "K": "0038",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Christopher M. FAHERTY",
+   "Kevin J. BRENNAN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   49.1682974559687,
+   48.9481409001957,
+   1.88356164383562
+  ],
+  "V": [
+   0,
+   0,
+   2010,
+   2001,
+   77
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4088
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_2",
+  "SUBCAT": "Manalapan Township",
+  "C": "Township Committee Manalapan Twp",
+  "K": "0039",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 31,
+  "PR": 31,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Teresa MORRISON",
+   "No Nomination Made",
+   "Susan COHEN",
+   "John 'Jack' McNABOE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   25.3968891925566,
+   0,
+   37.8360998352156,
+   35.7943812547727,
+   0.972629717455086
+  ],
+  "V": [
+   6319,
+   0,
+   9414,
+   8906,
+   242
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   24881
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_3",
+  "SUBCAT": "Manasquan Borough",
+  "C": "Borough Council Manasquan Boro",
+  "K": "0040",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jason 'Jay' BRYANT",
+   "Sheila M. VIDREIRO",
+   "Maureen ANDERSON",
+   "Michael LONG",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   26.7693315858453,
+   24.5904325032765,
+   23.9678899082569,
+   24.475753604194,
+   0.196592398427261
+  ],
+  "V": [
+   1634,
+   1501,
+   1463,
+   1494,
+   12
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6104
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_5",
+  "SUBCAT": "Matawan Borough",
+  "C": "Borough Council Matawan Boro",
+  "K": "0041",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Arlan J. FEILES",
+   "James J. McCUE",
+   "Raymond STUETZ",
+   "Mark T. GABRIEL",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   27.9266789895256,
+   28.0345040049291,
+   21.8730745532964,
+   22.0733210104744,
+   0.0924214417744917
+  ],
+  "V": [
+   1813,
+   1820,
+   1420,
+   1433,
+   6
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6492
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_6",
+  "SUBCAT": "Middletown Township",
+  "C": "Township Committee Middletown Twp",
+  "K": "0042",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 52,
+  "PR": 52,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jeremy SEIDEMAN",
+   "Shawn WALLACH",
+   "Ryan M. CLARKE",
+   "Morganne DUDZINSKI",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   23.6031007751938,
+   23.8677002583979,
+   26.4020671834625,
+   26.0382428940568,
+   0.0888888888888889
+  ],
+  "V": [
+   11418,
+   11546,
+   12772,
+   12596,
+   43
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   48375
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_7",
+  "SUBCAT": "Millstone Township",
+  "C": "Township Committee Millstone Twp",
+  "K": "0043",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Daniel MURPHY",
+   "Chris MORRIS",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   48.6491137497849,
+   48.8384099122354,
+   2.51247633797969
+  ],
+  "V": [
+   0,
+   0,
+   2827,
+   2838,
+   146
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5811
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_9",
+  "SUBCAT": "Neptune City Borough",
+  "C": "Borough Council Neptune City Boro (Full Term)",
+  "K": "0044",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Glen KOCSIS",
+   "Pamela RENEE",
+   "No Nomination Made",
+   "No Nomination Made",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   48.4860718611223,
+   48.6071861122325,
+   0,
+   0,
+   2.90674202664514
+  ],
+  "V": [
+   1201,
+   1204,
+   0,
+   0,
+   72
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2477
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_9",
+  "SUBCAT": "Neptune City Borough",
+  "C": "Borough Council Neptune City Boro (1 Year Unexpired Te",
+  "K": "0045",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joanne JODRY",
+   "No Nomination Made",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   97.8030919446705,
+   0,
+   2.19690805532954
+  ],
+  "V": [
+   1202,
+   0,
+   27
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1229
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_10",
+  "SUBCAT": "Neptune Township",
+  "C": "Township Committee Neptune Twp",
+  "K": "0046",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 20,
+  "PR": 20,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Bryan ACCIANI",
+   "No Nomination Made",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   98.2244479854314,
+   0,
+   1.77555201456863
+  ],
+  "V": [
+   8630,
+   0,
+   156
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8786
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_12",
+  "SUBCAT": "Oceanport Borough",
+  "C": "Borough Council Oceanport Boro",
+  "K": "0048",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Richard GALLO",
+   "Bryan KEESHEN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   47.4896919718651,
+   47.2714043172447,
+   5.23890371089013
+  ],
+  "V": [
+   0,
+   0,
+   1958,
+   1949,
+   216
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4123
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_14",
+  "SUBCAT": "Roosevelt Borough",
+  "C": "Borough Council Roosevelt Boro",
+  "K": "0049",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Gregory S. DeFOE Jr.",
+   "Claudia LUONGO",
+   "No Nomination Made",
+   "No Nomination Made",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   50,
+   48.7616099071207,
+   0,
+   0,
+   1.23839009287926
+  ],
+  "V": [
+   323,
+   315,
+   0,
+   0,
+   8
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   646
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_15",
+  "SUBCAT": "Rumson Borough",
+  "C": "Borough Council Rumson Boro",
+  "K": "0050",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "James McMANUS",
+   "Robert EYERKUSS III",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   49.1159135559921,
+   48.5701811831478,
+   2.31390526086007
+  ],
+  "V": [
+   0,
+   0,
+   2250,
+   2225,
+   106
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4581
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_16",
+  "SUBCAT": "Sea Bright Borough",
+  "C": "Borough Council Sea Bright Boro (Full Term)",
+  "K": "0051",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Marc A. LECKSTEIN",
+   "Susana MARKSON",
+   "Benjamin PERRIN",
+   "Jeffrey BOOKER",
+   "John M. LAMIA Jr.",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   "",
+   ""
+  ],
+  "PCT": [
+   28.3755997258396,
+   26.8677176148047,
+   18.9170664838931,
+   18.7799862919808,
+   6.85400959561343,
+   0.205620287868403
+  ],
+  "V": [
+   414,
+   392,
+   276,
+   274,
+   100,
+   3
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1459
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_16",
+  "SUBCAT": "Sea Bright Borough",
+  "C": "Borough Council Sea Bright Boro (2 Year Unexpired Term",
+  "K": "0052",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Margaret C. FISHER",
+   "Charles H. ROONEY III",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   52.4793388429752,
+   47.5206611570248,
+   0
+  ],
+  "V": [
+   381,
+   345,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   726
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_17",
+  "SUBCAT": "Sea Girt Borough",
+  "C": "Borough Council Sea Girt Boro",
+  "K": "0053",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Diane ANTHONY",
+   "Hilary DiFEO",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   48.0757483200977,
+   49.2974954184484,
+   2.62675626145388
+  ],
+  "V": [
+   0,
+   0,
+   787,
+   807,
+   43
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1637
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_18",
+  "SUBCAT": "Shrewsbury Borough",
+  "C": "Mayor Shrewsbury Boro",
+  "K": "0054",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "Kimberly EULNER",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   96.6666666666667,
+   3.33333333333333
+  ],
+  "V": [
+   0,
+   1421,
+   49
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1470
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_18",
+  "SUBCAT": "Shrewsbury Borough",
+  "C": "Borough Council Shrewsbury Boro",
+  "K": "0055",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Alexander HOWARD",
+   "No Nomination Made",
+   "Jim DALY",
+   "Devon MORTON",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   29.0606060606061,
+   0,
+   34.4545454545455,
+   35.1515151515151,
+   1.33333333333333
+  ],
+  "V": [
+   959,
+   0,
+   1137,
+   1160,
+   44
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3300
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_19",
+  "SUBCAT": "Shrewsbury Township",
+  "C": "Township Committee Shrewsbury Twp",
+  "K": "0056",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lester J. JENNINGS",
+   "Matthew BERDEL",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   77.2117962466488,
+   22.5201072386059,
+   0.268096514745308
+  ],
+  "V": [
+   288,
+   84,
+   1
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   373
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_20",
+  "SUBCAT": "Spring Lake Borough",
+  "C": "Borough Council Spring Lake Boro",
+  "K": "0057",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Brendan JUDGE",
+   "Richard ROCCESANO",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   49.5372410753636,
+   47.465843984134,
+   2.99691494050242
+  ],
+  "V": [
+   0,
+   0,
+   1124,
+   1077,
+   68
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2269
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_21",
+  "SUBCAT": "Spring Lake Heights Borough",
+  "C": "Borough Council Spring Lake Heights Boro",
+  "K": "0058",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Michele DEGNAN-SPANG",
+   "John C. CASAGRANDE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   49.6026894865526,
+   48.5024449877751,
+   1.89486552567237
+  ],
+  "V": [
+   0,
+   0,
+   1623,
+   1587,
+   62
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3272
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_23",
+  "SUBCAT": "Union Beach Borough",
+  "C": "Borough Council Union Beach Boro",
+  "K": "0059",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Louis ANDREUZZI",
+   "Cherlanne ROCHE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   45.8677685950413,
+   46.2809917355372,
+   7.85123966942149
+  ],
+  "V": [
+   0,
+   0,
+   1221,
+   1232,
+   209
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2662
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_24",
+  "SUBCAT": "Upper Freehold Township",
+  "C": "Township Committee Upper Freehold Twp",
+  "K": "0060",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "Michael R. McGUIRE",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   96.9610636277303,
+   3.03893637226971
+  ],
+  "V": [
+   0,
+   2042,
+   64
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2106
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_25",
+  "SUBCAT": "Wall Township",
+  "C": "Township Committee Wall Twp",
+  "K": "0061",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 23,
+  "PR": 23,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "No Nomination Made",
+   "Erin M. MANGAN",
+   "Jonathan A. SYBY",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   48.8013380412563,
+   49.2535464287927,
+   1.94511552995106
+  ],
+  "V": [
+   0,
+   0,
+   7878,
+   7951,
+   314
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16143
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_26",
+  "SUBCAT": "West Long Branch Borough",
+  "C": "Mayor West Long Branch Boro",
+  "K": "0062",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Nomination Made",
+   "Janet W. TUCCI",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   0,
+   97.8127734033246,
+   2.18722659667542
+  ],
+  "V": [
+   0,
+   2236,
+   50
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2286
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_4",
+  "CAT": "Municipal Offices Long Branch City to West Long Branch Borough",
+  "SUBCATKEY": "C_4_26",
+  "SUBCAT": "West Long Branch Borough",
+  "C": "Borough Council West Long Branch Boro",
+  "K": "0063",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sarah BETESH",
+   "Abraham SERUYA",
+   "Barbara RUANE",
+   "Matthew B. SNIFFEN",
+   "Write-In"
+  ],
+  "CHAggId": null,
+  "P": [
+   "DEM",
+   "DEM",
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   18.6735828084476,
+   18.1363467951093,
+   31.4560948499444,
+   31.4190440904039,
+   0.31493145609485
+  ],
+  "V": [
+   1008,
+   979,
+   1698,
+   1696,
+   17
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5398
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Matawan-Aberdeen Reg BOE (Aberdeen)",
+  "K": "0064",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Christopher McGOVERN",
+   "Tiffany STEVENSON",
+   "Perry J. MEDINA",
+   "William R. TALTY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   29.8611111111111,
+   30.799062049062,
+   23.0248917748918,
+   15.6204906204906,
+   0.694444444444444
+  ],
+  "V": [
+   3311,
+   3415,
+   2553,
+   1732,
+   77
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11088
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Allenhurst BOE",
+  "K": "0065",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   82
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   82
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Upper Freehold Reg BOE (Allentown)",
+  "K": "0066",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Matthew AURAND",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   95.2380952380952,
+   4.76190476190476
+  ],
+  "V": [
+   480,
+   24
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   504
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Asbury Park BOE",
+  "K": "0067",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Takiya FOSTER",
+   "Cary DYM",
+   "John 'Johnny' WALKER",
+   "Scott BARNETT",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   28.2278751603249,
+   27.2445489525438,
+   26.8277041470714,
+   16.7486105173151,
+   0.951261222744763
+  ],
+  "V": [
+   2641,
+   2549,
+   2510,
+   1567,
+   89
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9356
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Henry Hudson Reg Sch Dist BOE (Atlantic Highlands) (Fu",
+  "K": "0068",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Brent SONNEK-SCHMELZ",
+   "Megan McGUANE",
+   "Daniel SUTTON Jr.",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   19.3588937774984,
+   48.0201131363922,
+   30.6725329981144,
+   1.94846008799497
+  ],
+  "V": [
+   308,
+   764,
+   488,
+   31
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1591
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Henry Hudson Reg Sch Dist BOE (Atlantic Highlands) (1",
+  "K": "0069",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   251
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   251
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Avon BOE",
+  "K": "0070",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kristin SCRABIS-FLETCHER",
+   "Nora E. HYLAND",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.0326594090202,
+   41.4463452566096,
+   0,
+   5.52099533437014
+  ],
+  "V": [
+   682,
+   533,
+   0,
+   71
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1286
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Belmar BOE",
+  "K": "0071",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Allison RINGER",
+   "Paul OLENICK",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.7866372518122,
+   43.1137724550898,
+   0,
+   8.09959029309801
+  ],
+  "V": [
+   1548,
+   1368,
+   0,
+   257
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3173
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Bradley Beach BOE",
+  "K": "0072",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Roseann CARUSO WALKER",
+   "Liza FLYNN",
+   "Noelle WEINBERG",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   33.3431257344301,
+   33.6075205640423,
+   32.4324324324324,
+   0.616921269095182
+  ],
+  "V": [
+   1135,
+   1144,
+   1104,
+   21
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3404
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Brielle BOE",
+  "K": "0073",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sean WOHLTMAN",
+   "Kelly BALDINO",
+   "Theodore M. VITALE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.167090754877,
+   33.6938083121289,
+   32.6972010178117,
+   1.44189991518236
+  ],
+  "V": [
+   1517,
+   1589,
+   1542,
+   68
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4716
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Freehold Reg HS Dist BOE (Rep Marlboro)",
+  "K": "0074",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 42,
+  "PR": 42,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael MESSINGER",
+   "Antonio LOMBARDO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   58.3062124828235,
+   41.2309250018081,
+   0.462862515368482
+  ],
+  "V": [
+   8062,
+   5701,
+   64
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13827
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Freehold Reg HS Dist BOE (Rep Colts Neck)",
+  "K": "0075",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 42,
+  "PR": 42,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sara HOROWITZ",
+   "Alison DeNOIA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   55.2223670867739,
+   44.4082283065334,
+   0.369404606692742
+  ],
+  "V": [
+   7624,
+   6131,
+   51
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13806
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Colts Neck Township BOE",
+  "K": "0076",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 8,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Vincent RUGNETTA",
+   "Angela MANSOUR",
+   "Alice DEAN FINNEY",
+   "Alicia RAIA-HAWRYLAK",
+   "Thomas COLELLA",
+   "Camila FERNANDEZ-COHEN",
+   "David HAUSS",
+   "Michal Mateusz KALISZ",
+   "Alainah ROBILLARD",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   14.7972055113526,
+   14.0306617504366,
+   14.0209586648554,
+   9.33436832912866,
+   10.4405200853872,
+   9.46050844168446,
+   9.2276343877353,
+   9.1597127886668,
+   9.32466524354745,
+   0.203764797205511
+  ],
+  "V": [
+   1525,
+   1446,
+   1445,
+   962,
+   1076,
+   975,
+   951,
+   944,
+   961,
+   21
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   10306
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Borough of Deal BOE",
+  "K": "0077",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   20
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   20
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Monmouth Reg HS BOE (Eatontown)",
+  "K": "0078",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Daniel MURPHY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.293895531781,
+   2.70610446821901
+  ],
+  "V": [
+   3092,
+   86
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3178
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Eatontown BOE",
+  "K": "0079",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Linda ROGERS",
+   "Ben HAYGOOD",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.5461670808641,
+   42.1334352896196,
+   0,
+   4.32039762951634
+  ],
+  "V": [
+   2801,
+   2204,
+   0,
+   226
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5231
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Rumson-Fair Haven Reg HS BOE (Fair Haven)",
+  "K": "0080",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Brian J. LEDDIN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.0380194518126,
+   2.96198054818744
+  ],
+  "V": [
+   2195,
+   67
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2262
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Fair Haven BOE",
+  "K": "0081",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Emily KUSKIN",
+   "Anne-Marie KALUZ",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.2889733840304,
+   43.8688212927757,
+   0,
+   7.84220532319392
+  ],
+  "V": [
+   2032,
+   1846,
+   0,
+   330
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4208
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Farmingdale Borough BOE",
+  "K": "0082",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   67
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   67
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Freehold Reg HS Dist BOE (Rep Freehold Twp)",
+  "K": "0083",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 36,
+  "PR": 36,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Elizabeth HIGLEY",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.2087979629467,
+   1.7912020370533
+  ],
+  "V": [
+   11185,
+   204
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11389
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Freehold Borough BOE",
+  "K": "0084",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Harry PALMER III",
+   "Joseph SANTONACITA",
+   "Jason ORTIGOZA",
+   "Tomi Elisha CARTER",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   27.0253427503116,
+   27.5654341503947,
+   25.4050685500623,
+   18.8616535105941,
+   1.14250103863731
+  ],
+  "V": [
+   1301,
+   1327,
+   1223,
+   908,
+   55
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4814
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Freehold Township BOE",
+  "K": "0085",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 29,
+  "PR": 29,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael AMOROSO",
+   "Michelle LAMBERT",
+   "John MILONE",
+   "James TWEED",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   30.1093491506274,
+   29.580761005528,
+   23.7905015534842,
+   15.5187023362789,
+   1.00068595408143
+  ],
+  "V": [
+   7462,
+   7331,
+   5896,
+   3846,
+   248
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   24783
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Hazlet Township BOE",
+  "K": "0086",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 17,
+  "PR": 17,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jodie MORENO",
+   "Lori JOSEPH",
+   "Michael METAXOTOS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   34.2119671490027,
+   32.9292139225655,
+   31.7950723504106,
+   1.06374657802112
+  ],
+  "V": [
+   4374,
+   4210,
+   4065,
+   136
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12785
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Henry Hudson Reg Sch Dist BOE (Highlands)",
+  "K": "0087",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lindsay SILBERMAN",
+   "Rebecca WELLS",
+   "Diane KNOX",
+   "Robin MANNO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   20.0217627856366,
+   35.4007979688067,
+   27.3848385926732,
+   16.4309031556039,
+   0.761697497279652
+  ],
+  "V": [
+   552,
+   976,
+   755,
+   453,
+   21
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2757
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Holmdel Township BOE",
+  "K": "0088",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 10,
+  "PR": 10,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Alison LoPRESTI",
+   "Anthony LIBECCI",
+   "Peter HAYDEN",
+   "Jayme LOWENSTEIN",
+   "Jen ASHKAR",
+   "Deborah WILSON",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   19.189740600408,
+   17.7324395220052,
+   17.4118332847566,
+   14.6662780530458,
+   15.2958321189158,
+   15.441562226756,
+   0.262314194112504
+  ],
+  "V": [
+   3292,
+   3042,
+   2987,
+   2516,
+   2624,
+   2649,
+   45
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17155
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Howell Township BOE (Full Term)",
+  "K": "0089",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 38,
+  "PR": 38,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Denise M. LOWE",
+   "Ira THOR",
+   "Martianne DEGLIUOMINI",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   35.7560317698187,
+   32.8862580548479,
+   29.2184924321894,
+   2.13921774314401
+  ],
+  "V": [
+   9544,
+   8778,
+   7799,
+   571
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   26692
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Howell Township BOE (1 Year Unexpired Term)",
+  "K": "0090",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 38,
+  "PR": 38,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   1158
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1158
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Interlaken BOE (Full Term)",
+  "K": "0091",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Andrew NOVICSKY Jr.",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   90.2234636871508,
+   0,
+   9.77653631284916
+  ],
+  "V": [
+   323,
+   0,
+   35
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   358
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Interlaken BOE (1 Yr Unexpired Term)",
+  "K": "0092",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Victoria BOBIK",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.1538461538462,
+   1.84615384615385
+  ],
+  "V": [
+   319,
+   6
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   325
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Keansburg BOE",
+  "K": "0093",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Judy FERRARO",
+   "Kimberly Kelaher MORAN",
+   "Christopher J. HOFF",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.4943310657596,
+   32.0634920634921,
+   32.2675736961451,
+   3.17460317460317
+  ],
+  "V": [
+   1433,
+   1414,
+   1423,
+   140
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4410
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Keyport BOE",
+  "K": "0094",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lauren SCHULZE",
+   "Caitlin CUNNINGHAM",
+   "Shawn HUBLER",
+   "Jennifer TEVIS",
+   "Alexandra RYAN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   18.1540122346168,
+   24.361281036344,
+   21.3925872616049,
+   20.6369197553077,
+   14.735516372796,
+   0.719683339330695
+  ],
+  "V": [
+   1009,
+   1354,
+   1189,
+   1147,
+   819,
+   40
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5558
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Lake Como BOE",
+  "K": "0095",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Nicholas R. DeMAURO Jr.",
+   "Paraskevi J. CAVANAGH",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   50.4702194357367,
+   47.4399164054336,
+   2.08986415882968
+  ],
+  "V": [
+   483,
+   454,
+   20
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   957
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Red Bank Reg HS BOE (Little Silver)",
+  "K": "0096",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Amanda 'Mandy' GALANTE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.2364156339371,
+   1.76358436606292
+  ],
+  "V": [
+   2061,
+   37
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2098
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Little Silver BOE",
+  "K": "0097",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Christina SKOVE",
+   "Adam FEIGENBAUM",
+   "Kristen MIGNOLI",
+   "Jeanne LAURO",
+   "Peter DEMATO",
+   "Vincent LENZA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   16.4564845087965,
+   14.5259224661373,
+   23.0110540245991,
+   20.8002491047797,
+   12.5019461310914,
+   12.2528413513934,
+   0.451502413202553
+  ],
+  "V": [
+   1057,
+   933,
+   1478,
+   1336,
+   803,
+   787,
+   29
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6423
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Village of Loch Arbour BOE",
+  "K": "0098",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Maureen 'Mimi' SHERLOCK",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.8042328042328,
+   0,
+   67.1957671957672
+  ],
+  "V": [
+   62,
+   0,
+   127
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   189
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Long Branch BOE (Full Term)",
+  "K": "0099",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 17,
+  "PR": 17,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Shawanda DAVIS",
+   "Armand R. ZAMBRANO Jr.",
+   "Gary CHASSER",
+   "Noah GINDI",
+   "Elsa PEREIRA",
+   "Nichelle DOUGLAS",
+   "Meghan Doyle DECKER",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   17.1261435061298,
+   11.8551247744104,
+   16.7465305868442,
+   16.0682058622192,
+   18.0782873856494,
+   6.20449312340531,
+   13.5042628663887,
+   0.416951894953015
+  ],
+  "V": [
+   2752,
+   1905,
+   2691,
+   2582,
+   2905,
+   997,
+   2170,
+   67
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   16069
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Long Branch BOE (1 Year Unexpired Term)",
+  "K": "0100",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 17,
+  "PR": 17,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Wesley MAYO Jr.",
+   "Raymond GARLAND Jr.",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   52.7519656897784,
+   46.819156540386,
+   0.428877769835597
+  ],
+  "V": [
+   2952,
+   2620,
+   24
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5596
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Manalapan-Englishtown BOE (Manalapan) (Full Term)",
+  "K": "0101",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 31,
+  "PR": 31,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jamie HERR",
+   "Kelly LUKACS",
+   "Jenee CAMPO",
+   "Joseph VENTOLA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   25.0430007938608,
+   29.2670018523419,
+   29.2537708388463,
+   15.7680603334215,
+   0.668166181529505
+  ],
+  "V": [
+   7571,
+   8848,
+   8844,
+   4767,
+   202
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   30232
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Manalapan-Englishtown BOE (Manalapan) (1 Year Unexpire",
+  "K": "0102",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 31,
+  "PR": 31,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Mirsad CAPRIC",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.9396137961826,
+   1.06038620381739
+  ],
+  "V": [
+   8864,
+   95
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8959
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Manasquan BOE (Full Term)",
+  "K": "0103",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jamie SANDERS",
+   "William H. DIBBLE",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   38.1526104417671,
+   34.1837939995275,
+   0,
+   27.6635955587054
+  ],
+  "V": [
+   1615,
+   1447,
+   0,
+   1171
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4233
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Manasquan BOE (2 Year Unexpired Term)",
+  "K": "0104",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Alexander N. LEVIN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   96.9912472647702,
+   3.00875273522976
+  ],
+  "V": [
+   1773,
+   55
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1828
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Marlboro Township BOE (Full Term)",
+  "K": "0105",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 34,
+  "PR": 34,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kostantinos SKORDALOS",
+   "Valentina MENDEZ",
+   "Tara BARRY",
+   "Anthony Di CAPUA",
+   "Samantha SCHNURR",
+   "Amy N. BOLOWITZ",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   14.067965215159,
+   20.3927734813721,
+   22.7256682604371,
+   20.9447100728428,
+   10.6408240541668,
+   10.9745531559863,
+   0.25350576003594
+  ],
+  "V": [
+   4384,
+   6355,
+   7082,
+   6527,
+   3316,
+   3420,
+   79
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   31163
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Marlboro Township BOE (2 Year Unexpired Term)",
+  "K": "0106",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 34,
+  "PR": 34,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Chris SMITH",
+   "Cheryl SCUORZO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   43.385267815986,
+   56.3473771549737,
+   0.267355029040288
+  ],
+  "V": [
+   4706,
+   6112,
+   29
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   10847
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Matawan-Aberdeen Reg BOE (Matawan)",
+  "K": "0107",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lauren M. BLANK",
+   "Dana A. GABRIEL",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.842683405257,
+   47.8226755590428,
+   3.33464103570027
+  ],
+  "V": [
+   1245,
+   1219,
+   85
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2549
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Middletown Township BOE",
+  "K": "0108",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 52,
+  "PR": 52,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Amanda FARYAR",
+   "Susan HENDERSON",
+   "Bernard DAUS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.2868271622319,
+   33.2676333943404,
+   32.6364446947299,
+   1.80909474869773
+  ],
+  "V": [
+   13760,
+   14178,
+   13909,
+   771
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   42618
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Millstone Township BOE",
+  "K": "0109",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kristen ONDY",
+   "Erin BERGONZONI",
+   "Caitlin FASTIGGI",
+   "Karina RAMOS",
+   "Ronald A. CARR",
+   "Maria SIENKIEWICZ",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   16.0543824124964,
+   15.9193906084273,
+   15.7843988043583,
+   17.0957477581718,
+   17.6646417896056,
+   17.192170475364,
+   0.289268151576511
+  ],
+  "V": [
+   1665,
+   1651,
+   1637,
+   1773,
+   1832,
+   1783,
+   30
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   10371
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Monmouth Beach BOE",
+  "K": "0110",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Erin BIGLEY",
+   "Marissa LaBROCCA",
+   "Michael SPENCE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   33.8190443917316,
+   34.0901389359539,
+   31.5825144018977,
+   0.508302270416808
+  ],
+  "V": [
+   998,
+   1006,
+   932,
+   15
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2951
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Neptune City BOE",
+  "K": "0111",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "No Petition Filed",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   0,
+   0,
+   100
+  ],
+  "V": [
+   0,
+   0,
+   0,
+   268
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   268
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Neptune Township BOE",
+  "K": "0112",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 20,
+  "PR": 20,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Sharon del VALLE",
+   "Ashley LUCIEN",
+   "Sherrica McDONALD",
+   "Ebone LAWRENCE-SMITH",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   21.151817397142,
+   25.6353697132445,
+   27.3280905341901,
+   24.8969022729452,
+   0.987820082478182
+  ],
+  "V": [
+   4411,
+   5346,
+   5699,
+   5192,
+   206
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   20854
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Township of Ocean BOE",
+  "K": "0113",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 19,
+  "PR": 19,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Caitlin DAM",
+   "Gerard DALTON",
+   "Meredith HEETER",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   34.0333440205194,
+   33.0554664956717,
+   31.7142246446511,
+   1.19696483915785
+  ],
+  "V": [
+   6369,
+   6186,
+   5935,
+   224
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   18714
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Shore Reg HS BOE (Oceanport)",
+  "K": "0114",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Deirdre BOVA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.787610619469,
+   2.21238938053097
+  ],
+  "V": [
+   1989,
+   45
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2034
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Oceanport BOE",
+  "K": "0115",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Patricia KELLY",
+   "Jessica SARGENT",
+   "Theresa KOSZULINSKI",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   33.7121750248615,
+   32.4904105696832,
+   32.5188236965478,
+   1.27859070890752
+  ],
+  "V": [
+   2373,
+   2287,
+   2289,
+   90
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7039
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Red Bank Reg HS BOE (Red Bank)",
+  "K": "0116",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Nicole D. WOODS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.6712328767123,
+   2.32876712328767
+  ],
+  "V": [
+   2852,
+   68
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2920
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Red Bank Borough BOE",
+  "K": "0117",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Christina BRUNO",
+   "Daniel CERULO",
+   "Ellen McARTHUR",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   37.1174179187535,
+   30.5648302726767,
+   30.6343906510851,
+   1.6833611574847
+  ],
+  "V": [
+   2668,
+   2197,
+   2202,
+   121
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   7188
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Roosevelt BOE (Full Term)",
+  "K": "0118",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kenneth LeCOMPTE",
+   "Kristina KEMBLE",
+   "Heather GISKE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   36.2045760430686,
+   30.5518169582773,
+   30.6864064602961,
+   2.55720053835801
+  ],
+  "V": [
+   269,
+   227,
+   228,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   743
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Roosevelt BOE (2 Year Unexpired Term)",
+  "K": "0119",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   33
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   33
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Rumson-Fair Haven Reg HS BOE (Rumson)",
+  "K": "0120",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ciara DAGOSTINO",
+   "Dorothy WHITEHOUSE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.5355648535565,
+   50.3486750348675,
+   1.11576011157601
+  ],
+  "V": [
+   2088,
+   2166,
+   48
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4302
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Rumson Borough BOE",
+  "K": "0121",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Curran Ridge SCOBLE",
+   "Mike ROBERTO",
+   "Lauren FRUNZI",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.8525641025641,
+   33.3653846153846,
+   32.900641025641,
+   0.881410256410256
+  ],
+  "V": [
+   2050,
+   2082,
+   2053,
+   55
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6240
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Sea Girt BOE",
+  "K": "0122",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Todd C. LEONHARDT",
+   "Catherine LEONARDIS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   49.8628257887517,
+   47.3936899862826,
+   2.74348422496571
+  ],
+  "V": [
+   727,
+   691,
+   40
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1458
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Red Bank Reg HS BOE (Shrewsbury Boro)",
+  "K": "0123",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jennifer LIPP",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.5805535841022,
+   1.4194464158978
+  ],
+  "V": [
+   1389,
+   20
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1409
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Shrewsbury Borough BOE",
+  "K": "0124",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 3,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Cynara SAVARESE",
+   "Brendan WILLIAMS",
+   "Sarah CHOI",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.9622590279663,
+   32.7450448004344,
+   33.3966874830301,
+   0.896008688569101
+  ],
+  "V": [
+   1214,
+   1206,
+   1230,
+   33
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3683
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Monmouth Regional BOE (Shrewsbury Twp)",
+  "K": "0125",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   9
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Tinton Falls Schools BOE (Shrewsbury Twp)",
+  "K": "0126",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   10
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   10
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Spring Lake Borough BOE",
+  "K": "0127",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Deirdre KING",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   96.9118982742961,
+   3.08810172570391
+  ],
+  "V": [
+   1067,
+   34
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1101
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Spring Lake Heights BOE",
+  "K": "0128",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Eileen KING ENGLISH",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.9823455233291,
+   2.01765447667087
+  ],
+  "V": [
+   1554,
+   32
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1586
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Monmouth Reg HS BOE (Tinton Falls)",
+  "K": "0129",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Thomas G. HINTELMANN",
+   "Ketsia BEAUBRUN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   61.0792741165234,
+   38.2999044890162,
+   0.620821394460363
+  ],
+  "V": [
+   3837,
+   2406,
+   39
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6282
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Tinton Falls Schools BOE (Tinton Falls)",
+  "K": "0130",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kelly L. JARVIS",
+   "Angie SWAROOP",
+   "Nick BELLIA",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   35.9291881049969,
+   33.4089125316125,
+   30.1386587599198,
+   0.523240603470829
+  ],
+  "V": [
+   4120,
+   3831,
+   3456,
+   60
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   11467
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Union Beach BOE",
+  "K": "0131",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jaclyn WILENSKY",
+   "Katherine GILKISON",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.7145969498911,
+   43.8779956427015,
+   0,
+   7.40740740740741
+  ],
+  "V": [
+   1118,
+   1007,
+   0,
+   170
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2295
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Upper Freehold Reg BOE (Upper Freehold)",
+  "K": "0132",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lauren MADDEN",
+   "Anna ARCARO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   51.2350394703336,
+   46.7277820218997,
+   2.03717850776674
+  ],
+  "V": [
+   2012,
+   1835,
+   80
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3927
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Wall Township BOE (Full Term)",
+  "K": "0133",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 23,
+  "PR": 23,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Cody J. SMITH",
+   "Mairin BARBIERE",
+   "Kenneth WONDRACK",
+   "Olivia LOPUZZO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   33.8782667722593,
+   23.9110759135649,
+   20.6301617830071,
+   20.4491458309764,
+   1.13134970019233
+  ],
+  "V": [
+   5989,
+   4227,
+   3647,
+   3615,
+   200
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17678
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Wall Township BOE (1 Year Unexpired Term)",
+  "K": "0134",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 23,
+  "PR": 23,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kathryn LAWLOR",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.9991036749328,
+   1.00089632506722
+  ],
+  "V": [
+   6627,
+   67
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6694
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Shore Regional BOE (West Long Branch) (Full Term)",
+  "K": "0135",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Nicole CARROLL",
+   "Paul J. CHRISTOPHER",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   45.5651617034902,
+   48.3509446045469,
+   6.08389369196286
+  ],
+  "V": [
+   1423,
+   1510,
+   190
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3123
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "Shore Regional BOE (West Long Branch) (2 Year Unexpire",
+  "K": "0136",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   366
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   366
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "West Long Branch Borough BOE (Full Term)",
+  "K": "0137",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Meaghan CAVANAUGH",
+   "Cherilyn LARSEN",
+   "Ryan M. PRINGLE",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   34.5305164319249,
+   30.0234741784038,
+   30.3755868544601,
+   5.07042253521127
+  ],
+  "V": [
+   1471,
+   1279,
+   1294,
+   216
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4260
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_5",
+  "CAT": "Board of Education",
+  "C": "West Long Branch Borough BOE (1 Year Unexpired Term)",
+  "K": "0138",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   374
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   374
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Hazlet Twp FD1",
+  "K": "0139",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 17,
+  "PR": 17,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Donald MALLOY",
+   "Michael C. STORCKS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   51.4148936170213,
+   48.0106382978723,
+   0.574468085106383
+  ],
+  "V": [
+   4833,
+   4513,
+   54
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   9400
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Manalapan Twp FD2",
+  "K": "0140",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 13,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Timothy D. KIRKLAND",
+   "Joseph SPEVAK",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   54.9380014587892,
+   44.653537563822,
+   0.408460977388767
+  ],
+  "V": [
+   3766,
+   3061,
+   28
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6855
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Marlboro Twp FD1",
+  "K": "0141",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 15,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael MacDONALD",
+   "Martin RABINOWITZ",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.7606837606838,
+   45.7509157509158,
+   0.488400488400488
+  ],
+  "V": [
+   4403,
+   3747,
+   40
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   8190
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Millstone Twp FD1",
+  "K": "0142",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 7,
+  "PR": 7,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Genevieve SEMANCHICK",
+   "Ronald P. GESUALDO",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   51.2703453751489,
+   47.9753870583565,
+   0.754267566494641
+  ],
+  "V": [
+   2583,
+   2417,
+   38
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5038
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Ocean Twp FD1",
+  "K": "0143",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 13,
+  "PR": 13,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Dimitrios KELESIDIS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.8645747316268,
+   1.13542526837325
+  ],
+  "V": [
+   4789,
+   55
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4844
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Ocean Twp FD2",
+  "K": "0144",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Edward W. HORN",
+   "Earl H. GIFFORD",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   57.9308093994778,
+   41.644908616188,
+   0.424281984334204
+  ],
+  "V": [
+   1775,
+   1276,
+   13
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3064
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Tinton Falls Boro FD1",
+  "K": "0145",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Cary COSTA",
+   "Angie SWAROOP",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   68.8974218321448,
+   30.8008776741635,
+   0.301700493691717
+  ],
+  "V": [
+   2512,
+   1123,
+   11
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3646
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Tinton Falls Boro FD2",
+  "K": "0146",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Spencer MARAN",
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   96.7395473724588,
+   0,
+   3.26045262754124
+  ],
+  "V": [
+   2522,
+   0,
+   85
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2607
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Wall Twp FD1",
+  "K": "0147",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Roy CURTIS",
+   "Logan ROGERS",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.2701421800948,
+   45.9241706161137,
+   0.805687203791469
+  ],
+  "V": [
+   1124,
+   969,
+   17
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2110
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Wall Twp FD2",
+  "K": "0148",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 10,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "No Petition Filed",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   0,
+   100
+  ],
+  "V": [
+   0,
+   388
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   388
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_6",
+  "CAT": "Fire Commissioners",
+  "C": "Board of Fire Commissioners Wall Twp FD3",
+  "K": "0149",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 9,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Michael FISCHER",
+   "Eric B. OLSEN",
+   "Write-in"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   50.9318715740016,
+   48.5043069694597,
+   0.563821456538763
+  ],
+  "V": [
+   3252,
+   3097,
+   36
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   6385
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_7",
+  "CAT": "Questions",
+  "C": "Colts Neck Question",
+  "K": "0150",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 8,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   62.6644736842105,
+   37.3355263157895
+  ],
+  "V": [
+   2286,
+   1362
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3648
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_7",
+  "CAT": "Questions",
+  "C": "Deal Question",
+  "K": "0020",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 1,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   68.4210526315789,
+   31.5789473684211
+  ],
+  "V": [
+   117,
+   54
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   171
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_7",
+  "CAT": "Questions",
+  "C": "Neptune City Question",
+  "K": "0047",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 4,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   55.9055118110236,
+   44.0944881889764
+  ],
+  "V": [
+   923,
+   728
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1651
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_7",
+  "CAT": "Questions",
+  "C": "Rumson Question",
+  "K": "0151",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 6,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Yes",
+   "No"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   67.3338098641887,
+   32.6661901358113
+  ],
+  "V": [
+   1884,
+   914
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2798
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ }
+]

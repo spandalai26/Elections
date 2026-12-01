@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Ocean/127556/387270/json/en/summary.json
+accessed: 2026-11-30
+status: unofficial (county clerk / board of elections Clarity ENR; websiteupdatedat: 11/19/2026 11:14:26 AM EST)

@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Monmouth/127586/387150/json/en/electionsettings.json
+accessed: 2026-11-30
+status: unofficial (county clerk / board of elections Clarity ENR; websiteupdatedat: 11/17/2026 4:20:12 PM EST)

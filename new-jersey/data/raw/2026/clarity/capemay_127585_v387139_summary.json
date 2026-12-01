@@ -1,0 +1,2746 @@
+[
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "SUBCATKEY": "C_1_1",
+  "SUBCAT": "Federal",
+  "C": "Member of the United States Senate",
+  "K": "0004",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 129,
+  "PR": 127,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Justin Murphy",
+   "DEM Cory Booker",
+   "Joanne Kuniansky",
+   "Veronica Fernandez",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.0772428295474,
+   45.5094505709465,
+   0.562388439249823,
+   0.77022764505954,
+   0.0806905151967137
+  ],
+  "V": [
+   21707,
+   18612,
+   230,
+   315,
+   33
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   40897
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_1",
+  "CAT": "Federal",
+  "SUBCATKEY": "C_1_1",
+  "SUBCAT": "Federal",
+  "C": "Member of the House of Representatives",
+  "K": "0005",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 129,
+  "PR": 127,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Jeff Van Drew",
+   "DEM Zack Mullock",
+   "Ramon Mora, Jr.",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "",
+   ""
+  ],
+  "PCT": [
+   54.1621982316913,
+   45.2896737446677,
+   0.483782559996187,
+   0.064345463644813
+  ],
+  "V": [
+   22727,
+   19004,
+   203,
+   27
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   41961
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "Sheriff",
+  "K": "0006",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 129,
+  "PR": 127,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Robert A. Nolan",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   98.6277679612015,
+   1.37223203879845
+  ],
+  "V": [
+   26234,
+   365
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   26599
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_2",
+  "CAT": "County",
+  "SUBCATKEY": "C_2_1",
+  "SUBCAT": "County",
+  "C": "Member of the Board of County Commissioners",
+  "K": "0007",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 129,
+  "PR": 127,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Patrick Rosenello",
+   "REP Curtis Bashaw",
+   "DEM Eric J. Morey",
+   "DEM David Temple",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   28.1020893281621,
+   28.3785812586013,
+   22.2019266858501,
+   21.2123107719254,
+   0.105091955461028
+  ],
+  "V": [
+   22462,
+   22683,
+   17746,
+   16955,
+   84
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   79930
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_1",
+  "SUBCAT": "Avalon",
+  "C": "Board of Ed-Borough of Avalon",
+  "K": "0021",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 4,
+  "PR": 3,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Alexis B. Binder",
+   "Joyce Cremin",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   49.0395480225989,
+   49.2655367231638,
+   1.69491525423729
+  ],
+  "V": [
+   434,
+   436,
+   15
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   885
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_2",
+  "SUBCAT": "Cape May",
+  "C": "Member of the Council-City of Cape May",
+  "K": "0008",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Maureen K. McDade",
+   "Lorraine Baldwin",
+   "Shaine P. Meier",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   32.181168057211,
+   32.777115613826,
+   33.4525228446563,
+   1.58919348430671
+  ],
+  "V": [
+   810,
+   825,
+   842,
+   40
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   2517
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_2",
+  "SUBCAT": "Cape May",
+  "C": "Board of Ed-City of Cape May",
+  "K": "0022",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Robert Gorgone",
+   "Sharon Lee A. Kustra",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   45.195288282703,
+   46.6212027278363,
+   8.18350898946063
+  ],
+  "V": [
+   729,
+   752,
+   132
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1613
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_3",
+  "SUBCAT": "Cape May Point",
+  "C": "Board of Ed-Borough of Cape May Point",
+  "K": "0023",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 2,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Peter J. Manzo, Jr.",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.8947368421053,
+   2.10526315789474
+  ],
+  "V": [
+   93,
+   2
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   95
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Dennis Township",
+  "C": "Member of the Township Committee-Township of Dennis",
+  "K": "0009",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 9,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Thomas Van Artsdalen",
+   "REP Scott Turner",
+   "DEM John Carson",
+   "DEM Renee Pettit",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "DEM",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   31.1920302301615,
+   30.55650979045,
+   18.6362074888355,
+   19.5121951219512,
+   0.103057368601855
+  ],
+  "V": [
+   1816,
+   1779,
+   1085,
+   1136,
+   6
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5822
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_4",
+  "SUBCAT": "Dennis Township",
+  "C": "Board of Ed-Township of Dennis",
+  "K": "0024",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 9,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Jamie Burrows",
+   "Claudia Miller",
+   "Nichol Hoff",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   33.2725799918996,
+   32.5435398946942,
+   32.7055488051843,
+   1.47833130822195
+  ],
+  "V": [
+   1643,
+   1607,
+   1615,
+   73
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4938
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Lower Township",
+  "C": "Member of Council-Township of Lower-Ward 1",
+  "K": "0010",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Thomas Conrad",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   98.5387547649301,
+   1.46124523506989
+  ],
+  "V": [
+   1551,
+   23
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1574
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Lower Township",
+  "C": "Member of Council-Township of Lower-Ward 2",
+  "K": "0011",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 12,
+  "PR": 11,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Joseph Wareham",
+   "DEM Elizabeth Blair-Slemmer",
+   "Caroline Rankovic",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   "",
+   ""
+  ],
+  "PCT": [
+   53.2121212121212,
+   43.1212121212121,
+   3.63636363636364,
+   0.0303030303030303
+  ],
+  "V": [
+   1756,
+   1423,
+   120,
+   1
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3300
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Lower Township",
+  "C": "Member of Council-Township of Lower-Ward 3",
+  "K": "0012",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 10,
+  "PR": 9,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Roland A. Roy, Jr.",
+   "DEM Michelle Simmons",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "DEM",
+   ""
+  ],
+  "PCT": [
+   57.8643578643579,
+   42.0490620490621,
+   0.0865800865800866
+  ],
+  "V": [
+   2005,
+   1457,
+   3
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   3465
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Lower Township",
+  "C": "Board of Ed-Lower Cape May Regional-Lower Township",
+  "K": "0025",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 29,
+  "PR": 28,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Violanda (V. Adams) Di Renzo-Adams",
+   "Pat Holden",
+   "Roy Abrams, Jr.",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   26.3972213451216,
+   39.7063467003473,
+   33.3675402589201,
+   0.528891695610988
+  ],
+  "V": [
+   3344,
+   5030,
+   4227,
+   67
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   12668
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_5",
+  "SUBCAT": "Lower Township",
+  "C": "Board of Ed-Township of Lower Elementary",
+  "K": "0026",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 29,
+  "PR": 28,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Joann Mc Laughlin",
+   "Joseph E. Thomas",
+   "Gary Douglass, Sr.",
+   "Cynthia Baldacchini",
+   "Lauren Cox",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   22.4488655415223,
+   18.6040013412317,
+   24.5613054655192,
+   14.9156141723483,
+   19.0063708505644,
+   0.463842628814128
+  ],
+  "V": [
+   4017,
+   3329,
+   4395,
+   2669,
+   3401,
+   83
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   17894
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_6",
+  "SUBCAT": "Middle Township",
+  "C": "Member of the Township Committee-Township of Middle",
+  "K": "0013",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 19,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Christopher M. Leusner",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   97.8941153316276,
+   2.10588466837237
+  ],
+  "V": [
+   4974,
+   107
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   5081
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_6",
+  "SUBCAT": "Middle Township",
+  "C": "Board of Ed-Township of Middle",
+  "K": "0027",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 19,
+  "PR": 18,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Brian L. Vergantino",
+   "Mark A. Higginbottom",
+   "Jonathon E. Hand, Jr.",
+   "David DelConte, Jr.",
+   "Necheala Shelton",
+   "Christopher Ingersoll",
+   "Burgess R. Hamer",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   17.4625131411498,
+   17.0143307696564,
+   17.0751950423283,
+   11.2986222541913,
+   10.6733801803796,
+   12.9308913849389,
+   13.3071432523654,
+   0.237923974990317
+  ],
+  "V": [
+   3156,
+   3075,
+   3086,
+   2042,
+   1929,
+   2337,
+   2405,
+   43
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   18073
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "North Wildwood",
+  "C": "Member of the Council At Large-City of North Wildwood(UN",
+  "K": "0014",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 9,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Ronald Simone",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   98.8552739165985,
+   1.14472608340147
+  ],
+  "V": [
+   1209,
+   14
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1223
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "North Wildwood",
+  "C": "Member of the Council 1st Ward-City of North Wildwood",
+  "K": "0015",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP David Del Conte",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   99.0084985835694,
+   0.991501416430595
+  ],
+  "V": [
+   699,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   706
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "North Wildwood",
+  "C": "Member of the Council 2nd Ward-City of North Wildwood",
+  "K": "0016",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 5,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Kellyann Tolomeo",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   99.2687385740402,
+   0.731261425959781
+  ],
+  "V": [
+   543,
+   4
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   547
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_7",
+  "SUBCAT": "North Wildwood",
+  "C": "Board of Ed-City of North Wildwood",
+  "K": "0028",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 9,
+  "PR": 8,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Ronald Golden",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   66.9285153181461,
+   33.0714846818539
+  ],
+  "V": [
+   852,
+   421
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1273
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Ocean",
+  "C": "Board of Ed-City of Ocean City",
+  "K": "0029",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 21,
+  "PR": 20,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Matthew L. Maas",
+   "Steve Flogaus",
+   "Kelly Anne Hudak",
+   "Catherine Panico",
+   "Jocelyn Palaganas",
+   "Corey Niemiec",
+   "Michael Allegretto",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   8.54688194341579,
+   10.2207080432529,
+   12.583320989483,
+   11.2205599170493,
+   19.160124426011,
+   16.9011998222486,
+   21.189453414309,
+   0.177751444230484
+  ],
+  "V": [
+   1154,
+   1380,
+   1699,
+   1515,
+   2587,
+   2282,
+   2861,
+   24
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   13502
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_8",
+  "SUBCAT": "Ocean",
+  "C": "Board of Ed-City of Ocean City(UNEX)",
+  "K": "0030",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 21,
+  "PR": 20,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lisa Capra-Mansfield",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.3903420523139,
+   1.60965794768612
+  ],
+  "V": [
+   1956,
+   32
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1988
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_9",
+  "SUBCAT": "Sea Isle",
+  "C": "Board of Ed-City of Sea Isle City",
+  "K": "0031",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 5,
+  "PR": 4,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kerry E. Mullane",
+   "Sue F. Williamson",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.0111653872994,
+   50.6629448709002,
+   1.32588974180042
+  ],
+  "V": [
+   688,
+   726,
+   19
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1433
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_10",
+  "SUBCAT": "Stone Harbor",
+  "C": "Member of the Council-Borough of Stone Harbor",
+  "K": "0017",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Kenneth Biddick",
+   "REP Wendi L. Powers",
+   "Geoff Woolery",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   "",
+   ""
+  ],
+  "PCT": [
+   26.1669024045262,
+   34.2291371994342,
+   37.3408769448373,
+   2.26308345120226
+  ],
+  "V": [
+   185,
+   242,
+   264,
+   16
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   707
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_10",
+  "SUBCAT": "Stone Harbor",
+  "C": "Board of Ed-Borough of Stone Harbor",
+  "K": "0032",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Suzanne M. Walters",
+   "Mark R. Matreale",
+   "Kara Sweet",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   46.6872110939908,
+   33.1278890600924,
+   19.1063174114022,
+   1.07858243451464
+  ],
+  "V": [
+   303,
+   215,
+   124,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   649
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_10",
+  "SUBCAT": "Stone Harbor",
+  "C": "Stone Harbor Bond Question",
+  "K": "0041",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "YES",
+   "NO"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   75.7180156657963,
+   24.2819843342037
+  ],
+  "V": [
+   290,
+   93
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   383
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_11",
+  "SUBCAT": "Upper Township",
+  "C": "Member of the Township Committee-Township of Upper",
+  "K": "0018",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 16,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP Curtis T. Corson, Jr.",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   96.9987699876999,
+   3.00123001230012
+  ],
+  "V": [
+   3943,
+   122
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   4065
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_11",
+  "SUBCAT": "Upper Township",
+  "C": "Board of Ed-Township of Upper",
+  "K": "0033",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 16,
+  "PR": 15,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Anna Nistorenko",
+   "Kelly Pratt-Johnson",
+   "Elsie Jamison",
+   "Meghan Miller",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   22.4298205246203,
+   24.7399907961344,
+   26.8660837551772,
+   24.8228255867464,
+   1.14127933732168
+  ],
+  "V": [
+   2437,
+   2688,
+   2919,
+   2697,
+   124
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   10865
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_12",
+  "SUBCAT": "West Cape May",
+  "C": "Board of Ed-Lower Cape May Regional-West Cape May",
+  "K": "0034",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Kathleen Elwell",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   97.2093023255814,
+   2.7906976744186
+  ],
+  "V": [
+   418,
+   12
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   430
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_12",
+  "SUBCAT": "West Cape May",
+  "C": "Board of Ed-Borough of West Cape May",
+  "K": "0035",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Mary Margaret Lynn",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.3091787439614,
+   1.69082125603865
+  ],
+  "V": [
+   407,
+   7
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   414
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_13",
+  "SUBCAT": "West Wildwood",
+  "C": "Board of Ed-Borough of West Wildwood",
+  "K": "0036",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 2,
+  "PR": 1,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "April K. Howard",
+   "Donna Howard",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   48.6567164179104,
+   46.865671641791,
+   4.47761194029851
+  ],
+  "V": [
+   163,
+   157,
+   15
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   335
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_14",
+  "SUBCAT": "Wildwood",
+  "C": "Board of Ed-City of Wildwood",
+  "K": "0037",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 6,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Lynn Quinlan",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   78.1862745098039,
+   21.8137254901961
+  ],
+  "V": [
+   638,
+   178
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   816
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_15",
+  "SUBCAT": "Wildwood Crest",
+  "C": "Board of Ed-Borough of Wildwood Crest",
+  "K": "0038",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Nicholas Holland",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   ""
+  ],
+  "PCT": [
+   98.6602870813397,
+   1.33971291866029
+  ],
+  "V": [
+   1031,
+   14
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   1045
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_15",
+  "SUBCAT": "Wildwood Crest",
+  "C": "Board of Ed-Borough of Wildwood Crest(UNEX)",
+  "K": "0039",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 6,
+  "PR": 5,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Patrick Wood",
+   "Eileen Gianakopoulos",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   34.4758064516129,
+   64.3145161290323,
+   1.20967741935484
+  ],
+  "V": [
+   342,
+   638,
+   12
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   992
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_16",
+  "SUBCAT": "Woodbine",
+  "C": "Mayor-Borough of Woodbine",
+  "K": "0019",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 1,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP William Pikolycky",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   ""
+  ],
+  "PCT": [
+   99.4594594594595,
+   0.540540540540541
+  ],
+  "V": [
+   368,
+   2
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   370
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_16",
+  "SUBCAT": "Woodbine",
+  "C": "Member of the Council-Borough of Woodbine",
+  "K": "0020",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 2,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "REP David Bennett",
+   "REP Hector Cruz",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "REP",
+   "REP",
+   ""
+  ],
+  "PCT": [
+   49.0106544901065,
+   50.9893455098935,
+   0
+  ],
+  "V": [
+   322,
+   335,
+   0
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   657
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ },
+ {
+  "CATKEY": "C_3",
+  "CAT": "Municipal",
+  "SUBCATKEY": "C_3_16",
+  "SUBCAT": "Woodbine",
+  "C": "Board of Ed-Borough of Woodbine",
+  "K": "0040",
+  "AggID": null,
+  "regvoters": 0,
+  "BCxContest": 0,
+  "VF": 3,
+  "TP": 3,
+  "PR": 2,
+  "TV": 0,
+  "BC": 0,
+  "RC": 0,
+  "RO": 0,
+  "CH": [
+   "Janita Hutchinson",
+   "Miriam Vives-Rivera",
+   "WRITE-IN"
+  ],
+  "CHAggId": null,
+  "P": [
+   "",
+   "",
+   ""
+  ],
+  "PCT": [
+   47.3381294964029,
+   45.6115107913669,
+   7.05035971223022
+  ],
+  "V": [
+   329,
+   317,
+   49
+  ],
+  "RCVRoundVGain": null,
+  "RCVRoundPCTGain": null,
+  "T": [
+   695
+  ],
+  "RCVExhaustedBallots": null,
+  "RCVBallotsCast": null,
+  "RCVOverVotes": null,
+  "W": [
+   0,
+   0,
+   0
+  ],
+  "CRC": [
+   0,
+   0,
+   0
+  ],
+  "CRO": [
+   0,
+   0,
+   0
+  ],
+  "IsCumulative": null,
+  "CumulativeVotes": null,
+  "CumulativeChoices": null,
+  "CumulativePercentages": null,
+  "IsContestNoChoice": 0,
+  "IsRCV": false,
+  "RCVAwaitingResults": false,
+  "RCVRounds": 0
+ }
+]
