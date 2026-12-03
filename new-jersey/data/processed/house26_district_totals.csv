@@ -1,0 +1,13 @@
+cd,contested,counties,dem,rep,total,margin,dem_share_pct
+NJ-01,True,"Burlington, Camden, Gloucester",185431,77181,263511,41.08,70.37
+NJ-02,True,"Atlantic, Cape May, Cumberland, Gloucester, Ocean, Salem",141141,132030,276190,3.30,51.10
+NJ-03,True,"Burlington, Mercer, Monmouth",176468,98595,280787,27.73,62.85
+NJ-04,True,"Monmouth, Ocean",110452,158256,269038,-17.77,41.05
+NJ-05,True,"Bergen, Passaic, Sussex",172794,95039,276438,28.13,62.51
+NJ-06,True,"Middlesex, Monmouth",152107,66264,219307,39.14,69.36
+NJ-07,True,"Hunterdon, Morris, Somerset, Sussex, Union, Warren",194292,137903,337984,16.68,57.49
+NJ-08,False,"Essex, Hudson, Union",112422,0,127853,,87.93
+NJ-09,True,"Bergen, Hudson, Passaic",127426,59820,190435,35.50,66.91
+NJ-10,True,"Essex, Hudson, Union",157020,28378,185641,69.30,84.58
+NJ-11,True,"Essex, Morris, Passaic",176545,109459,288991,23.21,61.09
+NJ-12,True,"Mercer, Middlesex, Somerset, Union",171346,67470,243196,42.71,70.46

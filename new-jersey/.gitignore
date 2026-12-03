@@ -1,0 +1,15 @@
+# Local planning notes
+stories.md
+
+# Python / uv / tooling caches
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Large re-downloadable 2026 PDFs (see corresponding .source.txt sidecars)
+data/raw/2026/periodic/*.pdf
+data/raw/2026/county_pdf/*.pdf
+!data/raw/2026/county_pdf/warren.pdf

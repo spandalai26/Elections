@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Ocean/106715/272713/json/en/electionsettings.json
+accessed: 2026-12-01
+status: certified (Ocean County Clarity ENR); websiteupdatedat: 12/2/2020 11:04:20 AM EST

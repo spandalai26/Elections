@@ -10,11 +10,18 @@ Requires Python 3.12+ and [`uv`](https://docs.astral.sh/uv/).
 # Refresh 2026 Clarity ENR county summaries
 uv run python -m src.clarity
 
-# Parse 2026 Clarity summaries + county clerk PDFs into data/processed/sen26_county_official.csv
+# Parse 2026 Clarity summaries + county clerk PDFs into sen26_county_official.csv and house26_county_district.csv
 uv run python -m src.county_2026
 
 # Build 2017-2026 county margins table into data/processed/county_margins.csv
 uv run python -m src.build_county_table
+
+# Build 2026 Senate-vs-House comparison across all 21 counties (and 12 House districts)
+uv run python -m src.build_senate_vs_house
+
+# Fetch Ocean County 2020/2024/2025 baselines & 2026 precinct geometry, then build Ocean story datasets & GitHub Pages bundle
+uv run python -m src.fetch_ocean
+uv run python -m src.ocean_story
 
 # Quality checks
 uv run pytest -q
