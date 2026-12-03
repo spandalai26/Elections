@@ -1,0 +1,3 @@
+source: https://maps.nj.gov/arcgis/rest/services/Framework/Government_Boundaries/MapServer/1/query?where=1%3D1&outFields=COUNTY,FIPSSTCO,COUNTY_LABEL&outSR=4326&f=geojson&geometryPrecision=4&maxAllowableOffset=0.001
+accessed: 2026-12-02
+status: official (New Jersey Office of GIS / NJGIN Government Boundaries)

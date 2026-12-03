@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Lakewood Split — How One Town Turned Ocean County Into 2026’s Biggest Mystery</title>
+  <meta name="description" content="How a bipartisan endorsement in Lakewood, New Jersey created an 84-point split on the same ballot—and made deeply Republican Ocean County look like a blue-wave miracle." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f1ec;
+      --ink: #1a1c1e;
+      --ink-muted: #555b62;
+      --border: #e2dfd7;
+      --dem: #1d5fa7;
+      --dem-soft: #e7f0fa;
+      --rep: #b8322a;
+      --rep-soft: #fbeae8;
+      --split: #5b2c91;
+      --split-soft: #f2ecfa;
+      --accent: #0f4c81;
+      --shadow: 0 2px 12px rgba(20, 24, 31, 0.06);
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .prose {
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Shared Series Navigation */
+    nav.series-nav {
+      background: #14171c;
+      color: #e6e8ec;
+      border-bottom: 1px solid #262b33;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .series-nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+    }
+
+    .series-brand {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .series-brand span {
+      color: #93c5fd;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-left: 6px;
+    }
+
+    .series-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .series-link {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 5px 11px;
+      border-radius: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .series-link:hover {
+      background: rgba(255, 255, 255, 0.09);
+      color: #ffffff;
+    }
+
+    .series-link.active {
+      background: var(--split);
+      color: #ffffff;
+    }
+
+    /* Header / Hero */
+    header.hero {
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 0 40px;
+    }
+
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--split);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      color: #111315;
+    }
+
+    .dek {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.12rem, 1.8vw, 1.32rem);
+      line-height: 1.5;
+      color: #363c42;
+      margin: 0 0 24px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    .meta-bar strong { color: var(--ink); font-weight: 600; }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 32px 0 44px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.85rem;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .kpi-value.split { color: var(--split); }
+    .kpi-value.dem { color: var(--dem); }
+    .kpi-value.rep { color: var(--rep); }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .kpi-sub {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* Typography */
+    section {
+      padding: 36px 0;
+    }
+
+    h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+      color: #111315;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    p {
+      margin: 0 0 18px;
+      font-size: 1.02rem;
+      color: #25292e;
+    }
+
+    .pill-dem {
+      display: inline-block;
+      background: var(--dem-soft);
+      color: var(--dem);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .pill-rep {
+      display: inline-block;
+      background: var(--rep-soft);
+      color: var(--rep);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .pill-split {
+      display: inline-block;
+      background: var(--split-soft);
+      color: var(--split);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    /* Viz Cards */
+    .viz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin: 28px 0;
+      box-shadow: var(--shadow);
+    }
+
+    .viz-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .viz-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #111315;
+      margin: 0 0 4px;
+    }
+
+    .viz-subtitle {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .viz-footnote {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Controls */
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover { background: #e8e5dc; }
+    .btn.active {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .btn.btn-split.active {
+      background: var(--split);
+      border-color: var(--split);
+    }
+
+    select.control-select, input.control-input {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.86rem;
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    /* Map Layout */
+    .map-shell {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    #precinct-map {
+      height: 580px;
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #eef2f5;
+      z-index: 1;
+    }
+
+    /* Mute standard OSM basemap tiles so precinct choropleth colors stay crisp */
+    #precinct-map .leaflet-tile-pane {
+      filter: grayscale(80%) brightness(1.06) contrast(0.92);
+    }
+
+    .map-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .inspector-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      flex: 1;
+    }
+
+    .inspector-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .inspector-name {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin: 0 0 2px;
+    }
+
+    .inspector-meta {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.86rem;
+    }
+
+    .stat-row:last-child { border-bottom: none; }
+    .stat-row .val {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+    }
+
+    .legend-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+
+    .legend-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .legend-bar {
+      height: 12px;
+      border-radius: 4px;
+      margin-bottom: 5px;
+    }
+
+    .legend-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    /* Callout box */
+    .callout {
+      background: var(--split-soft);
+      border-left: 4px solid var(--split);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 20px;
+      margin: 24px 0;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--split);
+      font-size: 0.94rem;
+      margin-bottom: 6px;
+    }
+
+    .callout p {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+
+    th, td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    th:first-child, td:first-child,
+    th:nth-child(2), td:nth-child(2) {
+      text-align: left;
+    }
+
+    th {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      background: var(--surface-alt);
+      font-weight: 700;
+      user-select: none;
+    }
+
+    th.sortable { cursor: pointer; }
+    th.sortable:hover { color: var(--ink); background: #eae7df; }
+
+    td.mono { font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; }
+    tr.highlight-row { background: var(--split-soft); font-weight: 600; }
+    tr.total-row { background: var(--surface-alt); font-weight: 700; border-top: 2px solid #c9c4b8; }
+    tr:hover td { background: rgba(91, 44, 145, 0.04); }
+
+    .badge-corridor {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: var(--split);
+      color: #fff;
+      padding: 1px 5px;
+      border-radius: 3px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* SVG Charts & Tooltip */
+    .chart-svg { width: 100%; height: auto; display: block; }
+
+    .floating-tip {
+      position: fixed;
+      pointer-events: none;
+      background: rgba(20, 24, 31, 0.95);
+      color: #fff;
+      padding: 10px 13px;
+      border-radius: 7px;
+      font-size: 0.8rem;
+      line-height: 1.45;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      z-index: 9999;
+      opacity: 0;
+      transition: opacity 0.1s ease;
+      max-width: 280px;
+    }
+
+    .floating-tip .tip-title {
+      font-weight: 700;
+      font-size: 0.86rem;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+
+    .floating-tip .mono { font-family: 'JetBrains Mono', monospace; }
+
+    /* Concentration bar */
+    .split-meter {
+      display: flex;
+      height: 36px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 14px 0 8px;
+      border: 1px solid var(--border);
+    }
+
+    .split-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 0 6px;
+    }
+
+    .split-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin: 8px 0 14px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .split-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .split-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .split-legend-item strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 36px 0 56px;
+      margin-top: 40px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    footer h3 { color: var(--ink); font-size: 0.95rem; margin-bottom: 10px; }
+    footer ul { margin: 0 0 14px; padding-left: 20px; }
+    footer li { margin-bottom: 6px; }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .map-shell { grid-template-columns: 1fr; }
+      #precinct-map { height: 440px; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .viz-card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip" class="floating-tip"></div>
+
+  <nav class="series-nav" aria-label="NJ 2026 Election Analysis Stories">
+    <div class="series-nav-inner">
+      <a class="series-brand" href="./index.html">New Jersey Election Atlas <span>2017&ndash;2026</span></a>
+      <div class="series-links">
+        <a class="series-link" href="./index.html">1. The Two-Stage Wave</a>
+        <a class="series-link active" href="./lakewood-split.html" aria-current="page">2. The Lakewood Split</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="prose">
+        <div class="kicker">New Jersey Politics &middot; Ocean County Deep Dive</div>
+        <h1>The Lakewood Split: How One Town Made New Jersey’s Reddest County Look Like a Blue-Wave Miracle</h1>
+        <p class="dek">
+          On election night, deeply Republican Ocean County appeared to swing <strong>26 points</strong> toward Democrats in the U.S. Senate race—nearly double the shift anywhere else in New Jersey. Follow the ballots down to the neighborhood level, though, and the mystery solves itself: in one town, thousands of voters picked a Republican for Congress and a Democrat for Senate on the exact same ballot.
+        </p>
+        <div class="meta-bar">
+          <span><strong>The Story:</strong> All 21 NJ Counties &middot; 33 Ocean Towns &middot; 418 Neighborhood Precincts</span>
+          <span><strong>Sources:</strong> Official County Election Offices (2026) &amp; Certified NJ Division of Elections (2020&ndash;2025)</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value split">+15.2 pts</div>
+          <div class="kpi-label">Booker’s Extra Edge in Ocean</div>
+          <div class="kpi-sub">Cory Booker ran 15 points ahead of Democratic House candidates in Ocean—7&times; wider than in any other NJ county.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value split">D+15 vs. R+69</div>
+          <div class="kpi-label">Lakewood on the Same Ballot</div>
+          <div class="kpi-sub">Lakewood voters chose Cory Booker by <span class="pill-dem">D+15.3</span> and Republican Chris Smith by <span class="pill-rep">R+68.6</span>—an 84-point split.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value dem">93% in 4 Towns</div>
+          <div class="kpi-label">Where the Extra Votes Came From</div>
+          <div class="kpi-sub">More than 13,200 of Booker’s 14,277 extra votes came from Lakewood and its three next-door neighbors: Jackson, Toms River &amp; Manchester.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value rep">0 vs. 212</div>
+          <div class="kpi-label">One Neighborhood: District 27</div>
+          <div class="kpi-sub">Not a single voter picked the House Democrat (0&ndash;306), yet 212 of those exact same voters chose Cory Booker (212&ndash;72).</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SECTION 1: 21-COUNTY COMPARISON -->
+    <section id="statewide">
+      <div class="prose">
+        <h2>1. One County Jumped Off the Map</h2>
+        <p>
+          In November 2026, Senator Cory Booker won re-election by nearly <span class="pill-dem">28 points</span>—an impressive <strong>13.5-point</strong> jump over Governor Mikie Sherrill’s victory just one year earlier. Almost every county in New Jersey moved left by somewhere between 9 and 15 points.
+        </p>
+        <p>
+          Except one county broke the pattern completely. Ocean County—New Jersey’s most reliably Republican stronghold, which backed Jack Ciattarelli by <span class="pill-rep">34.5 points</span> in 2025—suddenly narrowed to just <span class="pill-rep">8.3 points</span> in the Senate race, a jaw-dropping <strong>26.2-point</strong> leap.
+        </p>
+        <p>
+          Had the Jersey Shore suddenly turned purple overnight? One quick look down the same ballot answers the question: <strong>no</strong>. Across New Jersey, voters who picked Cory Booker almost always picked Democrats for Congress too—statewide across contested counties, Senate and House margins were practically identical. In Ocean County, however, Republicans still cruised in the U.S. House races by <span class="pill-rep">23.4 points</span>—a completely normal <strong>11.1-point</strong> shift from 2025—while Booker ran <span class="pill-split">15.2 points</span> ahead of his own party.
+        </p>
+        <p>
+          Even more telling: look right across the border at <strong>Monmouth County</strong>, which shares longtime Republican Rep. Chris Smith’s congressional district with Ocean. In Monmouth, there was virtually no gap between Senate and House at all. Whatever happened didn’t happen along the whole Jersey Shore—it happened inside Ocean County.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Where Did Voters Split Their Ticket Between Senate and Congress?</div>
+            <p class="viz-subtitle" id="county-chart-subtitle">
+              How far Cory Booker ran ahead of (or behind) Democratic U.S. House candidates across New Jersey’s 18 counties with contested House races. Hover any row for exact votes.
+            </p>
+          </div>
+          <div class="btn-group" id="county-chart-toggle">
+            <button class="btn btn-split active" data-mode="gap">Booker vs. House Gap</button>
+            <button class="btn" data-mode="swing">2025&rarr;2026: Senate vs. House</button>
+          </div>
+        </div>
+        <div id="county-chart-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Why 18 counties instead of 21?</strong> Essex, Hudson, and Union include parts of NJ-08, where Republicans did not field a House candidate, so they are left out here to keep the comparison fair. At the opposite end of the chart, Bergen (<code>&minus;6.7</code>) and Sussex (<code>&minus;4.7</code>) show strong Democratic House candidates running ahead of Booker.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE 418-PRECINCT MAP -->
+    <section id="map-section">
+      <div class="prose">
+        <h2>2. Zooming In on All 418 Neighborhoods</h2>
+        <p>
+          When you map every single one of Ocean County’s 418 voting precincts, the mystery stops being subtle—it practically glows in the dark.
+        </p>
+        <p>
+          Use the buttons below to flip between the <strong>U.S. House</strong> map and the <strong>U.S. Senate</strong> map. In the House and County Commissioner races, northern Ocean County is a solid wall of Republican red. Click over to U.S. Senate, and <strong>Lakewood Township</strong> suddenly flips vivid Democratic blue—an island of blue surrounded by red on all sides.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Every Neighborhood in Ocean County (418 Voting Precincts)</div>
+            <p class="viz-subtitle">Hover or click any neighborhood to see how those exact voters voted for Senate, Congress, and County Commissioner.</p>
+          </div>
+          <div class="btn-group" id="map-layer-controls">
+            <button class="btn btn-split active" data-layer="gap">Ticket Split</button>
+            <button class="btn" data-layer="sm">2026 Senate (Booker)</button>
+            <button class="btn" data-layer="hm">2026 U.S. House</button>
+            <button class="btn" data-layer="cm">2026 Commissioner</button>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+          <span style="font-size: 0.8rem; font-weight: 600; color: var(--ink-muted);">Jump to:</span>
+          <button class="btn" id="zoom-county">All of Ocean County</button>
+          <button class="btn" id="zoom-corridor">Lakewood &amp; Neighbors</button>
+          <button class="btn" id="zoom-d27">Lakewood District 27 (+148 pts)</button>
+        </div>
+
+        <div class="map-shell">
+          <div id="precinct-map"></div>
+          <div class="map-sidebar">
+            <div class="legend-box" id="map-legend"></div>
+            <div class="inspector-box" id="precinct-inspector">
+              <div class="inspector-kicker">Neighborhood Spotlight</div>
+              <div class="inspector-name">Lakewood District 27</div>
+              <div class="inspector-meta">Lakewood &middot; NJ-04 &middot; Click any neighborhood to pin</div>
+              <div id="inspector-rows"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="viz-footnote">
+          <strong>How sharply localized was this?</strong> Across all 418 neighborhoods in Ocean County, exactly 53 saw a ticket split of 30 points or more: <strong>36 in Lakewood, 8 in Jackson, 6 in Toms River, and 3 in Manchester</strong>—and <strong>not a single one</strong> anywhere across the other 29 towns.
+        </div>
+      </div>
+
+      <div class="prose">
+        <div class="callout">
+          <div class="callout-title">Inside One Polling Place: Lakewood District 27</div>
+          <p>
+            Picture voters walking into the polling booth in Lakewood’s 27th District. For Congress, <strong>306 people</strong> voted for Republican Chris Smith and <strong>not a single person</strong> voted for Democrat Rachel Peace (<span class="pill-rep">R+99.7</span>). One line down, <strong>292 people</strong> backed Republican County Commissioner Frank Sadeghi versus <strong>1</strong> for Democrat Kia Phua (<span class="pill-rep">R+98.0</span>). Yet at the top of those exact same ballots, <strong>212 voters</strong> chose Democrat Cory Booker over Republican Justin Murphy’s <strong>72</strong> (<span class="pill-dem">D+48.4</span>)—an astonishing <span class="pill-split">148-point swing</span> from one line of the ballot to the next.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FOUR-TOWN CORRIDOR CONCENTRATION -->
+    <section id="corridor">
+      <div class="prose">
+        <h2>3. One Endorsement, Four Neighboring Towns</h2>
+        <p>
+          Ask anyone in Ocean County why this happened, and they will give you a two-word answer: <strong>the Vaad</strong>. Ahead of the November 2026 election, the Lakewood Vaad—the influential Orthodox Jewish community council in Lakewood, whose growing community stretches into bordering neighborhoods of Jackson, northern Toms River, and Manchester—issued an explicit split-ticket endorsement: backing <strong>Democrat Cory Booker</strong> for U.S. Senate right alongside <strong>Republican Rep. Chris Smith</strong> and <strong>Republican County Commissioner Frank Sadeghi</strong>. (Earlier in the primary, the Vaad had supported a different Republican for Senate before Justin Murphy won the nomination.)
+        </p>
+        <p>
+          Look at the numbers inside Lakewood and you can see how directly voters followed that slate. Republican Justin Murphy received <strong>10,265 fewer votes</strong> in Lakewood than Rep. Chris Smith—and those voters didn’t just leave the Senate line blank. Roughly <strong>9 out of 10</strong> of them crossed over and voted straight for Cory Booker (<strong>+9,254 extra votes</strong>).
+        </p>
+        <p>
+          Together, Lakewood and its three next-door neighbors accounted for <strong>93% of Booker’s extra votes in Ocean County</strong>. Step outside those four towns into the rest of Ocean County—29 shore and pine-barrens communities from Brick and Point Pleasant down to Barnegat and Long Beach Island—and the Senate-versus-House gap shrinks to an ordinary <strong>+3.1 points</strong>, right in line with neighboring South Jersey counties.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-title">Where Booker’s 14,277 Extra Ocean County Votes Came From</div>
+        <p class="viz-subtitle">Nearly two-thirds of Booker’s extra votes over House Democrats came from Lakewood Township by itself.</p>
+        <div class="split-meter" id="concentration-meter"></div>
+        <div class="split-legend" id="concentration-legend"></div>
+        <div class="table-wrap">
+          <table id="corridor-table">
+            <thead>
+              <tr>
+                <th>Town / Area</th>
+                <th>2025 Gov</th>
+                <th>2020 Sen</th>
+                <th>2026 Senate</th>
+                <th>2026 House</th>
+                <th>2026 Comm.</th>
+                <th>Ticket Split</th>
+                <th>Booker Extra Votes</th>
+                <th>Share</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 2020 -> 2024 -> 2025 -> 2026 TRAJECTORY -->
+    <section id="history">
+      <div class="prose">
+        <h2>4. Wait—Why Didn’t This Happen When the Vaad Backed Booker in 2020?</h2>
+        <p>
+          Here is the twist that makes 2026 even more remarkable: <strong>the Lakewood Vaad endorsed Cory Booker in 2020, too</strong>. Yet six years ago, Booker still lost Lakewood by nearly <span class="pill-rep">60 points</span>. Why did the exact same endorsement suddenly hand him a <span class="pill-dem">15-point win</span> in 2026?
+        </p>
+        <p>
+          Two things changed completely. First, in 2020 Donald Trump was at the top of the ballot and swept Lakewood by <span class="pill-rep">65 points</span>, pulling straight-ticket Republican votes down the entire ballot; Booker ran just 5 points ahead of Joe Biden. Five years later, in 2025, the Vaad enthusiastically backed Republican Jack Ciattarelli for governor, and Lakewood voted Republican by an eye-popping <span class="pill-rep">81 points</span> (36,803 to 3,900).
+        </p>
+        <p>
+          In 2026, Trump wasn’t on the ballot, overall turnout dropped by a third, and the Republican Senate nominee didn’t have the Vaad’s support. Look at Lakewood’s U.S. House line and you’d think nothing unusual happened—it moved 12 points toward Democrats from 2025, matching the rest of the state. On the Senate line, though, Cory Booker nearly <strong>doubled his own 2020 vote total</strong> in Lakewood (jumping from <strong>6,686 to 12,909 votes</strong>)—a staggering 75-point turnaround from his own race six years earlier, and a 96-point leap from the 2025 governor’s race.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Six Years of Elections in One Line (2020&ndash;2026)</div>
+            <p class="viz-subtitle">See how Lakewood—or any other Ocean County town—voted across nine races compared with the rest of Ocean County.</p>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <label for="muni-select" style="font-size:0.82rem; font-weight:600; color:var(--ink-muted);">Pick a town:</label>
+            <select id="muni-select" class="control-select"></select>
+          </div>
+        </div>
+        <div id="timeline-chart-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Why does 2020 House look bluer in Toms River, Brick, Berkeley, and Lacey?</strong> Before New Jersey redrew its congressional maps in 2022, those towns sat in Democrat Andy Kim’s district (NJ-03) rather than Republican Chris Smith’s district (NJ-04).
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: ALL 33 MUNICIPALITIES TABLE -->
+    <section id="explorer">
+      <div class="prose">
+        <h2>5. Look Up Any Town in Ocean County</h2>
+        <p>
+          Sort or search every town in Ocean County below. A few tiny beach boroughs—like Beach Haven (+10.1 points on just 517 ballots) and Surf City (+8.3 points on 711 ballots)—show noticeable percentage gaps from a few dozen split ballots. Meanwhile, Toms River’s six high-split northern neighborhoods are spread across more than 31,000 voters. Add up the actual ballots, though, and the story is unmistakable: outside Lakewood and its three neighbors, Ocean County moved right along with the rest of New Jersey.
+        </p>
+        <div class="callout" style="background: var(--dem-soft); border-left-color: var(--dem);">
+          <div class="callout-title" style="color: var(--dem);">See the statewide picture</div>
+          <p>
+            Want to see how Ocean County’s 2026 surge fits alongside the rest of New Jersey’s 21 counties—from Hudson and Passaic’s 2025 snapback to Monmouth and Hunterdon flipping blue in 2026?
+          </p>
+          <p style="margin-top: 10px;">
+            <a href="./index.html" style="font-weight:700; color:var(--dem); text-decoration:none;">&larr; Read Story #1: The Two-Stage Wave</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">All 33 Ocean County Towns (2020&ndash;2026)</div>
+            <p class="viz-subtitle">Click any column to sort. Purple badges mark Lakewood and its three neighboring towns.</p>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <input type="text" id="muni-search" class="control-input" placeholder="Search town..." />
+            <button class="btn" id="filter-corridor">Lakewood &amp; 3 Neighbors</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="muni-table">
+            <thead>
+              <tr>
+                <th class="sortable" data-key="muni">Town</th>
+                <th>District</th>
+                <th class="sortable" data-key="sen26_total">2026 Votes</th>
+                <th class="sortable" data-key="sen20">2020 Sen</th>
+                <th class="sortable" data-key="gov25">2025 Gov</th>
+                <th class="sortable" data-key="house26">2026 House</th>
+                <th class="sortable" data-key="sen26">2026 Sen</th>
+                <th class="sortable" data-key="gap">Ticket Split &#9662;</th>
+                <th class="sortable" data-key="booker_surplus">Booker Extra Votes</th>
+                <th class="sortable" data-key="swing25_sen">2026 Sen Shift</th>
+                <th class="sortable" data-key="swing25_house">2026 House Shift</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container prose">
+      <h3>Notes, Sources &amp; Technical Details</h3>
+      <ul>
+        <li><strong>How margins and ticket splits are calculated:</strong> Every margin is <code>(Democratic votes &minus; Republican votes) &divide; total votes cast &times; 100</code>, including third-party and write-in votes. The ticket split is Booker’s Senate margin minus the Democratic U.S. House margin in the same county, town, or precinct.</li>
+        <li><strong>2026 official county sources (unofficial / county-certified):</strong> All 21 counties were compiled from official Clarity ENR releases (14 counties) and county clerk / board of elections PDFs (Bergen, Camden, Hunterdon, Salem, Sussex, Union, Warren). Statewide NJ Division of Elections certification is expected in December 2026.</li>
+        <li><strong>Uncontested NJ-08 note:</strong> NJ-08 (parts of Essex, Hudson, and Union) had no Republican House nominee in 2026 (accounting for 5.8%, 71.6%, and 9.8% of House votes in those three counties) and is excluded from the 18-county comparison. In Union County, where precinct-level Senate returns are available, an exact match across the 376 contested precincts (NJ-07, NJ-10, NJ-12) yields Senate <code>D+44.05</code> vs. House <code>D+44.04</code> (<code>+0.01</code> pts).</li>
+        <li><strong>Historical baselines (certified):</strong> 2024 President, 2024 U.S. Senate, and 2025 Governor town totals come from certified NJ Division of Elections Ocean County PDFs. 2020 town totals come from Ocean County’s certified Clarity ENR precinct file (<code>106715</code>), matching certified NJ DOS D/R totals to the single vote.</li>
+        <li><strong>Neighborhood map boundaries:</strong> All 418 physical precincts (excluding 2 overseas ballot districts) were decoded from Ocean County Clerk’s official Clarity ENR boundary file and reconciled 100% against county summary totals. Outside the four-town corridor, Murphy’s &minus;2,817 vote drop vs. House GOP went primarily to independent/write-in Senate candidates (+1,885 votes, as NJ-04 had no third-party candidate) rather than Booker (+1,011).</li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const fmtMargin = (v) => {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      return (v >= 0 ? 'D+' : 'R+') + Math.abs(v).toFixed(1);
+    };
+    const fmtPts = (v) => {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      return (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1);
+    };
+    const fmtSignedInt = (v) => {
+      if (v === null || v === undefined) return '—';
+      return (v >= 0 ? '+' : '−') + Math.abs(v).toLocaleString();
+    };
+    const marginColor = (v) => (v >= 0 ? '#1d5fa7' : '#b8322a');
+
+    // Tooltip helpers
+    const tipEl = document.getElementById('tooltip');
+    function showTip(evt, html) {
+      tipEl.innerHTML = html;
+      tipEl.style.opacity = '1';
+      moveTip(evt);
+    }
+    function moveTip(evt) {
+      const pad = 14;
+      const w = tipEl.offsetWidth || 240;
+      const h = tipEl.offsetHeight || 90;
+      let x = evt.clientX + pad;
+      let y = evt.clientY + pad;
+      if (x + w > window.innerWidth - 10) x = evt.clientX - w - pad;
+      if (y + h > window.innerHeight - 10) y = evt.clientY - h - pad;
+      tipEl.style.left = x + 'px';
+      tipEl.style.top = y + 'px';
+    }
+    function hideTip() { tipEl.style.opacity = '0'; }
+
+    // Color scales for map
+    function colorGap(v) {
+      if (v >= 100) return '#2d004b';
+      if (v >= 60)  return '#542788';
+      if (v >= 30)  return '#8073ac';
+      if (v >= 12)  return '#b2abd2';
+      if (v >= 4)   return '#d8daeb';
+      if (v >= -4)  return '#f2f1ec';
+      return '#f1a340';
+    }
+    function colorPartisan(v) {
+      if (v >= 40)  return '#084594';
+      if (v >= 20)  return '#2171b5';
+      if (v >= 8)   return '#6baed6';
+      if (v >= 0)   return '#bdd7e7';
+      if (v >= -10) return '#fcae91';
+      if (v >= -25) return '#fb6a4a';
+      if (v >= -45) return '#de2d26';
+      if (v >= -70) return '#a50f15';
+      return '#67000d';
+    }
+
+    // ---------------------------------------------------------
+    // 1. 21-County Chart (SVG)
+    // ---------------------------------------------------------
+    function renderCountyChart(counties, mode) {
+      const wrap = document.getElementById('county-chart-wrap');
+      const subtitle = document.getElementById('county-chart-subtitle');
+      const contested = counties.filter((c) => !c.uncontested);
+
+      const data = [...contested].sort((a, b) =>
+        mode === 'gap' ? b.gap - a.gap : b.swing25_sen - a.swing25_sen
+      );
+
+      subtitle.textContent = mode === 'gap'
+        ? 'How far Cory Booker ran ahead of (or behind) Democratic U.S. House candidates across New Jersey’s 18 counties with contested House races. Hover any row for exact votes.'
+        : '2025 to 2026 U.S. House shift (gray) vs. U.S. Senate shift (purple/blue). Ocean’s House shift (+11.1) was completely normal; its Senate jump (+26.2) stands alone.';
+
+      const W = 920;
+      const rowH = 29;
+      const padL = 130, padR = mode === 'gap' ? 82 : 165, padT = 28, padB = 34;
+      const H = padT + data.length * rowH + padB;
+      const plotW = W - padL - padR;
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="2026 NJ county Senate vs House comparison">`;
+
+      if (mode === 'gap') {
+        const minX = -8, maxX = 17;
+        const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+        const x0 = xScale(0);
+
+        // Gridlines
+        for (const tick of [-6, -3, 0, 3, 6, 9, 12, 15]) {
+          const x = xScale(tick);
+          svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${tick === 0 ? '#666' : '#e6e3db'}" stroke-width="${tick === 0 ? 1.5 : 1}" />`;
+          svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${tick === 0 ? '0' : (tick > 0 ? '+' + tick : tick)}</text>`;
+        }
+
+        // Top axis callouts
+        svg += `<text x="${x0 - 8}" y="14" text-anchor="end" font-size="11" font-weight="600" fill="#1d5fa7">&larr; House Dems ran ahead</text>`;
+        svg += `<text x="${x0 + 8}" y="14" text-anchor="start" font-size="11" font-weight="600" fill="#5b2c91">Booker ran ahead &rarr;</text>`;
+
+        data.forEach((d, i) => {
+          const y = padT + i * rowH;
+          const isOcean = d.county === 'Ocean';
+          const isMonmouth = d.county === 'Monmouth';
+          const barX = d.gap >= 0 ? x0 : xScale(d.gap);
+          const barW = Math.max(2, Math.abs(xScale(d.gap) - x0));
+          const fill = isOcean ? '#5b2c91' : (d.gap >= 0 ? '#9c7ec4' : '#4a85c5');
+          const rowBg = isOcean ? '#f2ecfa' : (isMonmouth ? '#f8f7f2' : 'transparent');
+
+          svg += `<g class="county-row" data-county="${d.county}" style="cursor:pointer;">`;
+          svg += `<rect x="0" y="${y}" width="${W}" height="${rowH}" fill="${rowBg}" rx="4" />`;
+          svg += `<text x="${padL - 10}" y="${y + 19}" text-anchor="end" font-size="12.5" font-weight="${isOcean || isMonmouth ? '700' : '500'}" fill="${isOcean ? '#5b2c91' : '#1a1c1e'}">${d.county}${isMonmouth ? ' (NJ-04)' : ''}</text>`;
+          svg += `<rect x="${barX}" y="${y + 5}" width="${barW}" height="${rowH - 10}" fill="${fill}" rx="3" />`;
+          const lblX = d.gap >= 0 ? barX + barW + 7 : barX - 7;
+          const anchor = d.gap >= 0 ? 'start' : 'end';
+          svg += `<text x="${lblX}" y="${y + 19}" text-anchor="${anchor}" font-size="11.5" font-weight="${isOcean ? '700' : '600'}" font-family="JetBrains Mono, monospace" fill="${isOcean ? '#5b2c91' : '#333'}">${fmtPts(d.gap)}</text>`;
+          svg += `</g>`;
+        });
+      } else {
+        const minX = 4, maxX = 28;
+        const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+
+        for (const tick of [5, 10, 15, 20, 25]) {
+          const x = xScale(tick);
+          svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="#e6e3db" stroke-width="1" />`;
+          svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">+${tick} pts</text>`;
+        }
+
+        // Legend in top bar
+        svg += `<circle cx="${padL + 10}" cy="10" r="5" fill="#7c858e" /><text x="${padL + 20}" y="14" font-size="11.5" font-weight="600" fill="#444">25&rarr;26 House Swing</text>`;
+        svg += `<circle cx="${padL + 175}" cy="10" r="5" fill="#1d5fa7" /><text x="${padL + 185}" y="14" font-size="11.5" font-weight="600" fill="#1d5fa7">25&rarr;26 Senate Swing</text>`;
+        svg += `<circle cx="${padL + 345}" cy="10" r="5.5" fill="#5b2c91" /><text x="${padL + 355}" y="14" font-size="11.5" font-weight="600" fill="#5b2c91">Ocean Senate Swing</text>`;
+
+        data.forEach((d, i) => {
+          const y = padT + i * rowH;
+          const cy = y + rowH / 2;
+          const isOcean = d.county === 'Ocean';
+          const xH = xScale(d.swing25_house);
+          const xS = xScale(d.swing25_sen);
+          svg += `<g class="county-row" data-county="${d.county}" style="cursor:pointer;">`;
+          svg += `<rect x="0" y="${y}" width="${W}" height="${rowH}" fill="${isOcean ? '#f2ecfa' : 'transparent'}" rx="4" />`;
+          svg += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" font-size="12.5" font-weight="${isOcean ? '700' : '500'}" fill="${isOcean ? '#5b2c91' : '#1a1c1e'}">${d.county}</text>`;
+          svg += `<line x1="${xH}" y1="${cy}" x2="${xS}" y2="${cy}" stroke="${isOcean ? '#5b2c91' : (d.gap >= 0 ? '#a991cc' : '#7baad9')}" stroke-width="${isOcean ? 4 : 2.5}" />`;
+          svg += `<circle cx="${xH}" cy="${cy}" r="${isOcean ? 5.5 : 4.5}" fill="#7c858e" />`;
+          svg += `<circle cx="${xS}" cy="${cy}" r="${isOcean ? 6.5 : 5}" fill="${isOcean ? '#5b2c91' : '#1d5fa7'}" />`;
+          const maxPt = Math.max(xH, xS);
+          svg += `<text x="${maxPt + 10}" y="${cy + 4}" font-size="11" font-weight="${isOcean ? '700' : '500'}" font-family="JetBrains Mono, monospace" fill="${isOcean ? '#5b2c91' : '#444'}">Sen ${fmtPts(d.swing25_sen)} / Hse ${fmtPts(d.swing25_house)}</text>`;
+          svg += `</g>`;
+        });
+      }
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+
+      const byName = Object.fromEntries(data.map((d) => [d.county, d]));
+      wrap.querySelectorAll('.county-row').forEach((g) => {
+        const d = byName[g.dataset.county];
+        g.addEventListener('mouseenter', (e) => {
+          showTip(e, `
+            <div class="tip-title">${d.county} County (${d.cds})</div>
+            <div>2025 Governor: <span class="mono">${fmtMargin(d.gov25)}</span></div>
+            <div>2026 Senate: <span class="mono">${fmtMargin(d.sen26)}</span> (vs. 2025: <span class="mono">${fmtPts(d.swing25_sen)}</span>)</div>
+            <div>2026 House: <span class="mono">${fmtMargin(d.house26)}</span> (vs. 2025: <span class="mono">${fmtPts(d.swing25_house)}</span>)</div>
+            <div><strong>Ticket Split (Sen &minus; House): <span class="mono">${fmtPts(d.gap)} pts</span></strong></div>
+            <div>Booker extra votes: <span class="mono">${fmtSignedInt(d.booker_surplus)}</span></div>
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 2. Interactive Leaflet Precinct Map (418 Precincts)
+    // ---------------------------------------------------------
+    function initPrecinctMap(geojson) {
+      const map = L.map('precinct-map', {
+        center: [39.88, -74.26],
+        zoom: 10,
+        scrollWheelZoom: false,
+      });
+
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &middot; Precinct shapes: Ocean County Clerk Clarity ENR',
+        maxZoom: 16,
+      }).addTo(map);
+
+      let activeLayerKey = 'gap';
+      let pinnedLayer = null;
+
+      function updateLegend(key) {
+        const box = document.getElementById('map-legend');
+        if (key === 'gap') {
+          box.innerHTML = `
+            <div class="legend-title">2026 Ticket Split: Senate &minus; House (pts)</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #f1a340 0%, #f2f1ec 15%, #d8daeb 30%, #b2abd2 48%, #8073ac 68%, #542788 84%, #2d004b 100%);"></div>
+            <div class="legend-ticks"><span>&minus;10</span><span>0</span><span>+15</span><span>+40</span><span>+80</span><span>+140+</span></div>
+          `;
+        } else {
+          const labels = {
+            sm: '2026 U.S. Senate Margin (Booker vs. Murphy)',
+            hm: '2026 U.S. House Margin (NJ-02 / NJ-04)',
+            cm: '2026 County Commissioner Margin (Phua vs. Sadeghi)',
+          };
+          box.innerHTML = `
+            <div class="legend-title">${labels[key]}</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #67000d 0%, #a50f15 18%, #de2d26 32%, #fb6a4a 43%, #fcae91 49%, #bdd7e7 53%, #6baed6 68%, #2171b5 84%, #084594 100%);"></div>
+            <div class="legend-ticks"><span>R+80</span><span>R+40</span><span>Even</span><span>D+20</span><span>D+50+</span></div>
+          `;
+        }
+      }
+
+      function renderInspector(props, pinned) {
+        const box = document.getElementById('precinct-inspector');
+        box.querySelector('.inspector-name').textContent = props.p;
+        box.querySelector('.inspector-meta').textContent =
+          `${props.m} · ${props.cd} · ${pinned ? 'Pinned (click map to change)' : 'Hovering neighborhood'}`;
+        document.getElementById('inspector-rows').innerHTML = `
+          <div class="stat-row">
+            <span>2026 Senate (Booker/Murphy)</span>
+            <span class="val" style="color:${marginColor(props.sm)}">${fmtMargin(props.sm)}</span>
+          </div>
+          <div class="stat-row" style="font-size:0.78rem; color:var(--ink-muted); padding-top:0;">
+            <span>Senate votes cast</span>
+            <span class="val">${props.sd.toLocaleString()} D &ndash; ${props.sr.toLocaleString()} R</span>
+          </div>
+          <div class="stat-row">
+            <span>2026 U.S. House (${props.cd})</span>
+            <span class="val" style="color:${marginColor(props.hm)}">${fmtMargin(props.hm)}</span>
+          </div>
+          <div class="stat-row" style="font-size:0.78rem; color:var(--ink-muted); padding-top:0;">
+            <span>House votes cast</span>
+            <span class="val">${props.hd.toLocaleString()} D &ndash; ${props.hr.toLocaleString()} R</span>
+          </div>
+          <div class="stat-row">
+            <span>2026 County Commissioner</span>
+            <span class="val" style="color:${marginColor(props.cm)}">${fmtMargin(props.cm)}</span>
+          </div>
+          <div class="stat-row">
+            <span><strong>Ticket Split (Sen &minus; House)</strong></span>
+            <span class="val" style="color:var(--split)">${fmtPts(props.gap)} pts</span>
+          </div>
+          <div class="stat-row">
+            <span>Booker Extra Votes</span>
+            <span class="val" style="color:var(--split)">${fmtSignedInt(props.bs)}</span>
+          </div>
+        `;
+      }
+
+      function styleFeature(feat) {
+        const p = feat.properties;
+        const val = p[activeLayerKey];
+        const fill = activeLayerKey === 'gap' ? colorGap(val) : colorPartisan(val);
+        return {
+          fillColor: fill,
+          weight: p.m === 'Lakewood' ? 0.9 : 0.45,
+          color: p.m === 'Lakewood' ? '#3a2255' : '#666a70',
+          fillOpacity: 0.84,
+        };
+      }
+
+      let d27Layer = null;
+      const geoLayer = L.geoJSON(geojson, {
+        style: styleFeature,
+        onEachFeature: (feat, layer) => {
+          if (feat.properties.p === 'Lakewood District 27') d27Layer = layer;
+          layer.on('mouseover', () => {
+            layer.setStyle({ weight: 2.2, color: '#111', fillOpacity: 0.95 });
+            layer.bringToFront();
+            renderInspector(feat.properties, false);
+          });
+          layer.on('mouseout', () => {
+            if (pinnedLayer !== layer) geoLayer.resetStyle(layer);
+            if (pinnedLayer) renderInspector(pinnedLayer.feature.properties, true);
+          });
+          layer.on('click', () => {
+            if (pinnedLayer) geoLayer.resetStyle(pinnedLayer);
+            pinnedLayer = layer;
+            layer.setStyle({ weight: 2.6, color: '#111', fillOpacity: 0.95 });
+            layer.bringToFront();
+            renderInspector(feat.properties, true);
+          });
+        },
+      }).addTo(map);
+
+      map.fitBounds(geoLayer.getBounds(), { padding: [14, 14] });
+      updateLegend('gap');
+      if (d27Layer) {
+        pinnedLayer = d27Layer;
+        d27Layer.setStyle({ weight: 2.6, color: '#111', fillOpacity: 0.95 });
+        d27Layer.bringToFront();
+        renderInspector(d27Layer.feature.properties, true);
+      }
+
+      // Layer toggles
+      document.querySelectorAll('#map-layer-controls .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#map-layer-controls .btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeLayerKey = btn.dataset.layer;
+          geoLayer.setStyle(styleFeature);
+          if (pinnedLayer) pinnedLayer.setStyle({ weight: 2.6, color: '#111' });
+          updateLegend(activeLayerKey);
+        });
+      });
+
+      // Zoom presets
+      document.getElementById('zoom-county').addEventListener('click', () => {
+        map.fitBounds(geoLayer.getBounds(), { padding: [14, 14] });
+      });
+      document.getElementById('zoom-corridor').addEventListener('click', () => {
+        map.setView([40.06, -74.22], 12);
+      });
+      document.getElementById('zoom-d27').addEventListener('click', () => {
+        if (!d27Layer) return;
+        if (pinnedLayer) geoLayer.resetStyle(pinnedLayer);
+        pinnedLayer = d27Layer;
+        d27Layer.setStyle({ weight: 3, color: '#111', fillOpacity: 0.96 });
+        d27Layer.bringToFront();
+        renderInspector(d27Layer.feature.properties, true);
+        map.fitBounds(d27Layer.getBounds(), { maxZoom: 14, padding: [50, 50] });
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 3. Corridor Concentration Meter & Table
+    // ---------------------------------------------------------
+    function renderCorridorSection(groups) {
+      const totalSurplus = groups.find((g) => g.label === 'Ocean County Total').booker_surplus;
+      const segs = [
+        { label: 'Lakewood', color: '#4c1d95' },
+        { label: 'Jackson', color: '#6d28d9' },
+        { label: 'Toms River', color: '#7c3aed' },
+        { label: 'Manchester', color: '#8b5cf6' },
+        { label: 'Other 29 Munis + Overseas', color: '#9ca3af' },
+      ];
+
+      const meter = document.getElementById('concentration-meter');
+      meter.innerHTML = segs.map((s) => {
+        const g = groups.find((x) => x.label === s.label);
+        const pct = (g.booker_surplus / totalSurplus) * 100;
+        const shortName = s.label.startsWith('Other') ? 'Other 29' : s.label;
+        return `<div class="split-seg" style="width:${pct.toFixed(2)}%; background:${s.color};" title="${s.label}: ${fmtSignedInt(g.booker_surplus)} (${pct.toFixed(1)}%)">${pct >= 10 ? `${shortName} (${pct.toFixed(0)}%)` : ''}</div>`;
+      }).join('');
+
+      const legend = document.getElementById('concentration-legend');
+      legend.innerHTML = segs.map((s) => {
+        const g = groups.find((x) => x.label === s.label);
+        const pct = (g.booker_surplus / totalSurplus) * 100;
+        const shortName = s.label.startsWith('Other') ? 'Other 29 + Overseas' : s.label;
+        return `<span class="split-legend-item"><span class="split-swatch" style="background:${s.color};"></span><strong>${shortName}</strong> ${fmtSignedInt(g.booker_surplus)} (${pct.toFixed(1)}%)</span>`;
+      }).join('');
+
+      const tbody = document.querySelector('#corridor-table tbody');
+      const displayGroupLabel = (lbl) => {
+        if (lbl === 'Top 4 Combined') return 'Lakewood & 3 Neighbors (Combined)';
+        if (lbl === 'Other 29 Munis + Overseas') return 'Rest of Ocean (29 Towns + Overseas)';
+        return lbl;
+      };
+      tbody.innerHTML = groups.map((g) => {
+        const pct = (g.booker_surplus / totalSurplus) * 100;
+        const cls = g.label === 'Top 4 Combined'
+          ? 'highlight-row'
+          : (g.label === 'Ocean County Total' ? 'total-row' : '');
+        return `
+          <tr class="${cls}">
+            <td>${displayGroupLabel(g.label)}</td>
+            <td class="mono" style="color:${marginColor(g.gov25)}">${fmtMargin(g.gov25)}</td>
+            <td class="mono" style="color:${marginColor(g.sen20)}">${fmtMargin(g.sen20)}</td>
+            <td class="mono" style="color:${marginColor(g.sen26)}">${fmtMargin(g.sen26)}</td>
+            <td class="mono" style="color:${marginColor(g.house26)}">${fmtMargin(g.house26)}</td>
+            <td class="mono" style="color:${marginColor(g.comm26)}">${fmtMargin(g.comm26)}</td>
+            <td class="mono" style="color:var(--split); font-weight:700;">${fmtPts(g.gap)}</td>
+            <td class="mono">${fmtSignedInt(g.booker_surplus)}</td>
+            <td class="mono">${pct.toFixed(1)}%</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // ---------------------------------------------------------
+    // 4. Multi-Election Trajectory Chart (2020 -> 2026)
+    // ---------------------------------------------------------
+    function renderTimelineChart(munis, restGroup, focusName) {
+      const m = munis.find((x) => x.muni === focusName);
+      const wrap = document.getElementById('timeline-chart-wrap');
+
+      const points = [
+        { key: 'pres20', label: '2020 Pres', sub: 'Biden v Trump', val: m.pres20 },
+        { key: 'sen20',  label: '2020 Sen',  sub: 'Booker v Mehta', val: m.sen20, booker: true },
+        { key: 'house20',label: '2020 House',sub: 'US House', val: m.house20 },
+        { key: 'pres24', label: '2024 Pres', sub: 'Harris v Trump', val: m.pres24 },
+        { key: 'sen24',  label: '2024 Sen',  sub: 'Kim v Bashaw', val: m.sen24 },
+        { key: 'gov25',  label: '2025 Gov',  sub: 'Sherrill v Ciattarelli', val: m.gov25 },
+        { key: 'house26',label: '2026 House',sub: m.cds, val: m.house26 },
+        { key: 'comm26', label: '2026 Comm.',sub: 'Phua v Sadeghi', val: m.comm26 },
+        { key: 'sen26',  label: '2026 Sen',  sub: 'Booker v Murphy', val: m.sen26, highlight: true },
+      ];
+
+      // Rest-of-Ocean reference series (all 9 contests)
+      const restRef = {
+        pres20: restGroup.pres20,
+        sen20: restGroup.sen20,
+        house20: restGroup.house20,
+        pres24: restGroup.pres24,
+        sen24: restGroup.sen24,
+        gov25: restGroup.gov25,
+        house26: restGroup.house26,
+        comm26: restGroup.comm26,
+        sen26: restGroup.sen26,
+      };
+
+      const W = 920, H = 360;
+      const padL = 64, padR = 56, padT = 32, padB = 64;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const minY = -90, maxY = 30;
+      const xAt = (i) => padL + (i / (points.length - 1)) * plotW;
+      const yAt = (v) => padT + ((maxY - v) / (maxY - minY)) * plotH;
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Multi-election trajectory">`;
+
+      // Zero line & grid
+      for (const tick of [20, 0, -20, -40, -60, -80]) {
+        const y = yAt(tick);
+        svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${tick === 0 ? '#555' : '#e6e3db'}" stroke-width="${tick === 0 ? 1.5 : 1}" stroke-dasharray="${tick === 0 ? '' : '3,3'}" />`;
+        const lbl = tick === 0 ? 'Even' : (tick > 0 ? 'D+' + tick : 'R+' + Math.abs(tick));
+        svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${lbl}</text>`;
+      }
+
+      // Highlight band for 2026 contests
+      const x26Start = xAt(6) - 24;
+      const x26End = xAt(8) + 24;
+      svg += `<rect x="${x26Start}" y="${padT}" width="${x26End - x26Start}" height="${plotH}" fill="#f2ecfa" opacity="0.55" rx="6" />`;
+      svg += `<text x="${(x26Start + x26End) / 2}" y="${padT + 14}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5b2c91">SAME NOV 2026 BALLOT</text>`;
+
+      // Rest-of-Ocean dashed line
+      const restPts = points
+        .map((p, i) => (restRef[p.key] !== undefined ? [xAt(i), yAt(restRef[p.key]), restRef[p.key]] : null))
+        .filter(Boolean);
+      const restPath = restPts.map((pt, idx) => `${idx === 0 ? 'M' : 'L'}${pt[0]},${pt[1]}`).join(' ');
+      svg += `<path d="${restPath}" fill="none" stroke="#9aa1a9" stroke-width="2" stroke-dasharray="5,4" />`;
+      restPts.forEach(([rx, ry]) => {
+        svg += `<circle cx="${rx}" cy="${ry}" r="3.5" fill="#9aa1a9" />`;
+      });
+
+      // Focus municipality line
+      const mainPath = points.map((p, i) => `${i === 0 ? 'M' : 'L'}${xAt(i)},${yAt(p.val)}`).join(' ');
+      svg += `<path d="${mainPath}" fill="none" stroke="#5b2c91" stroke-width="3" />`;
+
+      // Points & labels
+      points.forEach((p, i) => {
+        const cx = xAt(i), cy = yAt(p.val);
+        const r = p.highlight ? 7.5 : (p.booker ? 6 : 5);
+        const fill = p.highlight ? '#1d5fa7' : (p.val >= 0 ? '#1d5fa7' : '#b8322a');
+        svg += `<g class="tl-pt" data-idx="${i}" style="cursor:pointer;">`;
+        svg += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" stroke="#fff" stroke-width="2" />`;
+        const lblY = p.val > 0 || p.highlight ? cy - 12 : cy + 17;
+        svg += `<text x="${cx}" y="${lblY}" text-anchor="middle" font-size="11" font-weight="${p.highlight || p.key === 'gov25' ? '700' : '600'}" font-family="JetBrains Mono, monospace" fill="${p.highlight ? '#1d5fa7' : '#222'}">${fmtMargin(p.val)}</text>`;
+        svg += `<text x="${cx}" y="${H - 34}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#222">${p.label}</text>`;
+        svg += `<text x="${cx}" y="${H - 18}" text-anchor="middle" font-size="9.5" fill="#6b7178">${p.sub}</text>`;
+        svg += `</g>`;
+      });
+
+      // Legend
+      svg += `<line x1="${padL}" y1="14" x2="${padL + 22}" y2="14" stroke="#5b2c91" stroke-width="3" />`;
+      svg += `<text x="${padL + 28}" y="18" font-size="11.5" font-weight="700" fill="#5b2c91">${focusName}</text>`;
+      svg += `<line x1="${padL + 160}" y1="14" x2="${padL + 182}" y2="14" stroke="#9aa1a9" stroke-width="2" stroke-dasharray="5,4" />`;
+      svg += `<text x="${padL + 188}" y="18" font-size="11.5" font-weight="600" fill="#6b7178">Rest of Ocean County (29 towns)</text>`;
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+
+      wrap.querySelectorAll('.tl-pt').forEach((g) => {
+        const p = points[Number(g.dataset.idx)];
+        g.addEventListener('mouseenter', (e) => {
+          const ref = restRef[p.key] !== undefined ? `<div>Rest of Ocean County: <span class="mono">${fmtMargin(restRef[p.key])}</span></div>` : '';
+          showTip(e, `
+            <div class="tip-title">${focusName} &middot; ${p.label}</div>
+            <div>${p.sub}: <strong class="mono">${fmtMargin(p.val)}</strong></div>
+            ${ref}
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 5. Sortable / Filterable 33-Municipality Table
+    // ---------------------------------------------------------
+    function initMuniTable(munis) {
+      let sortKey = 'gap';
+      let sortDir = -1;
+      let corridorOnly = false;
+      let query = '';
+
+      const tbody = document.querySelector('#muni-table tbody');
+      const headers = document.querySelectorAll('#muni-table th.sortable');
+
+      function render() {
+        const filtered = munis.filter((m) => {
+          if (corridorOnly && !m.corridor) return false;
+          if (query && !m.muni.toLowerCase().includes(query)) return false;
+          return true;
+        });
+        filtered.sort((a, b) => {
+          const va = a[sortKey], vb = b[sortKey];
+          if (typeof va === 'string') return va.localeCompare(vb) * sortDir;
+          return (va - vb) * sortDir;
+        });
+
+        tbody.innerHTML = filtered.map((m) => `
+          <tr class="${m.muni === 'Lakewood' ? 'highlight-row' : ''}">
+            <td>${m.muni}${m.corridor ? '<span class="badge-corridor">Top 4</span>' : ''}</td>
+            <td class="mono">${m.cds}</td>
+            <td class="mono">${m.sen26_total.toLocaleString()}</td>
+            <td class="mono" style="color:${marginColor(m.sen20)}">${fmtMargin(m.sen20)}</td>
+            <td class="mono" style="color:${marginColor(m.gov25)}">${fmtMargin(m.gov25)}</td>
+            <td class="mono" style="color:${marginColor(m.house26)}">${fmtMargin(m.house26)}</td>
+            <td class="mono" style="color:${marginColor(m.sen26)}">${fmtMargin(m.sen26)}</td>
+            <td class="mono" style="color:var(--split); font-weight:700;">${fmtPts(m.gap)}</td>
+            <td class="mono">${fmtSignedInt(m.booker_surplus)}</td>
+            <td class="mono">${fmtPts(m.swing25_sen)}</td>
+            <td class="mono">${fmtPts(m.swing25_house)}</td>
+          </tr>
+        `).join('');
+      }
+
+      headers.forEach((th) => {
+        th.addEventListener('click', () => {
+          const k = th.dataset.key;
+          if (sortKey === k) {
+            sortDir *= -1;
+          } else {
+            sortKey = k;
+            sortDir = k === 'muni' ? 1 : -1;
+          }
+          headers.forEach((h) => {
+            h.textContent = h.textContent.replace(/ [▴▾]$/, '');
+          });
+          th.textContent += sortDir === -1 ? ' ▾' : ' ▴';
+          render();
+        });
+      });
+
+      document.getElementById('muni-search').addEventListener('input', (e) => {
+        query = e.target.value.trim().toLowerCase();
+        render();
+      });
+
+      const corrBtn = document.getElementById('filter-corridor');
+      corrBtn.addEventListener('click', () => {
+        corridorOnly = !corridorOnly;
+        corrBtn.classList.toggle('active', corridorOnly);
+        render();
+      });
+
+      render();
+    }
+
+    // ---------------------------------------------------------
+    // Boot (load compact summary first; stream precinct map GeoJSON in parallel)
+    // ---------------------------------------------------------
+    fetch('./data/ocean_story_data.json')
+      .then((res) => {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then((data) => {
+        // 1. County chart
+        renderCountyChart(data.counties, 'gap');
+        document.querySelectorAll('#county-chart-toggle .btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('#county-chart-toggle .btn').forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderCountyChart(data.counties, btn.dataset.mode);
+          });
+        });
+
+        // 3. Corridor concentration
+        renderCorridorSection(data.groups);
+
+        // 4. Multi-election timeline
+        const restGroup = data.groups.find((g) => g.label === 'Other 29 Munis + Overseas');
+        const sel = document.getElementById('muni-select');
+        data.municipalities.forEach((m) => {
+          const opt = document.createElement('option');
+          opt.value = m.muni;
+          opt.textContent = m.muni + (m.corridor ? ' ★' : '');
+          if (m.muni === 'Lakewood') opt.selected = true;
+          sel.appendChild(opt);
+        });
+        renderTimelineChart(data.municipalities, restGroup, 'Lakewood');
+        sel.addEventListener('change', () => renderTimelineChart(data.municipalities, restGroup, sel.value));
+
+        // 5. Explorer table
+        initMuniTable(data.municipalities);
+      })
+      .catch((err) => {
+        document.body.insertAdjacentHTML(
+          'afterbegin',
+          `<div style="background:#fee2e2;color:#991b1b;padding:16px;text-align:center;font-weight:600;">Failed to load ./data/ocean_story_data.json (${err.message}). Serve via HTTP (e.g. GitHub Pages or <code>python -m http.server -d docs</code>).</div>`
+        );
+      });
+
+    // 2. Map geometry loads independently so charts render immediately
+    fetch('./data/ocean_precincts.geojson')
+      .then((res) => {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then((geojson) => {
+        initPrecinctMap(geojson);
+      })
+      .catch((err) => {
+        document.getElementById('precinct-map').innerHTML =
+          `<div style="padding:24px;color:#991b1b;font-weight:600;">Failed to load ./data/ocean_precincts.geojson (${err.message}).</div>`;
+      });
+  </script>
+</body>
+</html>

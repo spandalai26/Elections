@@ -24,6 +24,7 @@ __pycache__/
 !new-jersey/data/raw/2024/
 !new-jersey/data/raw/2025/
 !new-jersey/data/raw/2026/
+!new-jersey/data/raw/geo/
 new-jersey/data/raw/2026/*
 !new-jersey/data/raw/2026/*.csv
 !new-jersey/data/raw/2026/*.pdf

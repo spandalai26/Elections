@@ -19,6 +19,10 @@ uv run python -m src.build_county_table
 # Build 2026 Senate-vs-House comparison across all 21 counties (and 12 House districts)
 uv run python -m src.build_senate_vs_house
 
+# Fetch NJGIN 21-county boundary GeoJSON and build the Two-Stage Wave story datasets & GitHub Pages bundle
+uv run python -m src.fetch_nj_counties
+uv run python -m src.two_stage_story
+
 # Fetch Ocean County 2020/2024/2025 baselines & 2026 precinct geometry, then build Ocean story datasets & GitHub Pages bundle
 uv run python -m src.fetch_ocean
 uv run python -m src.ocean_story

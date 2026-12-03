@@ -10,7 +10,7 @@ Live site (GitHub Pages): https://spandalai26.github.io/Elections/
 |---|---|---|
 | [`florida-2026`](florida-2026/) | [View story](https://spandalai26.github.io/Elections/florida-2026/) | Counterfactual analysis rerunning Florida's 2026 U.S. House, Senate, and Governor votes on the 2022 congressional lines, with paired district maps, uniform-swing curves, and Monte Carlo simulations. |
 | [`2026-closest-house-races`](2026-closest-house-races/) | [View story](https://spandalai26.github.io/Elections/2026-closest-house-races/) | Interactive scroll story mapping the five closest U.S. House races of the November 3, 2026 midterms (MN-1, NC-3, NC-5, TN-4, FL-27) using 2026 Census 120th Congress boundaries and county-level results. |
-| [`new-jersey`](new-jersey/) | [View story](https://spandalai26.github.io/Elections/new-jersey/docs/) | County-level ingestion, reconciliation, and interactive 418-precinct analysis of New Jersey's November 3, 2026 general election ("The Lakewood Split") against 2017–2025 certified baselines. |
+| [`new-jersey`](new-jersey/) | [Two Blue Waves](https://spandalai26.github.io/Elections/new-jersey/docs/) · [The Lakewood Split](https://spandalai26.github.io/Elections/new-jersey/docs/lakewood-split.html) | County-level and 418-precinct analysis of New Jersey's 2024–2026 blue shift across all 21 counties ("Two Blue Waves, Not One" and "The Lakewood Split") against 2017–2025 certified baselines. |
 
 ## Previewing locally
 
