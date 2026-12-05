@@ -27,6 +27,14 @@ uv run python -m src.two_stage_story
 uv run python -m src.fetch_ocean
 uv run python -m src.ocean_story
 
+# Fetch 2022/2024 House baselines, Bergen baselines & CD/Bergen GeoJSON, then build Story 03 datasets & GitHub Pages bundle
+uv run python -m src.fetch_house_story
+uv run python -m src.house_story
+
+# Fetch 2020-2026 NJ turnout, SVRS registration & Clarity vote-method files, then build Story 04 datasets & GitHub Pages bundle
+uv run python -m src.fetch_turnout_story
+uv run python -m src.turnout_story
+
 # Quality checks
 uv run pytest -q
 uv run ruff check src tests

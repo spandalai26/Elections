@@ -1,0 +1,2163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The 11–1 House Map &amp; Bergen’s Mirror-Image Split — New Jersey Election Atlas</title>
+  <meta name="description" content="How Democrats flipped NJ-07 and NJ-02 to leave Chris Smith as New Jersey's sole GOP House member—and why Bergen County split its ballot in the exact opposite direction of Ocean County." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f1ec;
+      --ink: #1a1c1e;
+      --ink-muted: #555b62;
+      --border: #e2dfd7;
+      --dem: #1d5fa7;
+      --dem-soft: #e7f0fa;
+      --rep: #b8322a;
+      --rep-soft: #fbeae8;
+      --teal: #0f766e;
+      --teal-soft: #e6f6f4;
+      --split: #5b2c91;
+      --split-soft: #f2ecfa;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --shadow: 0 2px 12px rgba(20, 24, 31, 0.06);
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .prose {
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Shared Series Navigation */
+    nav.series-nav {
+      background: #14171c;
+      color: #e6e8ec;
+      border-bottom: 1px solid #262b33;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .series-nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+    }
+
+    .series-brand {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .series-brand span {
+      color: #93c5fd;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-left: 6px;
+    }
+
+    .series-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .series-link {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 5px 11px;
+      border-radius: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .series-link:hover {
+      background: rgba(255, 255, 255, 0.09);
+      color: #ffffff;
+    }
+
+    .series-link.active {
+      background: var(--teal);
+      color: #ffffff;
+    }
+
+    /* Hero */
+    header.hero {
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 0 40px;
+    }
+
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      color: #111315;
+    }
+
+    .dek {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+      line-height: 1.5;
+      color: #363c42;
+      margin: 0 0 24px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    .meta-bar strong { color: var(--ink); font-weight: 600; }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 32px 0 12px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1.12;
+      margin-bottom: 6px;
+      white-space: nowrap;
+    }
+
+    .kpi-value.dem { color: var(--dem); }
+    .kpi-value.teal { color: var(--teal); }
+    .kpi-value.split { color: var(--split); }
+    .kpi-value.rep { color: var(--rep); }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .kpi-sub {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.42;
+    }
+
+    /* Typography */
+    section { padding: 36px 0; }
+
+    h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+      color: #111315;
+    }
+
+    h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    p {
+      margin: 0 0 18px;
+      font-size: 1.02rem;
+      color: #25292e;
+    }
+
+    .pill-dem, .pill-rep, .pill-teal, .pill-split, .pill-amber {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .pill-dem { background: var(--dem-soft); color: var(--dem); }
+    .pill-rep { background: var(--rep-soft); color: var(--rep); }
+    .pill-teal { background: var(--teal-soft); color: var(--teal); }
+    .pill-split { background: var(--split-soft); color: var(--split); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber); }
+
+    /* Visualization Cards */
+    .viz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin: 28px 0;
+      box-shadow: var(--shadow);
+    }
+
+    .viz-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .viz-title {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: #111315;
+    }
+
+    .viz-subtitle {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin: 0;
+      max-width: 660px;
+    }
+
+    .viz-footnote {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Controls */
+    .btn-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover { color: var(--ink); background: rgba(255,255,255,0.65); }
+    .btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    .btn.btn-teal.active {
+      background: var(--teal);
+      color: #fff;
+    }
+    .btn.btn-dem.active {
+      background: var(--dem);
+      color: #fff;
+    }
+
+    /* Quick Jump Pills */
+    .quick-jumps {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .quick-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+
+    .jump-pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .jump-pill:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: var(--teal-soft);
+    }
+
+    .jump-pill.active {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    /* Map + Inspector Grid */
+    .map-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.95fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .map-frame {
+      position: relative;
+      height: 560px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #eef1f5;
+    }
+
+    .map-frame.bergen-h {
+      height: 520px;
+    }
+
+    .map-legend {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .legend-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .legend-bar {
+      height: 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .legend-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .inspector {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .inspector-head {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+
+    .inspector-badge {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+
+    .badge-flip { background: var(--teal); color: #fff; }
+    .badge-dem { background: var(--dem-soft); color: var(--dem); }
+    .badge-rep { background: var(--rep-soft); color: var(--rep); }
+    .badge-uncont { background: var(--amber-soft); color: var(--amber); }
+
+    .inspector-name {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #111315;
+      margin-bottom: 4px;
+    }
+
+    .inspector-meta {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(0,0,0,0.08);
+      font-size: 0.86rem;
+    }
+
+    .stat-row:last-child { border-bottom: 0; }
+    .stat-row .val {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+    }
+
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.78rem;
+    }
+
+    .mini-table th {
+      text-align: left;
+      font-weight: 700;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--border);
+      padding: 4px 4px;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .mini-table th.num, .mini-table td.num { text-align: right; font-family: 'JetBrains Mono', monospace; }
+
+    .mini-table td {
+      padding: 4px 4px;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .inspector-note {
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* Spotlight Cards */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .spotlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--teal);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .spotlight-card.rep-accent { border-top-color: var(--rep); }
+    .spotlight-card.dem-accent { border-top-color: var(--dem); }
+
+    .spotlight-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    .spotlight-card.rep-accent .spotlight-kicker { color: var(--rep); }
+    .spotlight-card.dem-accent .spotlight-kicker { color: var(--dem); }
+
+    .spotlight-card h3 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.15rem;
+      margin: 0 0 8px;
+    }
+
+    .spotlight-card p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Bergen Group Strip & Mirror Comparison */
+    .group-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .group-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .group-card.featured {
+      background: var(--teal-soft);
+      border-color: #99d5cf;
+    }
+
+    .group-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .group-sub {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .mirror-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin: 24px 0;
+    }
+
+    .mirror-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .mirror-card.ocean { border-top: 4px solid var(--split); }
+    .mirror-card.bergen { border-top: 4px solid var(--teal); }
+
+    .mirror-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .mirror-card.ocean .mirror-eyebrow { color: var(--split); }
+    .mirror-card.bergen .mirror-eyebrow { color: var(--teal); }
+
+    .mirror-card h3 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.32rem;
+      margin: 0 0 8px;
+    }
+
+    .mirror-big {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin: 10px 0;
+    }
+
+    .mirror-card.ocean .mirror-big { color: var(--split); }
+    .mirror-card.bergen .mirror-big { color: var(--teal); }
+
+    .mirror-card p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin: 0 0 10px;
+    }
+
+    /* SVG Charts */
+    .chart-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Explorer Table */
+    .explorer-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .search-input {
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.86rem;
+      min-width: 260px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--teal);
+      border-color: var(--teal);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      max-height: 460px;
+      overflow-y: auto;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+
+    table.data-table thead th {
+      position: sticky;
+      top: 0;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 10px;
+      text-align: left;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      z-index: 2;
+    }
+
+    table.data-table thead th.num { text-align: right; }
+    table.data-table thead th:hover { color: var(--ink); }
+
+    table.data-table tbody td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #eeece6;
+      white-space: nowrap;
+    }
+
+    table.data-table tbody td.num {
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+    }
+
+    table.data-table tbody tr:hover { background: #f8f7f3; }
+    table.data-table tbody tr.hl-row { background: var(--teal-soft); font-weight: 600; }
+
+    /* Callout Box */
+    .callout {
+      background: var(--teal-soft);
+      border-left: 4px solid var(--teal);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 22px 0;
+      font-size: 0.95rem;
+    }
+
+    .callout strong { color: #0a4f4a; }
+
+    /* Floating Tooltip */
+    .floating-tip {
+      position: fixed;
+      pointer-events: none;
+      z-index: 2000;
+      background: rgba(20, 23, 28, 0.95);
+      color: #f4f5f7;
+      padding: 10px 13px;
+      border-radius: 8px;
+      font-size: 0.79rem;
+      line-height: 1.48;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      max-width: 300px;
+      opacity: 0;
+      transition: opacity 0.1s ease;
+    }
+
+    .floating-tip .tip-title {
+      font-weight: 700;
+      font-size: 0.84rem;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    .floating-tip .mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+    }
+
+    /* Footer / Methodology */
+    .notes-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .notes-box ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    .notes-box li { margin-bottom: 8px; }
+
+    footer.story-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      margin-top: 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-nav a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer-nav a:hover { text-decoration: underline; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .map-grid { grid-template-columns: 1fr; }
+      .map-frame { height: 420px; }
+      .spotlight-grid { grid-template-columns: 1fr; }
+      .group-grid { grid-template-columns: 1fr; }
+      .mirror-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .viz-card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip" class="floating-tip"></div>
+
+  <nav class="series-nav" aria-label="NJ 2026 Election Analysis Stories">
+    <div class="series-nav-inner">
+      <a class="series-brand" href="../">New Jersey Election Atlas <span>2017&ndash;2026</span></a>
+      <div class="series-links">
+        <a class="series-link" href="../">Overview</a>
+        <a class="series-link" href="./index.html">1. Two Blue Waves</a>
+        <a class="series-link" href="./lakewood-split.html">2. The Lakewood Split</a>
+        <a class="series-link active" href="./house-map.html" aria-current="page">3. House Map &amp; Bergen</a>
+        <a class="series-link" href="./turnout-and-registration.html">4. Turnout &amp; Registration</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="prose">
+        <div class="kicker">New Jersey Politics &middot; Congressional Map &amp; Bergen Deep Dive</div>
+        <h1>The 11&ndash;1 House Map&mdash;and Bergen&rsquo;s Mirror-Image Split</h1>
+        <p class="dek">
+          In November 2026, New Jersey Democrats flipped two Republican congressional seats&mdash;NJ-07 and NJ-02&mdash;leaving Chris Smith as the state&rsquo;s lone House Republican. Yet zoom into the county-by-county Senate-vs.-House chart and a second mystery jumps out: Bergen County split its ballot in the <strong>exact opposite direction</strong> of Ocean County, right down to a 95-point crossover neighborhood in Teaneck.
+        </p>
+        <div class="meta-bar">
+          <span><strong>The Story:</strong> All 12 NJ Congressional Districts &middot; 70 Bergen Towns &middot; 23 Teaneck Precincts</span>
+          <span><strong>Sources:</strong> Official County Election Offices (2026) &amp; Certified NJ Division of Elections (2022&ndash;2026)</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value dem">11D &ndash; 1R</div>
+          <div class="kpi-label">New Jersey&rsquo;s 2026 House Map</div>
+          <div class="kpi-sub">Up from <span class="pill-rep">9D&ndash;3R</span> in 2022 and 2024. Democrats flipped NJ-07 and NJ-02, leaving NJ-04 as the sole GOP seat.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value teal">+22.1 / +20.2</div>
+          <div class="kpi-label">Two Big Flips (2024&rarr;2026)</div>
+          <div class="kpi-sub">Rebecca Bennett swept all 6 counties of NJ-07 (<span class="pill-dem">D+16.7</span>); Zack Mullock toppled Jeff Van Drew in NJ-02 (<span class="pill-dem">D+3.3</span>).</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value teal">&minus;6.7 pts</div>
+          <div class="kpi-label">Bergen&rsquo;s Mirror-Image Split</div>
+          <div class="kpi-sub">House Democrats outran Cory Booker by 6.7 pts in Bergen&mdash;and <strong>92.4%</strong> of those extra Dem votes came from NJ-05.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value teal">&minus;95.1 pts</div>
+          <div class="kpi-label">One Neighborhood: Teaneck D-11</div>
+          <div class="kpi-sub">Voters backed Republican Justin Murphy (<span class="pill-rep">R+37.4</span>) for Senate and Democrat Josh Gottheimer (<span class="pill-dem">D+57.7</span>) for Congress.</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SECTION 1: 12-DISTRICT CONGRESSIONAL MAP -->
+    <section id="house-map-section">
+      <div class="prose">
+        <h2>1. From 9&ndash;3 to 11&ndash;1: The Wave Reaches Every Corner of the House Map</h2>
+        <p>
+          In both 2022 and 2024, New Jersey sent the exact same <strong>9&ndash;3</strong> delegation to Congress: nine Democrats plus three Republicans holding South Jersey (<strong>NJ-02</strong>, Jeff Van Drew), the Jersey Shore (<strong>NJ-04</strong>, Chris Smith), and the western exurbs (<strong>NJ-07</strong>, Tom Kean Jr.).
+        </p>
+        <p>
+          In 2026, that map broke open. Across New Jersey&rsquo;s 11 contested House races, Democrats surged by <strong>+19.7 points</strong> over 2024 (and <strong>+17.9 points</strong> over the 2022 midterm on the exact same district lines), winning <span class="pill-dem">D+25.9</span> combined and turning a 9&ndash;3 map into an <strong>11&ndash;1</strong> Democratic sweep.
+        </p>
+        <p>
+          Click any district on the map below to inspect its 2022&ndash;2026 trajectory and county-by-county breakdown. Note that <strong>NJ-08</strong> (parts of Essex, Hudson, and Union) had no Republican nominee on the ballot in 2026, so it is highlighted separately rather than mixed into two-party swing averages.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">New Jersey&rsquo;s 12 Congressional Districts (2022&ndash;2026)</div>
+            <p class="viz-subtitle">Click or hover any district to inspect exact votes, 2024&rarr;2026 swings, and county-by-county splits.</p>
+          </div>
+          <div class="btn-group" id="cd-layer-controls">
+            <button class="btn btn-teal active" data-layer="m26">2026 Margin</button>
+            <button class="btn" data-layer="sw24">2024&rarr;2026 Swing</button>
+            <button class="btn" data-layer="sw22">2022&rarr;2026 Swing</button>
+            <button class="btn" data-layer="m24">2024 Baseline (9&ndash;3)</button>
+          </div>
+        </div>
+
+        <div class="quick-jumps" id="cd-quick-jumps">
+          <span class="quick-label">Jump to:</span>
+          <button class="jump-pill active" data-cd="NJ-07">NJ-07 (Flip)</button>
+          <button class="jump-pill" data-cd="NJ-02">NJ-02 (Flip)</button>
+          <button class="jump-pill" data-cd="NJ-04">NJ-04 (Lone GOP)</button>
+          <button class="jump-pill" data-cd="NJ-05">NJ-05 (Gottheimer)</button>
+          <button class="jump-pill" data-cd="NJ-09">NJ-09 (+30.6 Swing)</button>
+          <button class="jump-pill" data-cd="NJ-11">NJ-11 (Special&rarr;Nov)</button>
+          <button class="jump-pill" data-cd="NJ-08">NJ-08 (Uncontested)</button>
+        </div>
+
+        <div class="map-grid" style="margin-top: 14px;">
+          <div>
+            <div id="cd-map" class="map-frame"></div>
+            <div id="cd-map-legend" class="map-legend"></div>
+          </div>
+          <div class="inspector" id="cd-inspector">
+            <div>
+              <div class="inspector-head">
+                <div id="cd-insp-badge" class="inspector-badge badge-flip">DEM FLIP</div>
+                <div id="cd-insp-name" class="inspector-name">NJ-07</div>
+                <div id="cd-insp-meta" class="inspector-meta">Loading district details&hellip;</div>
+              </div>
+              <div id="cd-insp-rows"></div>
+              <div id="cd-insp-counties"></div>
+            </div>
+            <div id="cd-insp-note" class="inspector-note">
+              Click any congressional district on the map to pin it here.
+            </div>
+          </div>
+        </div>
+        <div class="viz-footnote">
+          <strong>Boundaries &amp; hygiene:</strong> 119th Congress boundaries from U.S. Census TIGERweb (same lines used in 2022, 2024, and 2026). Margins are <code>(Dem &minus; Rep) / Total Votes</code>. In <strong>NJ-08</strong>, Democratic Rep. Rob Menendez faced three minor-party candidates with no Republican opponent (<code>87.9%</code> Dem share), so two-party swings are omitted.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 2022 -> 2024 -> 2026 DISTRICT SWINGS & FLIPS -->
+    <section id="flips-section">
+      <div class="prose">
+        <h2>2. How Every Seat Moved: A 6-County Sweep, a South Jersey Upset, and a 31-Point Snapback</h2>
+        <p>
+          Looking at all 11 contested seats side by side shows just how broad the 2026 House wave really was. Every contested district swung between <strong>+8.5 and +30.6 points</strong> toward Democrats compared with 2024&mdash;and the biggest mover wasn&rsquo;t even one of the flips.
+        </p>
+        <p>
+          In northern New Jersey&rsquo;s <strong>NJ-09</strong>, Democrat Nellie Pou barely survived Donald Trump&rsquo;s 2024 surge by <span class="pill-dem">D+4.9</span> (losing the Bergen portion by 4 points). Two years later, she won by <span class="pill-dem">D+35.5</span>&mdash;a staggering <strong>+30.6-point</strong> rebound that mirrored the urban/immigrant snapback we saw in Story 1.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Every Contested House District: Baseline vs. 2026 Margin</div>
+            <p class="viz-subtitle" id="cd-chart-subtitle">
+              Comparing 2024 certified House margins (gray dot) to 2026 results (colored dot) across NJ&rsquo;s 11 contested seats. Hover any row for exact candidates and vote totals.
+            </p>
+          </div>
+          <div class="btn-group" id="cd-chart-toggle">
+            <button class="btn btn-teal active" data-base="m24">2024 &rarr; 2026</button>
+            <button class="btn" data-base="m22">2022 &rarr; 2026 (Midterm)</button>
+          </div>
+        </div>
+        <div id="cd-dumbbell-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Uncontested NJ-08:</strong> Rob Menendez won NJ-08 with <code>87.9%</code> of the vote (112,422 of 127,853 votes) against three minor-party challengers with no Republican nominee; in 2024 he won it by <code>D+24.5</code> and in 2022 by <code>D+50.2</code>.
+        </div>
+      </div>
+
+      <div class="spotlight-grid">
+        <div class="spotlight-card">
+          <div class="spotlight-kicker">Flip #1 &middot; NJ-07 (+22.1 pts)</div>
+          <h3>Rebecca Bennett Swept All Six Counties</h3>
+          <p>
+            Not only did Bennett unseat two-term Republican Tom Kean Jr. by <span class="pill-dem">D+16.7</span>&mdash;she carried <strong>every single county</strong> in the district, flipping Somerset (<span class="pill-dem">D+20.8</span>), Morris (<span class="pill-dem">D+11.1</span>), Hunterdon (<span class="pill-dem">D+9.6</span>), and even deep-red Warren (<span class="pill-dem">D+1.0</span>) and Sussex (<span class="pill-dem">D+0.7</span>).
+          </p>
+        </div>
+        <div class="spotlight-card">
+          <div class="spotlight-kicker">Flip #2 &middot; NJ-02 (+20.2 pts)</div>
+          <h3>Zack Mullock Toppled Jeff Van Drew</h3>
+          <p>
+            Four-term Republican Jeff Van Drew had won by <span class="pill-rep">R+16.9</span> in 2024. Cape May Mayor Zack Mullock flipped Atlantic (<span class="pill-dem">D+13.2</span>), Cumberland (<span class="pill-dem">D+13.7</span>), and Gloucester (<span class="pill-dem">D+9.2</span>) while slashing Van Drew&rsquo;s edge in Cape May from <span class="pill-rep">R+26.9</span> to <span class="pill-rep">R+8.9</span>.
+          </p>
+        </div>
+        <div class="spotlight-card rep-accent">
+          <div class="spotlight-kicker">Lone GOP Hold &middot; NJ-04 (+18.0 pts)</div>
+          <h3>Ocean County Kept Chris Smith Alive</h3>
+          <p>
+            Longtime Rep. Chris Smith survived by <span class="pill-rep">R+17.8</span>, down nearly 18 points from 2024. His Monmouth County portion narrowed all the way to <span class="pill-rep">R+4.2</span>&mdash;meaning Ocean County (<span class="pill-rep">R+25.5</span>, 171,391 votes) acted as almost his entire Republican firewall.
+          </p>
+        </div>
+      </div>
+
+      <div class="prose">
+        <div class="callout">
+          <strong>Why NJ-11 had the smallest swing (+8.5 pts):</strong> Mikie Sherrill had already outperformed the 2024 presidential ticket in NJ-11 (<span class="pill-dem">D+14.7</span>) before resigning to become governor. In the certified <strong>April 16, 2026 special election</strong>, Democrat Analilia Mejia beat Republican Joe Hathaway by <span class="pill-dem">D+20.8</span> (<code>81,825</code> to <code>53,520</code>)&mdash;an early six-point warning shot that grew another 2.4 points to <span class="pill-dem">D+23.2</span> in their November rematch.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: THE OTHER END OF THE TICKET-SPLIT CHART -->
+    <section id="corridor-section">
+      <div class="prose">
+        <h2>3. The Other End of the Ticket-Split Chart: The NJ-05 Corridor</h2>
+        <p>
+          In <a href="./lakewood-split.html" style="color: var(--split); font-weight: 600;">Story 2</a>, we ranked all 18 fully contested New Jersey counties by how far Cory Booker ran ahead of Democratic U.S. House candidates. Ocean County towered over the top of the chart at <span class="pill-split">+15.2 points</span> because of Lakewood&rsquo;s bipartisan Vaad endorsement.
+        </p>
+        <p>
+          Now look at the <strong>exact bottom</strong> of that same chart. The three counties where House Democrats ran farthest <em>ahead</em> of Cory Booker aren&rsquo;t scattered randomly around New Jersey:
+        </p>
+        <p>
+          They are <strong>Bergen (<span class="pill-teal">&minus;6.7 pts</span>)</strong>, <strong>Sussex (<span class="pill-teal">&minus;4.7 pts</span>)</strong>, and <strong>Passaic (<span class="pill-teal">&minus;3.4 pts</span>)</strong>&mdash;the exact three counties that make up <strong>New Jersey&rsquo;s 5th Congressional District</strong>, represented by five-term moderate Democrat <strong>Josh Gottheimer</strong>.
+        </p>
+        <p>
+          Toggle the chart below to compare 2026 against 2024 (Andy Kim vs. House Democrats). All three NJ-05 counties showed the exact same negative fingerprint in 2024 (<code>&minus;4.6</code>, <code>&minus;2.9</code>, and <code>&minus;2.0</code>)&mdash;and in 2026, that gap widened by roughly half in all three counties.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Senate Minus House Across All 18 Contested Counties (2024 vs. 2026)</div>
+            <p class="viz-subtitle" id="corridor-subtitle">
+              Negative values (left, teal) mean House Democrats outran Cory Booker; positive values (right, purple) mean Booker outran House Democrats. Notice all three NJ-05 counties cluster at the bottom.
+            </p>
+          </div>
+          <div class="btn-group" id="corridor-toggle">
+            <button class="btn btn-teal active" data-mode="2026">2026 Split</button>
+            <button class="btn" data-mode="compare">2024 vs. 2026 Persistence</button>
+          </div>
+        </div>
+        <div id="corridor-chart-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Why 18 counties?</strong> Essex, Hudson, and Union include uncontested NJ-08 and are omitted here so every bar compares identical geographic footprints. In Bergen alone, Cory Booker received <code>9,129</code> fewer Democratic votes than Bergen&rsquo;s House Democrats while Republican Justin Murphy received <code>11,447</code> more votes than Bergen&rsquo;s House Republicans.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: BERGEN COUNTY 70-TOWN MAP & CONTROL RACE -->
+    <section id="bergen-section">
+      <div class="prose">
+        <h2>4. Inside Bergen&rsquo;s 70 Towns: Proof at the NJ-05 Border</h2>
+        <p>
+          Bergen County is the cleanest natural experiment on New Jersey&rsquo;s map because it is split right down the middle between two congressional districts: <strong>46 towns lie wholly in NJ-05</strong> (Josh Gottheimer), <strong>23 towns lie wholly in NJ-09</strong> (Nellie Pou), and one town (<strong>Maywood</strong>) straddles both.
+        </p>
+        <p>
+          When we extract all 70 municipalities from Bergen County&rsquo;s 735-page official district report&mdash;reconciled to the exact single vote against Bergen&rsquo;s countywide totals&mdash;the geographic border snaps into razor-sharp focus:
+        </p>
+        <p>
+          Across Bergen&rsquo;s <strong>23 NJ-09 towns</strong>, Cory Booker and Nellie Pou ran nearly neck-and-neck (<span class="pill-dem">D+22.4</span> vs. <span class="pill-dem">D+23.7</span>, a tiny <code>&minus;1.4</code>-point gap). Across Bergen&rsquo;s <strong>46 NJ-05 towns</strong>, Josh Gottheimer crushed Booker&rsquo;s margin by <span class="pill-teal">8.95 points</span> (<span class="pill-dem">D+34.6</span> vs. <span class="pill-dem">D+25.6</span>)&mdash;accounting for <strong>92.4%</strong> of Bergen&rsquo;s Democratic House surplus and <strong>97.4%</strong> of Justin Murphy&rsquo;s extra Republican votes.
+        </p>
+        <p>
+          And two extra checks tell us <em>why</em> this happened:
+        </p>
+        <p>
+          <strong>1. Booker did not collapse in Bergen.</strong> Compared with Governor Mikie Sherrill&rsquo;s 2025 baseline, Booker gained <strong>+13.8 points</strong> countywide&mdash;virtually identical to New Jersey&rsquo;s <strong>+13.5-point</strong> statewide surge, and right on average even in the biggest split towns (Teaneck <code>+14.0</code>, Englewood <code>+13.3</code>, Bergenfield <code>+12.9</code>, Tenafly <code>+15.6</code>). Instead, Gottheimer ran a massive crossover surge <em>on top</em> of the wave&mdash;leaping <strong>+20.5 points</strong> over Sherrill countywide and <strong>+40.5 points</strong> in Teaneck.
+        </p>
+        <p>
+          <strong>2. Bergen&rsquo;s County Executive race (Jim Tedesco, <span class="pill-dem">D+29.1</span>) splits the split in two.</strong> In affluent northern NJ-05 suburbs like <strong>Tenafly</strong>, <strong>Demarest</strong>, <strong>Woodcliff Lake</strong>, <strong>Wyckoff</strong>, <strong>Glen Rock</strong>, and <strong>Allendale</strong>, Booker ran within ~1 point of Tedesco&mdash;meaning those 8-to-18-point gaps were <em>pure pro-Gottheimer crossover</em>. In <strong>Teaneck</strong> (<code>Sen &minus; Exec = &minus;10.9</code>), <strong>Bergenfield</strong> (<code>&minus;9.5</code>), <strong>New Milford</strong> (<code>&minus;7.7</code>), and <strong>Englewood</strong> (<code>&minus;5.5</code>), Booker trailed <em>both</em> Gottheimer and Tedesco&mdash;combining a massive Gottheimer surge with a smaller Senate-specific drag.
+        </p>
+      </div>
+
+      <div class="group-grid" id="bergen-group-cards"></div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Every Municipality in Bergen County (All 70 Towns)</div>
+            <p class="viz-subtitle">Notice how the dark teal ticket-split cluster stops almost cleanly at the NJ-05 / NJ-09 border. Click any town to inspect all six races (2024&ndash;2026).</p>
+          </div>
+          <div class="btn-group" id="bergen-layer-controls">
+            <button class="btn btn-teal active" data-layer="gap">Ticket Split (Sen &minus; House)</button>
+            <button class="btn" data-layer="hm">2026 U.S. House</button>
+            <button class="btn" data-layer="sm">2026 U.S. Senate</button>
+            <button class="btn" data-layer="em">2026 County Exec</button>
+            <button class="btn" data-layer="sw_h">25&rarr;26 House Swing</button>
+          </div>
+        </div>
+
+        <div class="quick-jumps" id="bergen-quick-jumps">
+          <span class="quick-label">Jump to:</span>
+          <button class="jump-pill active" data-muni="Teaneck">Teaneck (&minus;26.5)</button>
+          <button class="jump-pill" data-muni="Englewood">Englewood (&minus;18.5)</button>
+          <button class="jump-pill" data-muni="Tenafly">Tenafly (&minus;17.5)</button>
+          <button class="jump-pill" data-muni="Bergenfield">Bergenfield (&minus;15.7)</button>
+          <button class="jump-pill" data-muni="Alpine">Alpine (&minus;14.3)</button>
+          <button class="jump-pill" data-muni="Fair Lawn">Fair Lawn (&minus;12.3)</button>
+          <button class="jump-pill" data-muni="Wyckoff">Wyckoff (&minus;8.8)</button>
+          <button class="jump-pill" data-muni="Franklin Lakes">Franklin Lakes (NJ-09)</button>
+        </div>
+
+        <div class="map-grid" style="margin-top: 14px;">
+          <div>
+            <div id="bergen-map" class="map-frame bergen-h"></div>
+            <div id="bergen-map-legend" class="map-legend"></div>
+          </div>
+          <div class="inspector" id="bergen-inspector">
+            <div>
+              <div class="inspector-head">
+                <div id="bg-insp-badge" class="inspector-badge badge-flip">NJ-05</div>
+                <div id="bg-insp-name" class="inspector-name">Teaneck</div>
+                <div id="bg-insp-meta" class="inspector-meta">Pinned municipality &middot; click map to change</div>
+              </div>
+              <div id="bg-insp-rows"></div>
+            </div>
+            <div id="bg-insp-note" class="inspector-note">
+              Municipal boundaries from NJGIN; 2026 votes from Bergen County Clerk official district report; 2024&ndash;2025 baselines from NJ Division of Elections.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TEANECK'S 23 NEIGHBORHOODS VS. LAKEWOOD -->
+    <section id="teaneck-section">
+      <div class="prose">
+        <h2>5. Mirror Images on the Same Tuesday: Teaneck District 11 vs. Lakewood District 27</h2>
+        <p>
+          Now zoom all the way inside <strong>Teaneck</strong>&mdash;Bergen County&rsquo;s #1 split-ticket town (<span class="pill-teal">&minus;26.5 pts</span>, with <code>2,086</code> fewer Democratic votes for Booker and <code>2,256</code> more Republican votes for Justin Murphy than in NJ-05).
+        </p>
+        <p>
+          Just like Lakewood in Story 2, Teaneck&rsquo;s split was <strong>not</strong> spread evenly across town. Plotting all <strong>23 voting districts</strong> inside Teaneck reveals two completely different political worlds sharing one township:
+        </p>
+        <p>
+          In <strong>11 of Teaneck&rsquo;s 23 districts</strong> (including Districts 13, 14, 16, 17, 21, 22, and 23), voters cast straight-ticket Democratic ballots around <span class="pill-dem">D+60</span> to <span class="pill-dem">D+84</span> with virtually <strong>zero gap</strong> between Cory Booker and Josh Gottheimer.
+        </p>
+        <p>
+          Then look at <strong>five heavily Orthodox neighborhoods</strong> (Districts 11, 12, 10, 20, and 9): in <strong>Teaneck District 11</strong>, voters backed Republican Justin Murphy for Senate by <span class="pill-rep">R+37.4</span> (<code>516&ndash;234</code>) and Democrat Josh Gottheimer for Congress by <span class="pill-dem">D+57.7</span> (<code>641&ndash;171</code>)&mdash;a jaw-dropping <strong>&minus;95.1-point split</strong> on the exact same ballot (plus 59 Gottheimer voters who skipped the Senate race altogether).
+        </p>
+      </div>
+
+      <div class="mirror-grid">
+        <div class="mirror-card ocean">
+          <div class="mirror-eyebrow">Story 02 &middot; Ocean County (NJ-04)</div>
+          <h3>Lakewood District 27</h3>
+          <div class="mirror-big">+148.1 pts toward Booker</div>
+          <p>
+            <strong>U.S. Senate:</strong> Cory Booker (D) <span class="pill-dem">212</span> vs. Justin Murphy (R) <span class="pill-rep">72</span> (<strong>D+48.4</strong>)
+          </p>
+          <p>
+            <strong>U.S. House:</strong> Rachel Peace (D) <span class="pill-dem">0</span> vs. Chris Smith (R) <span class="pill-rep">306</span> (<strong>R+99.7</strong>)
+          </p>
+          <p style="margin-bottom:0;">
+            Backed by the Lakewood Vaad&rsquo;s bipartisan slate, Orthodox voters split <em>Democrat for Senate, Republican for Congress</em>.
+          </p>
+        </div>
+
+        <div class="mirror-card bergen">
+          <div class="mirror-eyebrow">Story 03 &middot; Bergen County (NJ-05)</div>
+          <h3>Teaneck District 11</h3>
+          <div class="mirror-big">&minus;95.1 pts toward Gottheimer</div>
+          <p>
+            <strong>U.S. Senate:</strong> Cory Booker (D) <span class="pill-dem">234</span> vs. Justin Murphy (R) <span class="pill-rep">516</span> (<strong>R+37.4</strong>)
+          </p>
+          <p>
+            <strong>U.S. House:</strong> Josh Gottheimer (D) <span class="pill-dem">641</span> vs. Sean Kirrane (R) <span class="pill-rep">171</span> (<strong>D+57.7</strong>)
+          </p>
+          <p style="margin-bottom:0;">
+            Roughly 65 miles north on the exact same Tuesday, conservative-leaning suburban voters split <em>Republican for Senate, Democrat for Congress</em>.
+          </p>
+        </div>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">All 23 Neighborhoods Inside Teaneck: Senate vs. County Exec vs. NJ-05 House</div>
+            <p class="viz-subtitle">Sorted from widest split (top) to straight-ticket precincts (bottom). Notice how five districts split by 66 to 95 points while half the town barely split at all.</p>
+          </div>
+        </div>
+        <div id="teaneck-chart-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Roll-off clue:</strong> In Teaneck Districts 9, 10, 11, 12, and 20 combined, voters cast <code>251</code> more votes for Congress than for U.S. Senate (e.g., <code>814</code> House votes vs. <code>755</code> Senate votes in D-11)&mdash;meaning hundreds of Gottheimer voters either crossed over to Justin Murphy <em>or</em> intentionally left the Senate line blank.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SEARCHABLE EXPLORERS -->
+    <section id="explorer-section">
+      <div class="prose">
+        <h2>6. Look Up Any Congressional District or Bergen County Town</h2>
+        <p>
+          Use the tables below to explore every district across New Jersey (2022, 2024, and 2026) or search and sort all 70 Bergen County municipalities. Click any column header to sort.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title" id="explorer-title">All 70 Bergen County Municipalities (2024&ndash;2026)</div>
+            <p class="viz-subtitle" id="explorer-sub">Filter by congressional district or search by town name. Click any column header to sort.</p>
+          </div>
+          <div class="btn-group" id="explorer-tab-toggle">
+            <button class="btn btn-teal active" data-tab="bergen">70 Bergen Towns</button>
+            <button class="btn" data-tab="districts">12 NJ House Districts</button>
+          </div>
+        </div>
+
+        <div class="explorer-controls" id="bergen-explorer-controls">
+          <input type="search" id="bergen-search" class="search-input" placeholder="Search Bergen town..." />
+          <div class="btn-group" id="bergen-cd-filter">
+            <button class="btn btn-teal active" data-filter="all">All 70</button>
+            <button class="btn" data-filter="NJ-05">NJ-05 (46)</button>
+            <button class="btn" data-filter="NJ-09">NJ-09 (23)</button>
+            <button class="btn" data-filter="top">Split &le; &minus;10 pts</button>
+          </div>
+        </div>
+
+        <div class="table-wrap" id="explorer-table-wrap"></div>
+      </div>
+
+      <div class="notes-box">
+        <h3>Notes, Sources &amp; Technical Details</h3>
+        <ul>
+          <li><strong>2026 Election Results (Official County Returns):</strong> Compiled from official county clerk and board of elections sources across all 21 counties (Clarity ENR JSONs and official county PDFs; unofficial / county-certified pending statewide certification by the NJ Division of Elections). Bergen County municipal and Teaneck precinct totals come directly from Bergen County&rsquo;s official 735-page district report (<code>bergen.pdf</code>, refreshed Nov. 16, 2026) and reconcile 100.0% against Bergen&rsquo;s countywide Contest Totals for U.S. Senate (<code>317,443</code>), NJ-05 (<code>223,226</code>), NJ-09 (<code>91,687</code>), and County Executive (<code>311,440</code>).</li>
+          <li><strong>Historical Baselines (Certified State Returns):</strong> 2022 and 2024 U.S. House district and county-by-district totals, the April 16, 2026 NJ-11 special general election, and Bergen County&rsquo;s 2024 President, 2024 U.S. Senate, and 2025 Governor municipal baselines are parsed from certified NJ Division of Elections Official List PDFs.</li>
+          <li><strong>Margin Convention:</strong> Every margin is share of total votes cast for the office (<code>(Dem &minus; Rep) / Total Votes</code>, including third-party and write-in ballots), matching AP and DDHQ conventions. Swings are <code>Margin_Target &minus; Margin_Baseline</code> (positive = toward Democrats).</li>
+          <li><strong>Uncontested NJ-08 Handling:</strong> Because Republicans did not field a nominee in NJ-08 (parts of Essex, Hudson, and Union), NJ-08 is excluded from two-party House swings, and Essex, Hudson, and Union are excluded from the 18-county Senate-minus-House comparison so every bar compares identical geographic footprints.</li>
+          <li><strong>Geographic Boundaries:</strong> 119th Congress district polygons come from U.S. Census Bureau TIGERweb; Bergen County&rsquo;s 70 shoreline-clipped municipal polygons come from the New Jersey Office of GIS (NJGIN).</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="story-footer">
+    <div class="container">
+      <div class="footer-nav">
+        <a href="./lakewood-split.html">&larr; Story 2: The Lakewood Split</a>
+        <a href="../">Back to New Jersey Election Atlas Overview</a>
+        <a href="./index.html">Story 1: Two Blue Waves &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    // ---------------------------------------------------------
+    // Formatting & Color Helpers
+    // ---------------------------------------------------------
+    const tipEl = document.getElementById('tooltip');
+
+    function showTip(e, html) {
+      tipEl.innerHTML = html;
+      tipEl.style.opacity = '1';
+      moveTip(e);
+    }
+
+    function moveTip(e) {
+      const pad = 14;
+      let x = e.clientX + pad;
+      let y = e.clientY + pad;
+      const rect = tipEl.getBoundingClientRect();
+      if (x + rect.width > window.innerWidth - 10) x = e.clientX - rect.width - pad;
+      if (y + rect.height > window.innerHeight - 10) y = e.clientY - rect.height - pad;
+      tipEl.style.left = x + 'px';
+      tipEl.style.top = y + 'px';
+    }
+
+    function hideTip() { tipEl.style.opacity = '0'; }
+
+    function fmtMargin(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return 'Uncont.';
+      if (Math.abs(v) < 0.05) return 'Even';
+      return (v > 0 ? 'D+' : 'R+') + Math.abs(v).toFixed(1);
+    }
+
+    function fmtPts(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      const sign = v > 0 ? '+' : (v < 0 ? '−' : '');
+      return sign + Math.abs(v).toFixed(1);
+    }
+
+    function fmtSignedInt(v) {
+      if (v === null || v === undefined) return '—';
+      const sign = v > 0 ? '+' : (v < 0 ? '−' : '');
+      return sign + Math.abs(v).toLocaleString();
+    }
+
+    function marginColor(v) {
+      if (v === null || v === undefined) return '#b45309';
+      return v >= 0 ? '#1d5fa7' : '#b8322a';
+    }
+
+    function colorPartisan(v) {
+      if (v === null || v === undefined) return '#e5e7eb';
+      if (v <= -35) return '#8c1d18';
+      if (v <= -20) return '#c0392b';
+      if (v <= -10) return '#e06659';
+      if (v < 0)    return '#f3b1a8';
+      if (v < 10)   return '#b9d5ee';
+      if (v < 20)   return '#6ba6d6';
+      if (v < 35)   return '#2b73b9';
+      if (v < 50)   return '#16528e';
+      return '#0b3563';
+    }
+
+    function colorSwing(v) {
+      if (v === null || v === undefined) return '#e5e7eb';
+      if (v >= 28) return '#0b4f4a';
+      if (v >= 22) return '#0f766e';
+      if (v >= 18) return '#27998f';
+      if (v >= 14) return '#67bfb6';
+      if (v >= 10) return '#a7dcd6';
+      return '#d9f0ed';
+    }
+
+    function colorBergenGap(v) {
+      // Negative = House Dems ahead of Booker (dark teal); positive = Booker ahead (warm amber/purple)
+      if (v <= -20) return '#064e49';
+      if (v <= -14) return '#0f766e';
+      if (v <= -9)  return '#24988e';
+      if (v <= -5)  return '#68bfb6';
+      if (v <= -2)  return '#b3e0db';
+      if (v < 0.5)  return '#e9e7e0';
+      return '#d9b8e8';
+    }
+
+    // ---------------------------------------------------------
+    // 1. 12-District Interactive Leaflet Map + Inspector
+    // ---------------------------------------------------------
+    function initDistrictMap(cdGeo, storyData) {
+      const byCd = Object.fromEntries(storyData.districts.map((d) => [d.cd, d]));
+      const nj11Spec = storyData.nj11_special;
+
+      const map = L.map('cd-map', {
+        center: [40.14, -74.55],
+        zoom: 8,
+        scrollWheelZoom: false,
+      });
+
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &middot; Boundaries: U.S. Census TIGERweb (119th Congress)',
+        maxZoom: 13,
+      }).addTo(map);
+
+      let activeLayer = 'm26';
+      let pinnedCd = 'NJ-07';
+      const layersByCd = {};
+
+      function updateLegend(mode) {
+        const box = document.getElementById('cd-map-legend');
+        if (mode === 'm26' || mode === 'm24') {
+          const title = mode === 'm26'
+            ? '2026 U.S. House Margin (NJ-08 uncontested in gray)'
+            : '2024 Certified U.S. House Margin (9D–3R)';
+          box.innerHTML = `
+            <div class="legend-title">${title}</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #8c1d18 0%, #c0392b 16%, #e06659 30%, #f3b1a8 44%, #b9d5ee 54%, #6ba6d6 68%, #2b73b9 82%, #0b3563 100%);"></div>
+            <div class="legend-ticks"><span>R+35+</span><span>R+15</span><span>Even</span><span>D+20</span><span>D+50+</span></div>
+          `;
+        } else {
+          const title = mode === 'sw24'
+            ? '2024 → 2026 U.S. House Swing (pts toward Democrats)'
+            : '2022 → 2026 Midterm-to-Midterm House Swing (pts toward Democrats)';
+          box.innerHTML = `
+            <div class="legend-title">${title}</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #d9f0ed 0%, #a7dcd6 22%, #67bfb6 45%, #27998f 68%, #0f766e 85%, #0b4f4a 100%);"></div>
+            <div class="legend-ticks"><span>+8 pts</span><span>+14</span><span>+18</span><span>+22</span><span>+28+ pts</span></div>
+          `;
+        }
+      }
+
+      function renderInspector(cd) {
+        const d = byCd[cd];
+        if (!d) return;
+        const badge = document.getElementById('cd-insp-badge');
+        if (d.flipped) {
+          badge.className = 'inspector-badge badge-flip';
+          badge.textContent = 'DEM FLIP (R → D)';
+        } else if (!d.contested) {
+          badge.className = 'inspector-badge badge-uncont';
+          badge.textContent = 'UNCONTESTED (NO GOP)';
+        } else if (d.winner26 === 'R') {
+          badge.className = 'inspector-badge badge-rep';
+          badge.textContent = 'LONE GOP HOLD';
+        } else {
+          badge.className = 'inspector-badge badge-dem';
+          badge.textContent = 'DEM HOLD';
+        }
+
+        document.getElementById('cd-insp-name').textContent = `${d.cd}: ${d.dem26_name}${d.rep26_name ? ' vs. ' + d.rep26_name : ''}`;
+        document.getElementById('cd-insp-meta').textContent = `Counties: ${d.counties_label}`;
+
+        const rowsHtml = `
+          <div class="stat-row">
+            <span>2026 Result</span>
+            <span class="val" style="color:${d.contested ? marginColor(d.m26) : '#b45309'}">${d.contested ? fmtMargin(d.m26) : 'D ' + d.dem_share26.toFixed(1) + '%'}</span>
+          </div>
+          <div class="stat-row" style="font-size:0.77rem; color:var(--ink-muted); padding-top:0;">
+            <span>2026 Votes Cast</span>
+            <span class="val">${d.d26.toLocaleString()} D ${d.contested ? '– ' + d.r26.toLocaleString() + ' R' : '(0 R)'}</span>
+          </div>
+          <div class="stat-row">
+            <span>2024 Result (${d.dem24_name.split(' ').slice(-1)[0]} vs. ${d.rep24_name.split(' ').slice(-1)[0]})</span>
+            <span class="val" style="color:${marginColor(d.m24)}">${fmtMargin(d.m24)}</span>
+          </div>
+          <div class="stat-row">
+            <span>2022 Midterm Result</span>
+            <span class="val" style="color:${marginColor(d.m22)}">${fmtMargin(d.m22)}</span>
+          </div>
+          <div class="stat-row">
+            <span><strong>2024 &rarr; 2026 Swing</strong></span>
+            <span class="val" style="color:var(--teal)">${d.contested ? fmtPts(d.sw24_26) + ' pts' : 'Omitted (uncontested)'}</span>
+          </div>
+          <div class="stat-row">
+            <span>2022 &rarr; 2026 Midterm Swing</span>
+            <span class="val" style="color:var(--teal)">${d.contested ? fmtPts(d.sw22_26) + ' pts' : 'Omitted'}</span>
+          </div>
+        `;
+        document.getElementById('cd-insp-rows').innerHTML = rowsHtml;
+
+        // County breakdown mini-table
+        let cRows = d.counties.map((c) => `
+          <tr>
+            <td><strong>${c.county}</strong></td>
+            <td class="num" style="color:${marginColor(c.m24)}">${fmtMargin(c.m24)}</td>
+            <td class="num" style="color:${d.contested ? marginColor(c.m26) : '#b45309'}">${d.contested ? fmtMargin(c.m26) : 'No R'}</td>
+            <td class="num" style="color:var(--teal)">${d.contested ? fmtPts(c.sw24_26) : '—'}</td>
+          </tr>
+        `).join('');
+
+        let extraHtml = `
+          <table class="mini-table">
+            <thead>
+              <tr><th>County Part</th><th class="num">2024</th><th class="num">2026</th><th class="num">Swing</th></tr>
+            </thead>
+            <tbody>${cRows}</tbody>
+          </table>
+        `;
+
+        if (cd === 'NJ-11') {
+          extraHtml += `
+            <div style="margin-top:8px; font-size:0.76rem; color:#0a4f4a; background:#e6f6f4; padding:7px 9px; border-radius:6px;">
+              <strong>Apr 16, 2026 Special Election:</strong> Mejia def. Hathaway by <strong>D+${nj11Spec.margin.toFixed(1)}</strong> (${nj11Spec.dem.toLocaleString()}–${nj11Spec.rep.toLocaleString()}, ${nj11Spec.total.toLocaleString()} total).
+            </div>
+          `;
+        }
+        document.getElementById('cd-insp-counties').innerHTML = extraHtml;
+
+        const noteEl = document.getElementById('cd-insp-note');
+        if (cd === 'NJ-07') {
+          noteEl.innerHTML = '<strong>6-County Sweep:</strong> Rebecca Bennett won every county inside NJ-07—even flipping Warren (D+1.0) and Sussex (D+0.7) after 23-point shifts from 2024.';
+        } else if (cd === 'NJ-02') {
+          noteEl.innerHTML = '<strong>South Jersey Upset:</strong> Zack Mullock flipped Atlantic, Cumberland, and Gloucester and cut Van Drew’s Cape May lead by 18 points.';
+        } else if (cd === 'NJ-04') {
+          noteEl.innerHTML = '<strong>The Lone Red Firewall:</strong> Monmouth’s NJ-04 portion shrank to R+4.2; Ocean County’s R+25.5 (171K votes) kept Chris Smith in Congress.';
+        } else if (cd === 'NJ-05') {
+          noteEl.innerHTML = '<strong>Gottheimer’s Crossover Machine:</strong> NJ-05 accounts for 92.4% of Bergen’s Democratic House surplus over Cory Booker—see Section 4 below.';
+        } else if (cd === 'NJ-09') {
+          noteEl.innerHTML = '<strong>Biggest Swing in NJ (+30.6 pts):</strong> After a 4.9-point scare in 2024, Nellie Pou snapped back +33.4 pts in Passaic, +31.0 in Hudson, and +27.9 in Bergen.';
+        } else if (cd === 'NJ-08') {
+          noteEl.innerHTML = '<strong>Uncontested Caveat:</strong> Rob Menendez had no Republican opponent (87.9% vs. three minor candidates). Excluded from two-party House swings.';
+        } else {
+          noteEl.innerHTML = `Total 2026 ballots in ${cd}: <strong>${d.t26.toLocaleString()}</strong> (vs. ${d.t24.toLocaleString()} in presidential 2024 and ${d.t22.toLocaleString()} in midterm 2022).`;
+        }
+      }
+
+      function styleFeature(feat) {
+        const p = feat.properties;
+        const isPinned = p.cd === pinnedCd;
+        let fill;
+        if (activeLayer === 'm26') fill = p.cont ? colorPartisan(p.m26) : '#cbd5e1';
+        else if (activeLayer === 'm24') fill = colorPartisan(p.m24);
+        else if (activeLayer === 'sw24') fill = p.cont ? colorSwing(p.sw24) : '#cbd5e1';
+        else fill = p.cont ? colorSwing(p.sw22) : '#cbd5e1';
+        return {
+          fillColor: fill,
+          weight: isPinned ? 3 : (p.flip ? 2.2 : 1.1),
+          color: isPinned ? '#111315' : (p.flip ? '#0f766e' : '#ffffff'),
+          dashArray: p.cont ? null : '4 3',
+          fillOpacity: isPinned ? 0.92 : 0.82,
+        };
+      }
+
+      const geoLayer = L.geoJSON(cdGeo, {
+        style: styleFeature,
+        onEachFeature: (feat, layer) => {
+          const cd = feat.properties.cd;
+          layersByCd[cd] = layer;
+          layer.bindTooltip(cd, { permanent: false, direction: 'center', opacity: 0.92 });
+          layer.on('mouseover', () => {
+            layer.setStyle({ weight: 3, color: '#111315', fillOpacity: 0.94 });
+            layer.bringToFront();
+          });
+          layer.on('mouseout', () => {
+            geoLayer.resetStyle(layer);
+            if (layersByCd[pinnedCd]) layersByCd[pinnedCd].bringToFront();
+          });
+          layer.on('click', () => {
+            selectCd(cd);
+          });
+        },
+      }).addTo(map);
+
+      map.fitBounds(geoLayer.getBounds(), { padding: [14, 14] });
+
+      function selectCd(cd) {
+        pinnedCd = cd;
+        geoLayer.setStyle(styleFeature);
+        if (layersByCd[cd]) layersByCd[cd].bringToFront();
+        renderInspector(cd);
+        document.querySelectorAll('#cd-quick-jumps .jump-pill').forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.cd === cd);
+        });
+      }
+
+      document.querySelectorAll('#cd-layer-controls .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#cd-layer-controls .btn').forEach((b) => b.classList.remove('active', 'btn-teal'));
+          btn.classList.add('active', 'btn-teal');
+          activeLayer = btn.dataset.layer;
+          geoLayer.setStyle(styleFeature);
+          updateLegend(activeLayer);
+          if (layersByCd[pinnedCd]) layersByCd[pinnedCd].bringToFront();
+        });
+      });
+
+      document.querySelectorAll('#cd-quick-jumps .jump-pill').forEach((btn) => {
+        btn.addEventListener('click', () => selectCd(btn.dataset.cd));
+      });
+
+      updateLegend('m26');
+      selectCd('NJ-07');
+    }
+
+    // ---------------------------------------------------------
+    // 2. 11 Contested Districts Dumbbell Chart (2024/2022 -> 2026)
+    // ---------------------------------------------------------
+    function renderDistrictDumbbell(districts, baseKey) {
+      const wrap = document.getElementById('cd-dumbbell-wrap');
+      const sub = document.getElementById('cd-chart-subtitle');
+      sub.textContent = baseKey === 'm24'
+        ? 'Comparing 2024 certified House margins (gray dot) to 2026 results (colored dot) across NJ’s 11 contested seats, sorted by 2026 margin. Hover any row for exact candidates and votes.'
+        : 'Comparing 2022 midterm House margins (gray dot) to 2026 midterm results (colored dot) on the exact same post-2021 district lines.';
+
+      const rows = districts.filter((d) => d.contested).sort((a, b) => a.m26 - b.m26);
+      const W = 940;
+      const rowH = 36;
+      const padL = 175, padR = 130, padT = 34, padB = 34;
+      const H = padT + rows.length * rowH + padB;
+      const plotW = W - padL - padR;
+      const minX = -42, maxX = 76;
+      const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+      const x0 = xScale(0);
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="NJ House district swings">`;
+
+      for (const t of [-40, -20, 0, 20, 40, 60]) {
+        const x = xScale(t);
+        svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${t === 0 ? '#555' : '#e6e3db'}" stroke-width="${t === 0 ? 1.5 : 1}" />`;
+        const lbl = t === 0 ? 'Even' : (t > 0 ? 'D+' + t : 'R+' + Math.abs(t));
+        svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${lbl}</text>`;
+      }
+
+      // Legend
+      const baseLbl = baseKey === 'm24' ? '2024 Margin' : '2022 Margin';
+      svg += `<circle cx="${padL + 8}" cy="12" r="5" fill="#94a3b8" /><text x="${padL + 18}" y="16" font-size="11.5" font-weight="600" fill="#475569">${baseLbl}</text>`;
+      svg += `<circle cx="${padL + 130}" cy="12" r="5.5" fill="#1d5fa7" /><text x="${padL + 140}" y="16" font-size="11.5" font-weight="600" fill="#1d5fa7">2026 Dem Hold</text>`;
+      svg += `<circle cx="${padL + 265}" cy="12" r="6" fill="#0f766e" /><text x="${padL + 275}" y="16" font-size="11.5" font-weight="700" fill="#0f766e">2026 Dem Flip</text>`;
+      svg += `<circle cx="${padL + 395}" cy="12" r="5.5" fill="#b8322a" /><text x="${padL + 405}" y="16" font-size="11.5" font-weight="600" fill="#b8322a">2026 Rep Hold</text>`;
+
+      rows.forEach((d, i) => {
+        const y = padT + i * rowH;
+        const cy = y + rowH / 2;
+        const baseVal = d[baseKey];
+        const sw = baseKey === 'm24' ? d.sw24_26 : d.sw22_26;
+        const xB = xScale(baseVal);
+        const x26 = xScale(d.m26);
+        const bg = d.flipped ? '#e6f6f4' : (d.cd === 'NJ-04' ? '#fdf2f1' : 'transparent');
+        const dotColor = d.flipped ? '#0f766e' : (d.m26 >= 0 ? '#1d5fa7' : '#b8322a');
+        const lineColor = d.flipped ? '#0f766e' : '#7baad9';
+
+        svg += `<g class="cd-row" data-cd="${d.cd}" style="cursor:pointer;">`;
+        svg += `<rect x="0" y="${y + 2}" width="${W}" height="${rowH - 4}" fill="${bg}" rx="5" />`;
+        const tag = d.flipped ? ' (FLIP)' : (d.cd === 'NJ-04' ? ' (GOP)' : '');
+        svg += `<text x="${padL - 12}" y="${cy + 4}" text-anchor="end" font-size="12.5" font-weight="${d.flipped || d.cd === 'NJ-04' ? '700' : '600'}" fill="${d.flipped ? '#0f766e' : (d.cd === 'NJ-04' ? '#b8322a' : '#1a1c1e')}">${d.cd}${tag}</text>`;
+        svg += `<line x1="${xB}" y1="${cy}" x2="${x26}" y2="${cy}" stroke="${lineColor}" stroke-width="${d.flipped ? 4 : 2.6}" />`;
+        svg += `<circle cx="${xB}" cy="${cy}" r="5" fill="#94a3b8" />`;
+        svg += `<circle cx="${x26}" cy="${cy}" r="${d.flipped ? 6.5 : 5.5}" fill="${dotColor}" />`;
+        svg += `<text x="${Math.max(xB, x26) + 10}" y="${cy + 4}" font-size="11.5" font-weight="${d.flipped ? '700' : '600'}" font-family="JetBrains Mono, monospace" fill="${dotColor}">${fmtMargin(d.m26)} (${fmtPts(sw)})</text>`;
+        svg += `</g>`;
+      });
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+
+      const byCd = Object.fromEntries(rows.map((d) => [d.cd, d]));
+      wrap.querySelectorAll('.cd-row').forEach((g) => {
+        const d = byCd[g.dataset.cd];
+        g.addEventListener('mouseenter', (e) => {
+          showTip(e, `
+            <div class="tip-title">${d.cd}: ${d.dem26_name} vs. ${d.rep26_name}</div>
+            <div>2022 Margin: <span class="mono">${fmtMargin(d.m22)}</span></div>
+            <div>2024 Margin: <span class="mono">${fmtMargin(d.m24)}</span> (${d.dem24_name} vs. ${d.rep24_name})</div>
+            <div><strong>2026 Margin: <span class="mono">${fmtMargin(d.m26)}</span></strong> (${d.d26.toLocaleString()}–${d.r26.toLocaleString()})</div>
+            <div>Swing: <span class="mono">${fmtPts(d.sw24_26)}</span> vs. 2024 · <span class="mono">${fmtPts(d.sw22_26)}</span> vs. 2022</div>
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 3. 18-County Corridor Chart (2024 vs 2026 Sen - House)
+    // ---------------------------------------------------------
+    function renderCorridorChart(counties18, mode) {
+      const wrap = document.getElementById('corridor-chart-wrap');
+      const sub = document.getElementById('corridor-subtitle');
+      sub.textContent = mode === '2026'
+        ? 'All 18 contested counties ranked by 2026 Senate minus House margin. Ocean sits alone at the top (+15.2); the three NJ-05 counties (Bergen, Sussex, Passaic) sit at the bottom.'
+        : 'Comparing 2024 (Andy Kim vs. House Dems, gray) against 2026 (Cory Booker vs. House Dems, colored). Bergen, Sussex, and Passaic already sat at the bottom in 2024—and widened ~50% in 2026.';
+
+      const W = 940;
+      const rowH = 29;
+      const padL = 155, padR = 86, padT = 30, padB = 34;
+      const H = padT + counties18.length * rowH + padB;
+      const plotW = W - padL - padR;
+      const minX = -8, maxX = 17;
+      const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+      const x0 = xScale(0);
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="18 contested NJ counties Senate minus House">`;
+
+      for (const t of [-6, -3, 0, 3, 6, 9, 12, 15]) {
+        const x = xScale(t);
+        svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${t === 0 ? '#555' : '#e6e3db'}" stroke-width="${t === 0 ? 1.5 : 1}" />`;
+        svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${t === 0 ? '0' : (t > 0 ? '+' + t : '−' + Math.abs(t))}</text>`;
+      }
+
+      svg += `<text x="${x0 - 8}" y="15" text-anchor="end" font-size="11" font-weight="700" fill="#0f766e">&larr; House Dems ran ahead</text>`;
+      svg += `<text x="${x0 + 8}" y="15" text-anchor="start" font-size="11" font-weight="700" fill="#5b2c91">Booker ran ahead &rarr;</text>`;
+
+      counties18.forEach((d, i) => {
+        const y = padT + i * rowH;
+        const cy = y + rowH / 2;
+        const isNj05 = d.in_nj05;
+        const isOcean = d.county === 'Ocean';
+        const rowBg = isNj05 ? '#e6f6f4' : (isOcean ? '#f2ecfa' : 'transparent');
+        const accent = isNj05 ? '#0f766e' : (isOcean ? '#5b2c91' : '#334155');
+
+        svg += `<g class="c18-row" data-county="${d.county}" style="cursor:pointer;">`;
+        svg += `<rect x="0" y="${y}" width="${W}" height="${rowH}" fill="${rowBg}" rx="4" />`;
+        const suffix = isNj05 ? ' (NJ-05)' : (isOcean ? ' (Vaad)' : '');
+        svg += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" font-size="12.2" font-weight="${isNj05 || isOcean ? '700' : '500'}" fill="${accent}">${d.county}${suffix}</text>`;
+
+        if (mode === '2026') {
+          const barX = d.gap26 >= 0 ? x0 : xScale(d.gap26);
+          const barW = Math.max(2, Math.abs(xScale(d.gap26) - x0));
+          const fill = isNj05 ? '#0f766e' : (isOcean ? '#5b2c91' : (d.gap26 >= 0 ? '#a991cc' : '#68bfb6'));
+          svg += `<rect x="${barX}" y="${y + 5}" width="${barW}" height="${rowH - 10}" fill="${fill}" rx="3" />`;
+          const lx = d.gap26 >= 0 ? barX + barW + 7 : barX - 7;
+          svg += `<text x="${lx}" y="${cy + 4}" text-anchor="${d.gap26 >= 0 ? 'start' : 'end'}" font-size="11.5" font-weight="${isNj05 || isOcean ? '700' : '600'}" font-family="JetBrains Mono, monospace" fill="${accent}">${fmtPts(d.gap26)}</text>`;
+        } else {
+          const x24 = xScale(d.gap24);
+          const x26 = xScale(d.gap26);
+          svg += `<line x1="${x24}" y1="${cy}" x2="${x26}" y2="${cy}" stroke="${isNj05 ? '#0f766e' : (isOcean ? '#5b2c91' : '#94a3b8')}" stroke-width="${isNj05 || isOcean ? 3.2 : 2}" />`;
+          svg += `<circle cx="${x24}" cy="${cy}" r="4.5" fill="#94a3b8" />`;
+          svg += `<circle cx="${x26}" cy="${cy}" r="${isNj05 || isOcean ? 6 : 4.8}" fill="${isNj05 ? '#0f766e' : (isOcean ? '#5b2c91' : '#1d5fa7')}" />`;
+          const rightEnd = Math.max(x24, x26) + 8;
+          svg += `<text x="${rightEnd}" y="${cy + 4}" font-size="10.8" font-family="JetBrains Mono, monospace" fill="${accent}">${fmtPts(d.gap24)} &rarr; ${fmtPts(d.gap26)}</text>`;
+        }
+        svg += `</g>`;
+      });
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+
+      const byName = Object.fromEntries(counties18.map((d) => [d.county, d]));
+      wrap.querySelectorAll('.c18-row').forEach((g) => {
+        const d = byName[g.dataset.county];
+        g.addEventListener('mouseenter', (e) => {
+          showTip(e, `
+            <div class="tip-title">${d.county} County (${d.cds})</div>
+            <div>2026 Senate vs. House: <span class="mono">${fmtMargin(d.sen26)}</span> vs. <span class="mono">${fmtMargin(d.house26)}</span></div>
+            <div><strong>2026 Split (Sen &minus; House): <span class="mono">${fmtPts(d.gap26)} pts</span></strong></div>
+            <div>2024 Split (Kim &minus; House): <span class="mono">${fmtPts(d.gap24)} pts</span></div>
+            <div>2026 Vote Diffs: <span class="mono">${fmtSignedInt(d.d_diff26)} D</span> / <span class="mono">${fmtSignedInt(d.r_diff26)} R</span></div>
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 4. Bergen Group Summary Cards + 70-Town Interactive Map
+    // ---------------------------------------------------------
+    function renderBergenGroupCards(groups) {
+      const wrap = document.getElementById('bergen-group-cards');
+      // Show NJ-05, NJ-09, and All Bergen
+      const [allBg, nj05, nj09] = groups;
+      const cards = [
+        {
+          g: nj05,
+          featured: true,
+          sub: '46 pure NJ-05 municipalities (Josh Gottheimer)',
+          note: 'Accounts for 92.4% of Bergen’s Democratic House surplus (−8,434 D) and 97.4% of Murphy’s extra R votes (+11,151 R).',
+        },
+        {
+          g: nj09,
+          featured: false,
+          sub: '23 pure NJ-09 municipalities (Nellie Pou)',
+          note: 'Virtually zero Senate-vs.-House split (−1.4 pts), proving Bergen’s divide tracks the NJ-05 district line.',
+        },
+        {
+          g: allBg,
+          featured: false,
+          sub: 'All 70 Bergen municipalities (incl. split Maywood)',
+          note: 'Booker gained +13.8 pts over Sherrill 2025 (matching NJ’s +13.5 wave), while House jumped +20.5 pts.',
+        },
+      ];
+
+      wrap.innerHTML = cards.map(({ g, featured, sub, note }) => `
+        <div class="group-card ${featured ? 'featured' : ''}">
+          <div class="group-title">${g.label}</div>
+          <div class="group-sub">${sub}</div>
+          <div class="stat-row"><span>2026 U.S. Senate</span><span class="val" style="color:var(--dem)">${fmtMargin(g.sen26)}</span></div>
+          <div class="stat-row"><span>2026 U.S. House</span><span class="val" style="color:var(--dem)">${fmtMargin(g.house26)}</span></div>
+          <div class="stat-row"><span>2026 County Exec</span><span class="val" style="color:var(--dem)">${fmtMargin(g.exec26)}</span></div>
+          <div class="stat-row"><span><strong>Sen &minus; House Split</strong></span><span class="val" style="color:var(--teal)">${fmtPts(g.gap)} pts</span></div>
+          <div class="stat-row"><span>25&rarr;26 Sen / House</span><span class="val">${fmtPts(g.sw25_sen)} / ${fmtPts(g.sw25_house)}</span></div>
+          <p style="font-size:0.78rem; color:var(--ink-muted); margin:10px 0 0; line-height:1.42;">${note}</p>
+        </div>
+      `).join('');
+    }
+
+    function initBergenMap(bergenGeo, munisList) {
+      const byMuni = Object.fromEntries(munisList.map((m) => [m.m, m]));
+      const map = L.map('bergen-map', {
+        center: [40.96, -74.07],
+        zoom: 11,
+        scrollWheelZoom: false,
+      });
+
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &middot; Boundaries: NJGIN',
+        maxZoom: 15,
+      }).addTo(map);
+
+      let activeLayer = 'gap';
+      let pinnedMuni = 'Teaneck';
+      const layersByName = {};
+
+      function updateLegend(key) {
+        const box = document.getElementById('bergen-map-legend');
+        if (key === 'gap') {
+          box.innerHTML = `
+            <div class="legend-title">2026 Ticket Split: Senate &minus; House (negative = House Dems ahead)</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #064e49 0%, #0f766e 22%, #24988e 42%, #68bfb6 62%, #b3e0db 78%, #e9e7e0 90%, #d9b8e8 100%);"></div>
+            <div class="legend-ticks"><span>&minus;26 pts</span><span>&minus;15</span><span>&minus;9</span><span>&minus;5</span><span>0</span><span>+2</span></div>
+          `;
+        } else if (key === 'sw_h') {
+          box.innerHTML = `
+            <div class="legend-title">2025 Governor &rarr; 2026 U.S. House Swing (pts toward Democrats)</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #d9f0ed 0%, #a7dcd6 22%, #67bfb6 45%, #27998f 68%, #0f766e 85%, #0b4f4a 100%);"></div>
+            <div class="legend-ticks"><span>+8 pts</span><span>+14</span><span>+18</span><span>+24</span><span>+30+ pts</span></div>
+          `;
+        } else {
+          const labels = {
+            hm: '2026 U.S. House Margin (NJ-05 Gottheimer / NJ-09 Pou)',
+            sm: '2026 U.S. Senate Margin (Cory Booker vs. Justin Murphy)',
+            em: '2026 County Executive Margin (Jim Tedesco vs. Todd Hennessey)',
+          };
+          box.innerHTML = `
+            <div class="legend-title">${labels[key]}</div>
+            <div class="legend-bar" style="background: linear-gradient(90deg, #8c1d18 0%, #e06659 25%, #f3b1a8 42%, #b9d5ee 54%, #6ba6d6 68%, #2b73b9 84%, #0b3563 100%);"></div>
+            <div class="legend-ticks"><span>R+30</span><span>R+10</span><span>Even</span><span>D+25</span><span>D+60+</span></div>
+          `;
+        }
+      }
+
+      function renderInspector(name) {
+        const d = byMuni[name];
+        if (!d) return;
+        const badge = document.getElementById('bg-insp-badge');
+        badge.className = d.cd === 'NJ-05' ? 'inspector-badge badge-flip' : (d.cd === 'NJ-09' ? 'inspector-badge badge-dem' : 'inspector-badge badge-uncont');
+        badge.textContent = d.cd === 'NJ-05' ? 'NJ-05 (Gottheimer)' : (d.cd === 'NJ-09' ? 'NJ-09 (Pou)' : 'Split: NJ-05 + NJ-09');
+
+        document.getElementById('bg-insp-name').textContent = d.m;
+        document.getElementById('bg-insp-meta').textContent = `${d.st.toLocaleString()} Senate votes · ${d.ht.toLocaleString()} House votes`;
+
+        document.getElementById('bg-insp-rows').innerHTML = `
+          <div class="stat-row"><span>2026 U.S. Senate (Booker)</span><span class="val" style="color:${marginColor(d.sm)}">${fmtMargin(d.sm)}</span></div>
+          <div class="stat-row" style="font-size:0.76rem; color:var(--ink-muted); padding-top:0;"><span>Senate votes</span><span class="val">${d.sd.toLocaleString()} D – ${d.sr.toLocaleString()} R</span></div>
+          <div class="stat-row"><span>2026 U.S. House (${d.cd})</span><span class="val" style="color:${marginColor(d.hm)}">${fmtMargin(d.hm)}</span></div>
+          <div class="stat-row" style="font-size:0.76rem; color:var(--ink-muted); padding-top:0;"><span>House votes</span><span class="val">${d.hd.toLocaleString()} D – ${d.hr.toLocaleString()} R</span></div>
+          <div class="stat-row"><span>2026 County Exec (Tedesco)</span><span class="val" style="color:${marginColor(d.em)}">${fmtMargin(d.em)}</span></div>
+          <div class="stat-row"><span><strong>Ticket Split (Sen &minus; House)</strong></span><span class="val" style="color:var(--teal)">${fmtPts(d.gap)} pts</span></div>
+          <div class="stat-row"><span>Control Split (Sen &minus; Exec)</span><span class="val">${fmtPts(d.seg)} pts</span></div>
+          <div class="stat-row"><span>2025 Gov / 2024 Pres</span><span class="val">${fmtMargin(d.g25)} / ${fmtMargin(d.p24)}</span></div>
+          <div class="stat-row"><span>25&rarr;26 Sen / House Swing</span><span class="val" style="color:var(--teal)">${fmtPts(d.sw_s)} / ${fmtPts(d.sw_h)}</span></div>
+        `;
+
+        const note = document.getElementById('bg-insp-note');
+        if (d.cd === 'NJ-05' && Math.abs(d.seg) < 2.2 && d.gap <= -7) {
+          note.innerHTML = `<strong>Pure Gottheimer Crossover:</strong> In ${d.m}, Booker matched Democratic County Exec Jim Tedesco within ${Math.abs(d.seg).toFixed(1)} pts, while Gottheimer surged ${Math.abs(d.gap).toFixed(1)} pts ahead of both.`;
+        } else if (d.cd === 'NJ-05' && d.seg <= -4.5) {
+          note.innerHTML = `<strong>Two-Layer Split:</strong> In ${d.m}, Booker trailed County Exec Tedesco by ${Math.abs(d.seg).toFixed(1)} pts AND trailed Gottheimer by ${Math.abs(d.gap).toFixed(1)} pts (${fmtSignedInt(d.dd)} D / ${fmtSignedInt(d.rd)} R votes)—even though Booker still gained ${fmtPts(d.sw_s)} pts over Sherrill 2025.`;
+        } else if (d.cd === 'NJ-09') {
+          note.innerHTML = `<strong>NJ-09 Control Town:</strong> Inside Nellie Pou’s NJ-09, ${d.m} had a minimal Senate-vs.-House split (${fmtPts(d.gap)} pts).`;
+        } else {
+          note.innerHTML = `In ${d.m}, House Democrats had ${fmtSignedInt(-d.dd)} extra Dem votes and House Republicans had ${fmtSignedInt(-d.rd)} fewer Rep votes than the Senate race.`;
+        }
+      }
+
+      function styleFeature(feat) {
+        const p = feat.properties;
+        const isPinned = p.m === pinnedMuni;
+        let fill;
+        if (activeLayer === 'gap') fill = colorBergenGap(p.gap);
+        else if (activeLayer === 'sw_h') fill = colorSwing(p.sw_h);
+        else fill = colorPartisan(p[activeLayer]);
+        return {
+          fillColor: fill,
+          weight: isPinned ? 2.8 : (p.cd === 'NJ-05' ? 0.9 : 0.7),
+          color: isPinned ? '#111315' : (p.cd === 'NJ-05' ? '#365855' : '#8b9098'),
+          fillOpacity: isPinned ? 0.94 : 0.84,
+        };
+      }
+
+      const geoLayer = L.geoJSON(bergenGeo, {
+        style: styleFeature,
+        onEachFeature: (feat, layer) => {
+          const nm = feat.properties.m;
+          layersByName[nm] = layer;
+          layer.bindTooltip(`${nm} (${feat.properties.cd}): ${fmtPts(feat.properties.gap)} pts`, { direction: 'top', sticky: true });
+          layer.on('mouseover', () => {
+            layer.setStyle({ weight: 2.6, color: '#111315', fillOpacity: 0.95 });
+            layer.bringToFront();
+          });
+          layer.on('mouseout', () => {
+            geoLayer.resetStyle(layer);
+            if (layersByName[pinnedMuni]) layersByName[pinnedMuni].bringToFront();
+          });
+          layer.on('click', () => selectMuni(nm));
+        },
+      }).addTo(map);
+
+      map.fitBounds(geoLayer.getBounds(), { padding: [12, 12] });
+
+      function selectMuni(nm) {
+        pinnedMuni = nm;
+        geoLayer.setStyle(styleFeature);
+        if (layersByName[nm]) layersByName[nm].bringToFront();
+        renderInspector(nm);
+        document.querySelectorAll('#bergen-quick-jumps .jump-pill').forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.muni === nm);
+        });
+      }
+
+      document.querySelectorAll('#bergen-layer-controls .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#bergen-layer-controls .btn').forEach((b) => b.classList.remove('active', 'btn-teal'));
+          btn.classList.add('active', 'btn-teal');
+          activeLayer = btn.dataset.layer;
+          geoLayer.setStyle(styleFeature);
+          updateLegend(activeLayer);
+          if (layersByName[pinnedMuni]) layersByName[pinnedMuni].bringToFront();
+        });
+      });
+
+      document.querySelectorAll('#bergen-quick-jumps .jump-pill').forEach((btn) => {
+        btn.addEventListener('click', () => selectMuni(btn.dataset.muni));
+      });
+
+      updateLegend('gap');
+      selectMuni('Teaneck');
+    }
+
+    // ---------------------------------------------------------
+    // 5. Teaneck 23-District Dumbbell Chart
+    // ---------------------------------------------------------
+    function renderTeaneckChart(precincts) {
+      const wrap = document.getElementById('teaneck-chart-wrap');
+      const W = 940;
+      const rowH = 26;
+      const padL = 110, padR = 110, padT = 32, padB = 34;
+      const H = padT + precincts.length * rowH + padB;
+      const plotW = W - padL - padR;
+      const minX = -45, maxX = 95;
+      const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Teaneck 23 voting districts Senate vs House vs County Exec">`;
+
+      for (const t of [-40, -20, 0, 20, 40, 60, 80]) {
+        const x = xScale(t);
+        svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${t === 0 ? '#555' : '#e6e3db'}" stroke-width="${t === 0 ? 1.5 : 1}" />`;
+        const lbl = t === 0 ? 'Even' : (t > 0 ? 'D+' + t : 'R+' + Math.abs(t));
+        svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${lbl}</text>`;
+      }
+
+      // Legend
+      svg += `<circle cx="${padL + 8}" cy="12" r="5" fill="#b8322a" /><text x="${padL + 18}" y="16" font-size="11.2" font-weight="600" fill="#444">2026 Senate (Booker, R-leaning dot red / D-leaning blue)</text>`;
+      svg += `<rect x="${padL + 370}" y="7.5" width="9" height="9" fill="#64748b" transform="rotate(45 ${padL + 374.5} 12)" /><text x="${padL + 385}" y="16" font-size="11.2" font-weight="600" fill="#475569">County Exec</text>`;
+      svg += `<circle cx="${padL + 490}" cy="12" r="5.5" fill="#0f766e" /><text x="${padL + 500}" y="16" font-size="11.2" font-weight="700" fill="#0f766e">NJ-05 House (Gottheimer)</text>`;
+
+      precincts.forEach((d, i) => {
+        const y = padT + i * rowH;
+        const cy = y + rowH / 2;
+        const isBig = d.gap <= -60;
+        const xS = xScale(d.sm);
+        const xH = xScale(d.hm);
+        const xE = xScale(d.em);
+
+        svg += `<g class="tnk-row" data-d="${d.d}" style="cursor:pointer;">`;
+        svg += `<rect x="0" y="${y}" width="${W}" height="${rowH}" fill="${isBig ? '#e6f6f4' : 'transparent'}" rx="4" />`;
+        svg += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" font-size="11.8" font-weight="${isBig ? '700' : '500'}" fill="${isBig ? '#0f766e' : '#1a1c1e'}">${d.label}</text>`;
+        svg += `<line x1="${xS}" y1="${cy}" x2="${xH}" y2="${cy}" stroke="${isBig ? '#0f766e' : '#94a3b8'}" stroke-width="${isBig ? 3.2 : 1.8}" />`;
+        // County Exec diamond
+        svg += `<rect x="${xE - 3.8}" y="${cy - 3.8}" width="7.6" height="7.6" fill="#64748b" transform="rotate(45 ${xE} ${cy})" />`;
+        // Senate dot
+        svg += `<circle cx="${xS}" cy="${cy}" r="${isBig ? 5.2 : 4.2}" fill="${d.sm < 0 ? '#b8322a' : '#1d5fa7'}" />`;
+        // House dot
+        svg += `<circle cx="${xH}" cy="${cy}" r="${isBig ? 5.8 : 4.6}" fill="#0f766e" />`;
+        svg += `<text x="${Math.max(xS, xH, xE) + 10}" y="${cy + 4}" font-size="11" font-weight="${isBig ? '700' : '500'}" font-family="JetBrains Mono, monospace" fill="${isBig ? '#0f766e' : '#475569'}">${fmtPts(d.gap)} pts</text>`;
+        svg += `</g>`;
+      });
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+
+      const byD = Object.fromEntries(precincts.map((d) => [String(d.d), d]));
+      wrap.querySelectorAll('.tnk-row').forEach((g) => {
+        const d = byD[g.dataset.d];
+        g.addEventListener('mouseenter', (e) => {
+          showTip(e, `
+            <div class="tip-title">Teaneck ${d.label}</div>
+            <div>2026 Senate (Booker/Murphy): <span class="mono">${fmtMargin(d.sm)}</span> (${d.sd}D – ${d.sr}R)</div>
+            <div>2026 NJ-05 House (Gottheimer/Kirrane): <span class="mono">${fmtMargin(d.hm)}</span> (${d.hd}D – ${d.hr}R)</div>
+            <div>2026 County Exec (Tedesco): <span class="mono">${fmtMargin(d.em)}</span> (${d.ed}D – ${d.er}R)</div>
+            <div><strong>Ticket Split (Sen &minus; House): <span class="mono">${fmtPts(d.gap)} pts</span></strong></div>
+            <div>House &minus; Senate Ballots: <span class="mono">${fmtSignedInt(d.roll)}</span></div>
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 6. Searchable / Sortable Explorer (Bergen 70 & 12 CDs)
+    // ---------------------------------------------------------
+    function initExplorer(storyData) {
+      let activeTab = 'bergen';
+      let bergenFilter = 'all';
+      let bergenQuery = '';
+      let bergenSort = { col: 'gap', asc: true };
+      let cdSort = { col: 'cd', asc: true };
+
+      const wrap = document.getElementById('explorer-table-wrap');
+      const controls = document.getElementById('bergen-explorer-controls');
+      const titleEl = document.getElementById('explorer-title');
+      const subEl = document.getElementById('explorer-sub');
+
+      function renderBergenTable() {
+        let rows = storyData.bergen_munis.filter((r) => {
+          if (bergenFilter === 'NJ-05' && r.cd !== 'NJ-05') return false;
+          if (bergenFilter === 'NJ-09' && r.cd !== 'NJ-09') return false;
+          if (bergenFilter === 'top' && r.gap > -10) return false;
+          if (bergenQuery && !r.m.toLowerCase().includes(bergenQuery)) return false;
+          return true;
+        });
+
+        rows.sort((a, b) => {
+          const av = a[bergenSort.col], bv = b[bergenSort.col];
+          if (typeof av === 'string') return bergenSort.asc ? av.localeCompare(bv) : bv.localeCompare(av);
+          return bergenSort.asc ? av - bv : bv - av;
+        });
+
+        const cols = [
+          ['m', 'Municipality', ''],
+          ['cd', 'CD', ''],
+          ['g25', '2025 Gov', 'num'],
+          ['sm', '2026 Sen', 'num'],
+          ['hm', '2026 House', 'num'],
+          ['em', '2026 Exec', 'num'],
+          ['gap', 'Sen − House', 'num'],
+          ['seg', 'Sen − Exec', 'num'],
+          ['sw_s', '25→26 Sen', 'num'],
+          ['sw_h', '25→26 Hse', 'num'],
+          ['st', 'Sen Votes', 'num'],
+        ];
+
+        const thead = cols.map(([k, lbl, cls]) => {
+          const arrow = bergenSort.col === k ? (bergenSort.asc ? ' ▲' : ' ▼') : '';
+          return `<th class="${cls}" data-col="${k}">${lbl}${arrow}</th>`;
+        }).join('');
+
+        const tbody = rows.map((r) => `
+          <tr class="${r.gap <= -15 ? 'hl-row' : ''}">
+            <td><strong>${r.m}</strong></td>
+            <td>${r.cd}</td>
+            <td class="num" style="color:${marginColor(r.g25)}">${fmtMargin(r.g25)}</td>
+            <td class="num" style="color:${marginColor(r.sm)}">${fmtMargin(r.sm)}</td>
+            <td class="num" style="color:${marginColor(r.hm)}">${fmtMargin(r.hm)}</td>
+            <td class="num" style="color:${marginColor(r.em)}">${fmtMargin(r.em)}</td>
+            <td class="num" style="color:${r.gap <= -5 ? '#0f766e' : '#333'}; font-weight:700;">${fmtPts(r.gap)}</td>
+            <td class="num">${fmtPts(r.seg)}</td>
+            <td class="num">${fmtPts(r.sw_s)}</td>
+            <td class="num">${fmtPts(r.sw_h)}</td>
+            <td class="num">${r.st.toLocaleString()}</td>
+          </tr>
+        `).join('');
+
+        wrap.innerHTML = `<table class="data-table"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table>`;
+        wrap.querySelectorAll('thead th').forEach((th) => {
+          th.addEventListener('click', () => {
+            const col = th.dataset.col;
+            if (bergenSort.col === col) bergenSort.asc = !bergenSort.asc;
+            else bergenSort = { col, asc: col === 'm' || col === 'cd' || col === 'gap' };
+            renderBergenTable();
+          });
+        });
+      }
+
+      function renderDistrictTable() {
+        let rows = [...storyData.districts];
+        rows.sort((a, b) => {
+          const av = a[cdSort.col], bv = b[cdSort.col];
+          if (av === null || av === undefined) return 1;
+          if (bv === null || bv === undefined) return -1;
+          if (typeof av === 'string') return cdSort.asc ? av.localeCompare(bv) : bv.localeCompare(av);
+          return cdSort.asc ? av - bv : bv - av;
+        });
+
+        const cols = [
+          ['cd', 'District', ''],
+          ['outcome', 'Outcome', ''],
+          ['dem26_name', 'Dem Nominee', ''],
+          ['rep26_name', 'Rep Nominee', ''],
+          ['m22', '2022', 'num'],
+          ['m24', '2024', 'num'],
+          ['m26', '2026', 'num'],
+          ['sw24_26', '24→26', 'num'],
+          ['sw22_26', '22→26', 'num'],
+          ['t26', '2026 Votes', 'num'],
+        ];
+
+        const thead = cols.map(([k, lbl, cls]) => {
+          const arrow = cdSort.col === k ? (cdSort.asc ? ' ▲' : ' ▼') : '';
+          return `<th class="${cls}" data-col="${k}">${lbl}${arrow}</th>`;
+        }).join('');
+
+        const tbody = rows.map((r) => `
+          <tr class="${r.flipped ? 'hl-row' : ''}">
+            <td><strong>${r.cd}</strong></td>
+            <td>${r.outcome}</td>
+            <td>${r.dem26_name}</td>
+            <td>${r.rep26_name || '— (none)'}</td>
+            <td class="num" style="color:${marginColor(r.m22)}">${fmtMargin(r.m22)}</td>
+            <td class="num" style="color:${marginColor(r.m24)}">${fmtMargin(r.m24)}</td>
+            <td class="num" style="color:${r.contested ? marginColor(r.m26) : '#b45309'}; font-weight:700;">${r.contested ? fmtMargin(r.m26) : 'D ' + r.dem_share26.toFixed(1) + '%'}</td>
+            <td class="num" style="color:var(--teal); font-weight:600;">${r.contested ? fmtPts(r.sw24_26) : '—'}</td>
+            <td class="num">${r.contested ? fmtPts(r.sw22_26) : '—'}</td>
+            <td class="num">${r.t26.toLocaleString()}</td>
+          </tr>
+        `).join('');
+
+        wrap.innerHTML = `<table class="data-table"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table>`;
+        wrap.querySelectorAll('thead th').forEach((th) => {
+          th.addEventListener('click', () => {
+            const col = th.dataset.col;
+            if (cdSort.col === col) cdSort.asc = !cdSort.asc;
+            else cdSort = { col, asc: col === 'cd' || col === 'outcome' };
+            renderDistrictTable();
+          });
+        });
+      }
+
+      function render() {
+        if (activeTab === 'bergen') {
+          titleEl.textContent = 'All 70 Bergen County Municipalities (2024–2026)';
+          subEl.textContent = 'Filter by congressional district or search by town name. Click any column header to sort.';
+          controls.style.display = 'flex';
+          renderBergenTable();
+        } else {
+          titleEl.textContent = 'All 12 New Jersey Congressional Districts (2022–2026)';
+          subEl.textContent = '2022 and 2024 certified state returns vs. 2026 official county totals. Flipped seats highlighted.';
+          controls.style.display = 'none';
+          renderDistrictTable();
+        }
+      }
+
+      document.querySelectorAll('#explorer-tab-toggle .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#explorer-tab-toggle .btn').forEach((b) => b.classList.remove('active', 'btn-teal'));
+          btn.classList.add('active', 'btn-teal');
+          activeTab = btn.dataset.tab;
+          render();
+        });
+      });
+
+      document.getElementById('bergen-search').addEventListener('input', (e) => {
+        bergenQuery = e.target.value.trim().toLowerCase();
+        renderBergenTable();
+      });
+
+      document.querySelectorAll('#bergen-cd-filter .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#bergen-cd-filter .btn').forEach((b) => b.classList.remove('active', 'btn-teal'));
+          btn.classList.add('active', 'btn-teal');
+          bergenFilter = btn.dataset.filter;
+          renderBergenTable();
+        });
+      });
+
+      render();
+    }
+
+    // ---------------------------------------------------------
+    // Boot
+    // ---------------------------------------------------------
+    Promise.all([
+      fetch('./data/house_story_data.json').then((r) => r.json()),
+      fetch('./data/nj_cds.geojson').then((r) => r.json()),
+      fetch('./data/bergen_munis.geojson').then((r) => r.json()),
+    ]).then(([storyData, cdGeo, bergenGeo]) => {
+      initDistrictMap(cdGeo, storyData);
+
+      renderDistrictDumbbell(storyData.districts, 'm24');
+      document.querySelectorAll('#cd-chart-toggle .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#cd-chart-toggle .btn').forEach((b) => b.classList.remove('active', 'btn-teal'));
+          btn.classList.add('active', 'btn-teal');
+          renderDistrictDumbbell(storyData.districts, btn.dataset.base);
+        });
+      });
+
+      renderCorridorChart(storyData.counties_18, '2026');
+      document.querySelectorAll('#corridor-toggle .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#corridor-toggle .btn').forEach((b) => b.classList.remove('active', 'btn-teal'));
+          btn.classList.add('active', 'btn-teal');
+          renderCorridorChart(storyData.counties_18, btn.dataset.mode);
+        });
+      });
+
+      renderBergenGroupCards(storyData.bergen_groups);
+      initBergenMap(bergenGeo, storyData.bergen_munis);
+      renderTeaneckChart(storyData.teaneck_precincts);
+      initExplorer(storyData);
+    }).catch((err) => {
+      console.error('Failed to load Story 03 data:', err);
+    });
+  </script>
+</body>
+</html>

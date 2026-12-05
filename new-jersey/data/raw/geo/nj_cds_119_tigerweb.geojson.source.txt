@@ -1,0 +1,3 @@
+source: https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer/4/query?where=STATE%3D%2734%27&outFields=STATE,CD119,BASENAME,NAME,GEOID,CENTLAT,CENTLON&outSR=4326&f=geojson&geometryPrecision=4&maxAllowableOffset=0.001
+accessed: 2026-12-04
+status: official (U.S. Census Bureau TIGERweb 119th Congressional Districts)

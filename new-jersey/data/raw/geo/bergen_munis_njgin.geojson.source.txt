@@ -1,0 +1,3 @@
+source: https://maps.nj.gov/arcgis/rest/services/Framework/Government_Boundaries/MapServer/8/query?where=COUNTY%3D%27BERGEN%27&outFields=MUN,MUN_LABEL,MUN_CODE,COUNTY,GNIS&outSR=4326&f=geojson&geometryPrecision=4&maxAllowableOffset=0.0004
+accessed: 2026-12-04
+status: official (New Jersey Office of GIS / NJGIN Government Boundaries)

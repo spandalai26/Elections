@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Middlesex/127580/387262/json/details.json
+accessed: 2026-12-04
+status: unofficial/county-certified (Middlesex County Clarity ENR vote types)

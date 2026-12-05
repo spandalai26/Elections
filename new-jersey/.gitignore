@@ -9,7 +9,10 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Large re-downloadable 2026 PDFs (see corresponding .source.txt sidecars)
+# Large re-downloadable 2026 PDFs & Clarity XML/detail dumps (see corresponding .source.txt sidecars)
 data/raw/2026/periodic/*.pdf
 data/raw/2026/county_pdf/*.pdf
 !data/raw/2026/county_pdf/warren.pdf
+data/raw/2026/clarity/*_detailxml.zip
+data/raw/2026/clarity/*_votetypes.json
+data/raw/2026/clarity/*_sum.json

@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Passaic/127401/387407/json/sum.json
+accessed: 2026-12-04
+status: unofficial/county-certified (Passaic County Clarity ENR vote-type summary)

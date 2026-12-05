@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Hudson/127495/387352/reports/detailxml.zip
+accessed: 2026-12-04
+status: unofficial/county-certified (Hudson County Clarity ENR detail XML)

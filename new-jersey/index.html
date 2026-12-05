@@ -23,6 +23,8 @@
       --teal-soft: #e6f6f4;
       --split: #5b2c91;
       --split-soft: #f2ecfa;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
       --shadow: 0 2px 12px rgba(20, 24, 31, 0.06);
       --shadow-hover: 0 8px 26px rgba(20, 24, 31, 0.10);
       --radius: 12px;
@@ -225,6 +227,14 @@
       border-top-color: var(--split);
     }
 
+    .story-card.accent-teal {
+      border-top-color: var(--teal);
+    }
+
+    .story-card.accent-amber {
+      border-top-color: var(--amber);
+    }
+
     .story-card:hover,
     .story-card:focus-visible {
       transform: translateY(-2px);
@@ -244,6 +254,14 @@
 
     .story-card.accent-split .story-num {
       color: var(--split);
+    }
+
+    .story-card.accent-teal .story-num {
+      color: var(--teal);
+    }
+
+    .story-card.accent-amber .story-num {
+      color: var(--amber);
     }
 
     .story-card h2 {
@@ -319,6 +337,16 @@
       color: var(--split);
     }
 
+    .story-card.accent-teal .story-cta {
+      color: var(--teal);
+    }
+
+    .story-card.accent-amber .story-cta {
+      color: var(--amber);
+    }
+
+    .hl-val.amber { color: var(--amber); }
+
     .story-card:hover .story-cta {
       text-decoration: underline;
     }
@@ -326,7 +354,7 @@
     /* Upcoming Stories */
     .upcoming-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1fr;
       gap: 16px;
       margin-bottom: 24px;
     }
@@ -422,6 +450,8 @@
         <a class="series-link active" href="./" aria-current="page">Overview</a>
         <a class="series-link" href="./docs/">1. Two Blue Waves</a>
         <a class="series-link" href="./docs/lakewood-split.html">2. The Lakewood Split</a>
+        <a class="series-link" href="./docs/house-map.html">3. House Map &amp; Bergen</a>
+        <a class="series-link" href="./docs/turnout-and-registration.html">4. Turnout &amp; Registration</a>
       </div>
     </div>
   </nav>
@@ -435,9 +465,8 @@
           How a state that came within six points of flipping to Donald Trump in 2024 delivered a 28-point Democratic landslide two years later—told county by county, town by town, and neighborhood by neighborhood.
         </p>
         <div class="hero-stats">
-          <span><strong>21</strong> Counties</span>
-          <span><strong>8</strong> Statewide Elections (2017&ndash;2026)</span>
-          <span><strong>418</strong> Mapped Ocean Precincts</span>
+          <span><strong>21</strong> Counties &middot; <strong>12</strong> House Districts</span>
+          <span><strong>70</strong> Bergen Towns &middot; <strong>418</strong> Ocean Precincts</span>
           <span><strong>100%</strong> Official County &amp; State Returns</span>
         </div>
       </div>
@@ -500,6 +529,58 @@
           </div>
           <div class="story-cta">Read Story 2 &rarr;</div>
         </a>
+
+        <!-- STORY 3 -->
+        <a class="story-card accent-teal" href="./docs/house-map.html">
+          <div class="story-num">Story 03 &middot; House Map &amp; Bergen Deep Dive</div>
+          <h2>The 11&ndash;1 House Map &amp; Bergen&rsquo;s Mirror-Image Split</h2>
+          <p>
+            Democrats flipped NJ-07 and NJ-02 to leave Chris Smith as New Jersey&rsquo;s sole House Republican. Inside Bergen County&rsquo;s 70 towns, voters split in the exact opposite direction of Ocean&mdash;peaking at a 95-point crossover neighborhood in Teaneck.
+          </p>
+          <div class="story-highlights">
+            <div>
+              <div class="hl-val dem" style="white-space:nowrap;">11D&ndash;1R</div>
+              <div class="hl-lbl">Up from 9&ndash;3; NJ-07 &amp; NJ-02 flipped D</div>
+            </div>
+            <div>
+              <div class="hl-val teal" style="white-space:nowrap;">&minus;6.7 / &minus;95</div>
+              <div class="hl-lbl">Bergen split (92% NJ-05) &amp; Teaneck D-11</div>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">12-District Interactive Map</span>
+            <span class="tag">70-Town Bergen Map</span>
+            <span class="tag">NJ-05 vs. NJ-09</span>
+            <span class="tag">Teaneck D-11</span>
+          </div>
+          <div class="story-cta">Read Story 3 &rarr;</div>
+        </a>
+
+        <!-- STORY 4 -->
+        <a class="story-card accent-amber" href="./docs/turnout-and-registration.html">
+          <div class="story-num">Story 04 &middot; Turnout, Vote Methods &amp; Registration</div>
+          <h2>Who Stayed Home vs. Who Changed Their Mind</h2>
+          <p>
+            Cory Booker kept 98.8% of Mikie Sherrill&rsquo;s 2025 vote while Justin Murphy lost 379,000 GOP votes. Inside 3.05 million method-tagged ballots and five years of voter rolls, Mail-In ran up to 60 points bluer than Election Day&mdash;and +180,000 new Republican registrants couldn&rsquo;t slow a 25-point blue wave.
+          </p>
+          <div class="story-highlights">
+            <div>
+              <div class="hl-val amber" style="white-space:nowrap;">98.8% vs. 73.3%</div>
+              <div class="hl-lbl">2025&rarr;2026 D vs. R retention (Booker beat Sherrill in 11 counties)</div>
+            </div>
+            <div>
+              <div class="hl-val dem" style="white-space:nowrap;">+60.4 pts</div>
+              <div class="hl-lbl">Hunterdon Mail-In vs. E-Day chasm; r = +0.07 reg vs. vote shift</div>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">21-County Method Map</span>
+            <span class="tag">1.28M Method-Split Votes</span>
+            <span class="tag">2021&ndash;2026 Party Rolls</span>
+            <span class="tag">Retention Decomposition</span>
+          </div>
+          <div class="story-cta">Read Story 4 &rarr;</div>
+        </a>
       </div>
     </section>
 
@@ -508,21 +589,9 @@
 
       <div class="upcoming-grid">
         <div class="upcoming-card">
-          <span class="upcoming-badge">In Progress &middot; Story 03</span>
-          <h3>The House Map &amp; Bergen’s Mirror-Image Split</h3>
-          <p>How Democrats flipped NJ-07 and NJ-02 (leaving NJ-04 as New Jersey’s lone GOP House seat)—and why Bergen County split in the exact opposite direction of Ocean.</p>
-        </div>
-
-        <div class="upcoming-card">
-          <span class="upcoming-badge">Planned &middot; Story 04</span>
-          <h3>Who Stayed Home vs. Who Changed Their Mind</h3>
-          <p>Breaking down mail-in, early in-person, and Election Day ballot reports across all 21 counties to separate Republican drop-off from voter persuasion.</p>
-        </div>
-
-        <div class="upcoming-card">
-          <span class="upcoming-badge">Planned &middot; Story 05</span>
+          <span class="upcoming-badge">Next Up &middot; Story 05</span>
           <h3>Inside New Jersey’s 564 Towns</h3>
-          <p>Connecting town-level swings across the state to demographics, commuter patterns, property taxes, and local cost-of-living pressures.</p>
+          <p>Connecting town-level swings across the state to Census ACS demographics, commuter patterns, property taxes, and local cost-of-living pressures.</p>
         </div>
       </div>
     </section>

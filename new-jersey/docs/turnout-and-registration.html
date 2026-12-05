@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who Stayed Home vs. Who Changed Their Mind — New Jersey Election Atlas</title>
+  <meta name="description" content="Breaking down voter turnout, Early Voting, Election Day, Vote-by-Mail, and party registration across all 21 New Jersey counties from 2021 to 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f1ec;
+      --ink: #1a1c1e;
+      --ink-muted: #555b62;
+      --border: #e2dfd7;
+      --dem: #1d5fa7;
+      --dem-soft: #e7f0fa;
+      --rep: #b8322a;
+      --rep-soft: #fbeae8;
+      --teal: #0f766e;
+      --teal-soft: #e6f6f4;
+      --split: #5b2c91;
+      --split-soft: #f2ecfa;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --shadow: 0 2px 12px rgba(20, 24, 31, 0.06);
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .prose { max-width: 720px; margin-left: auto; margin-right: auto; }
+
+    /* Shared Series Navigation */
+    nav.series-nav {
+      background: #14171c;
+      color: #e6e8ec;
+      border-bottom: 1px solid #262b33;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .series-nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+    }
+
+    .series-brand {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .series-brand span {
+      color: #93c5fd;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-left: 6px;
+    }
+
+    .series-links { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .series-link {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 5px 11px;
+      border-radius: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .series-link:hover { background: rgba(255, 255, 255, 0.09); color: #ffffff; }
+    .series-link.active { background: var(--amber); color: #ffffff; }
+
+    /* Hero */
+    header.hero {
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 0 40px;
+    }
+
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      color: #111315;
+    }
+
+    .dek {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+      line-height: 1.5;
+      color: #363c42;
+      margin: 0 0 24px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    .meta-bar strong { color: var(--ink); font-weight: 600; }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 32px 0 12px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.52rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 6px;
+      white-space: nowrap;
+    }
+
+    .kpi-value.amber { color: var(--amber); }
+    .kpi-value.dem { color: var(--dem); }
+    .kpi-value.rep { color: var(--rep); }
+    .kpi-value.teal { color: var(--teal); }
+
+    .kpi-label { font-size: 0.85rem; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+    .kpi-sub { font-size: 0.78rem; color: var(--ink-muted); line-height: 1.42; }
+
+    /* Typography */
+    section { padding: 36px 0; }
+
+    h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+      color: #111315;
+    }
+
+    h3 { font-size: 1.04rem; font-weight: 700; margin: 0 0 8px; }
+    p { margin: 0 0 18px; font-size: 1.02rem; color: #25292e; }
+
+    .pill-dem, .pill-rep, .pill-amber, .pill-teal, .pill-split {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .pill-dem { background: var(--dem-soft); color: var(--dem); }
+    .pill-rep { background: var(--rep-soft); color: var(--rep); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber); }
+    .pill-teal { background: var(--teal-soft); color: var(--teal); }
+    .pill-split { background: var(--split-soft); color: var(--split); }
+
+    /* Visualization Cards */
+    .viz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin: 28px 0;
+      box-shadow: var(--shadow);
+    }
+
+    .viz-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .viz-title {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: #111315;
+    }
+
+    .viz-subtitle { font-size: 0.88rem; color: var(--ink-muted); margin: 0; max-width: 660px; }
+
+    .viz-footnote {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Controls */
+    .btn-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover { color: var(--ink); background: rgba(255,255,255,0.65); }
+    .btn.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .btn.btn-amber.active { background: var(--amber); color: #fff; }
+
+    /* Callout */
+    .callout {
+      background: var(--amber-soft);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 22px 0;
+      font-size: 0.94rem;
+      color: #3b2a14;
+    }
+
+    .callout strong { color: #78350f; }
+
+    /* Timeline Strip */
+    .timeline-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin: 22px 0;
+    }
+
+    .tl-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .tl-card.hl { border-color: var(--amber); background: #fffdf5; }
+    .tl-year { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; font-weight: 700; color: var(--ink-muted); text-transform: uppercase; }
+    .tl-pct { font-family: 'JetBrains Mono', monospace; font-size: 1.55rem; font-weight: 700; color: var(--ink); margin: 4px 0 2px; }
+    .tl-card.hl .tl-pct { color: var(--amber); }
+    .tl-cast { font-size: 0.76rem; color: var(--ink-muted); }
+
+    /* Map + Inspector */
+    .map-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.95fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .map-frame {
+      position: relative;
+      height: 540px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #eef1f5;
+    }
+
+    .map-legend {
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .legend-title { font-size: 0.76rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+    .legend-bar { height: 10px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.08); }
+    .legend-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .inspector {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .inspector-head { border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 12px; }
+    .inspector-badge {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .inspector-name {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #111315;
+      margin-bottom: 4px;
+    }
+
+    .inspector-meta { font-size: 0.8rem; color: var(--ink-muted); }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 6px 0;
+      border-bottom: 1px dashed rgba(0,0,0,0.08);
+      font-size: 0.85rem;
+    }
+
+    .stat-row:last-child { border-bottom: 0; }
+    .stat-row .val { font-family: 'JetBrains Mono', monospace; font-weight: 600; }
+
+    .inspector-note {
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* Quick Jump Pills */
+    .quick-jumps { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+    .quick-label { font-size: 0.76rem; font-weight: 600; color: var(--ink-muted); margin-right: 4px; }
+    .jump-pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .jump-pill:hover { border-color: var(--amber); color: var(--amber); background: var(--amber-soft); }
+    .jump-pill.active { background: var(--amber); border-color: var(--amber); color: #fff; }
+
+    /* Spotlight Cards */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .spotlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .spotlight-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--amber);
+      margin-bottom: 6px;
+    }
+
+    .spotlight-card h3 { font-family: 'Newsreader', Georgia, serif; font-size: 1.15rem; margin: 0 0 8px; }
+    .spotlight-card p { font-size: 0.87rem; color: var(--ink-muted); margin: 0; line-height: 1.5; }
+
+    /* Charts & Table */
+    .chart-svg { width: 100%; height: auto; display: block; }
+
+    .explorer-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .search-input {
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.86rem;
+      min-width: 240px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+
+    table.data-table thead th {
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      padding: 9px 7px;
+      text-align: left;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--ink-muted);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    table.data-table thead th.num { text-align: right; }
+    table.data-table thead th:hover { color: var(--ink); }
+
+    table.data-table tbody td {
+      padding: 7px 7px;
+      border-bottom: 1px solid #eeece6;
+      white-space: nowrap;
+    }
+
+    table.data-table tbody td.num {
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+    }
+
+    table.data-table tbody tr:hover { background: #f8f7f3; }
+
+    /* Tooltip */
+    .floating-tip {
+      position: fixed;
+      pointer-events: none;
+      z-index: 2000;
+      background: rgba(20, 23, 28, 0.95);
+      color: #f4f5f7;
+      padding: 10px 13px;
+      border-radius: 8px;
+      font-size: 0.79rem;
+      line-height: 1.48;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      max-width: 310px;
+      opacity: 0;
+      transition: opacity 0.1s ease;
+    }
+
+    .floating-tip .tip-title { font-weight: 700; font-size: 0.84rem; margin-bottom: 4px; color: #ffffff; }
+    .floating-tip .mono { font-family: 'JetBrains Mono', monospace; font-weight: 600; }
+
+    /* Notes & Footer */
+    .notes-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .notes-box ul { margin: 10px 0 0; padding-left: 20px; }
+    .notes-box li { margin-bottom: 8px; }
+
+    footer.story-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      margin-top: 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    .footer-nav a { color: var(--amber); font-weight: 600; text-decoration: none; }
+    .footer-nav a:hover { text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .timeline-strip { grid-template-columns: repeat(2, 1fr); }
+      .map-grid { grid-template-columns: 1fr; }
+      .map-frame { height: 420px; }
+      .spotlight-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .viz-card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip" class="floating-tip"></div>
+
+  <nav class="series-nav" aria-label="NJ 2026 Election Analysis Stories">
+    <div class="series-nav-inner">
+      <a class="series-brand" href="../">New Jersey Election Atlas <span>2017&ndash;2026</span></a>
+      <div class="series-links">
+        <a class="series-link" href="../">Overview</a>
+        <a class="series-link" href="./index.html">1. Two Blue Waves</a>
+        <a class="series-link" href="./lakewood-split.html">2. The Lakewood Split</a>
+        <a class="series-link" href="./house-map.html">3. House Map &amp; Bergen</a>
+        <a class="series-link active" href="./turnout-and-registration.html" aria-current="page">4. Turnout &amp; Registration</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="prose">
+        <div class="kicker">New Jersey Politics &middot; Turnout, Vote Methods &amp; Party Registration</div>
+        <h1>Who Stayed Home vs. Who Changed Their Mind</h1>
+        <p class="dek">
+          When a state swings 22 points in two years, everyone asks the same question: did voters switch sides, or did one party simply stay home? Putting New Jersey&rsquo;s 21 periodic ballot-method reports, 1.28 million method-tagged Senate votes, and five years of party registration side by side gives an unusually clear answer.
+        </p>
+        <div class="meta-bar">
+          <span><strong>The Story:</strong> All 21 NJ Counties &middot; 3.05M 2026 Ballots by Method &middot; 2021&ndash;2026 Party Rolls</span>
+          <span><strong>Sources:</strong> NJ Division of Elections (Turnout, SVRS &amp; Periodic Reports) &amp; County Election Offices</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value dem">98.8% vs. 73.3%</div>
+          <div class="kpi-label">Who Came Back From 2025</div>
+          <div class="kpi-sub">Booker kept <strong>98.8%</strong> of Sherrill&rsquo;s vote (beating her raw total in 11 counties), while Murphy lost <strong>378,943</strong> GOP votes.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value amber">42.2% Early/Mail</div>
+          <div class="kpi-label">Voted Before Election Day</div>
+          <div class="kpi-sub"><strong>1.29M</strong> NJ voters cast ballots via Mail-In (<span class="pill-dem">21.2%</span>) or Early In-Person (<span class="pill-amber">21.0%</span>) before Nov. 3.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value teal">+35 to +60 pts</div>
+          <div class="kpi-label">Mail-In vs. Election Day Chasm</div>
+          <div class="kpi-sub">Across 10 counties, Mail-In ran <strong>35.1 pts</strong> bluer than Election Day&mdash;peaking at <strong>+60.4 pts</strong> in Hunterdon.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value rep">&minus;3.1 vs. +24.7</div>
+          <div class="kpi-label">The Registration Paradox</div>
+          <div class="kpi-sub">From 2021&ndash;2026, voter rolls shifted <strong>3.1 pts R</strong> (+180K net GOP)&mdash;while vote margins shifted <strong>24.7 pts D</strong>.</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SECTION 1: RETENTION & TURNOUT DECOMPOSITION -->
+    <section id="retention-section">
+      <div class="prose">
+        <h2>1. Almost All of the Turnout Drop Came Out of the Republican Column</h2>
+        <p>
+          Start with the simplest thermometer in election analysis: how many people actually showed up. New Jersey&rsquo;s midterm turnout in November 2026 hit <strong>45.3%</strong> (<code>3.06 million</code> ballots cast)&mdash;down from the heated 2025 gubernatorial election (<strong>51.4%</strong>, <code>3.37 million</code>) and far below presidential 2024 (<strong>64.7%</strong>, <code>4.32 million</code>), yet still nearly five full points higher than New Jersey&rsquo;s 2021 off-year baseline (<strong>40.5%</strong>).
+        </p>
+      </div>
+
+      <div class="timeline-strip" id="turnout-timeline-strip"></div>
+
+      <div class="prose">
+        <p>
+          What made 2026 a landslide wasn&rsquo;t just that <strong>338,636 fewer people</strong> voted in the Senate race than in the 2025 Governor&rsquo;s race&mdash;it was <strong>who disappeared</strong>.
+        </p>
+        <p>
+          Compared with Jack Ciattarelli&rsquo;s 2025 vote, Republican Justin Murphy lost <strong>378,943 votes</strong>&mdash;retaining just <span class="pill-rep">73.3%</span> of Ciattarelli&rsquo;s coalition (and only <span class="pill-rep">52.8%</span> of Donald Trump&rsquo;s 2024 voters, down <strong>929,453 votes</strong>). Meanwhile, Cory Booker lost only <strong>22,908 votes</strong> statewide, retaining an astonishing <span class="pill-dem">98.8%</span> of Mikie Sherrill&rsquo;s vote&mdash;and actually <strong>exceeding Sherrill&rsquo;s raw vote total in 11 of New Jersey&rsquo;s 21 counties</strong> even as overall turnout fell.
+        </p>
+
+        <div class="callout">
+          <strong>An important statistical caution:</strong> Raw Democratic and Republican retention ratios alone <em>cannot</em> cleanly separate &ldquo;Republicans stayed home&rdquo; from &ldquo;Republicans switched to Booker while some Democrats stayed home.&rdquo; But algebra gives us a hard floor: <strong>pure Republican stay-home can never raise a Democrat&rsquo;s raw vote count.</strong> The fact that Booker beat Sherrill&rsquo;s raw vote in 11 counties&mdash;while total turnout drop-off strongly tracked county swings (<code>r = &minus;0.74</code> statewide, <code>&minus;0.36</code> ex-Ocean)&mdash;proves 2026 combined <strong>massive Republican turnout drop-off</strong> with <strong>genuine Democratic turnout resilience and crossover</strong>.
+        </div>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title" id="ret-chart-title">Democratic vs. Republican Vote Retention Across All 21 Counties</div>
+            <p class="viz-subtitle" id="ret-chart-sub">
+              Comparing each party&rsquo;s 2026 U.S. Senate vote to its 2025 Governor vote. In 11 counties (highlighted), Cory Booker topped 100% of Mikie Sherrill&rsquo;s raw vote even as overall turnout fell.
+            </p>
+          </div>
+          <div class="btn-group" id="ret-chart-toggle">
+            <button class="btn btn-amber active" data-mode="ret25">2025 &rarr; 2026 Retention</button>
+            <button class="btn" data-mode="ret24">2024 &rarr; 2026 Retention</button>
+            <button class="btn" data-mode="scatter">Drop-Off vs. Swing (r = &minus;0.74)</button>
+          </div>
+        </div>
+        <div id="retention-chart-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Reading the retention gap:</strong> From 2025 to 2026, Ocean County saw both the steepest overall turnout drop (<code>78.1%</code> total retention, <code>&minus;70,880</code> GOP votes) and the largest raw Democratic jump (<code>107.6%</code>, <code>+6,868</code> votes, driven by Lakewood&rsquo;s Vaad endorsement). Excluding Ocean, Monmouth (<code>83.4%</code> total retention, <code>&minus;45,127</code> GOP votes) led the Republican drop-off, while Somerset (<code>104.0%</code>), Warren (<code>105.4%</code>), and Hunterdon (<code>103.0%</code>) showed Booker growing raw votes in high-retention suburbs.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HOW NEW JERSEY VOTED IN 2026 (ALL 21 COUNTIES) -->
+    <section id="methods-map-section">
+      <div class="prose">
+        <h2>2. How New Jersey Voted: Four Different Voting Cultures in One State</h2>
+        <p>
+          Under New Jersey&rsquo;s periodic election reporting law, every county publishes daily tallies of ballots cast by <strong>Early In-Person Voting</strong>, <strong>Election Day</strong>, <strong>Vote-by-Mail (VBM)</strong>, and <strong>Provisional</strong> ballots. Compiling all 21 counties&rsquo; post-election periodic reports (<code>3,049,561</code> ballots) shows that <strong>42.2% of New Jersey voters cast their ballot before Election Day</strong>&mdash;split almost evenly between <strong>Vote-by-Mail (<span class="pill-dem">21.2%</span>)</strong> and <strong>Early In-Person (<span class="pill-amber">21.0%</span>)</strong>, with <strong>56.1%</strong> voting on Election Day and <strong>1.7%</strong> casting provisional ballots.
+        </p>
+        <p>
+          Behind that statewide average, however, sit wildly different county habits. In <strong>Camden County</strong>, <strong>40.6%</strong> of voters voted by mail and only <strong>9.1%</strong> voted early in person. Drive north to <strong>Hudson County</strong> and the ratio flips upside down: <strong>24.9%</strong> voted early in person versus just <strong>11.8%</strong> by mail. Out in rural <strong>Sussex</strong> and <strong>Salem</strong>, nearly two-thirds of the electorate still showed up on Election Day itself.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Explore All 21 Counties: Vote Methods, Turnout &amp; Registration Gap</div>
+            <p class="viz-subtitle">Click or hover any county to inspect its 2020&ndash;2026 turnout arc, 2026 vote-method breakdown, and registration-vs.-vote gap.</p>
+          </div>
+          <div class="btn-group" id="county-map-layers">
+            <button class="btn btn-amber active" data-layer="vbm_pct">Mail-In %</button>
+            <button class="btn" data-layer="early_pct">Early Voting %</button>
+            <button class="btn" data-layer="eday_pct">Election Day %</button>
+            <button class="btn" data-layer="t26">2026 Turnout %</button>
+            <button class="btn" data-layer="vote_minus_reg_26">Vote &minus; Reg Gap</button>
+          </div>
+        </div>
+
+        <div class="quick-jumps" id="county-quick-jumps">
+          <span class="quick-label">Jump to:</span>
+          <button class="jump-pill active" data-county="Hunterdon">Hunterdon (60-pt Chasm)</button>
+          <button class="jump-pill" data-county="Camden">Camden (41% VBM)</button>
+          <button class="jump-pill" data-county="Middlesex">Middlesex (33% VBM)</button>
+          <button class="jump-pill" data-county="Monmouth">Monmouth (83% Ret.)</button>
+          <button class="jump-pill" data-county="Ocean">Ocean (78% Ret.)</button>
+          <button class="jump-pill" data-county="Sussex">Sussex (66% E-Day)</button>
+          <button class="jump-pill" data-county="Hudson">Hudson (12% VBM)</button>
+        </div>
+
+        <div class="map-grid" style="margin-top:14px;">
+          <div>
+            <div id="nj-map" class="map-frame"></div>
+            <div id="nj-map-legend" class="map-legend"></div>
+          </div>
+          <div class="inspector" id="county-inspector">
+            <div>
+              <div class="inspector-head">
+                <div id="ci-badge" class="inspector-badge" style="background:var(--dem);">Affluent Suburbs</div>
+                <div id="ci-name" class="inspector-name">Hunterdon County</div>
+                <div id="ci-meta" class="inspector-meta">Pinned county &middot; click map to change</div>
+              </div>
+              <div id="ci-rows"></div>
+            </div>
+            <div id="ci-note" class="inspector-note">
+              Click any county on the map to compare its vote methods, turnout retention, and party registration.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">2026 Ballot Method Mix Across All 21 Counties</div>
+            <p class="viz-subtitle">Share of counted 2026 ballots cast by Mail-In (blue), Early In-Person (amber), Election Day (slate), and Provisional (light gray). Hover any bar for exact counts and VBM return rate.</p>
+          </div>
+          <div class="btn-group" id="stack-sort-controls">
+            <button class="btn btn-amber active" data-sort="vbm_pct">Sort by Mail-In %</button>
+            <button class="btn" data-sort="early_pct">Sort by Early %</button>
+            <button class="btn" data-sort="eday_pct">Sort by Election Day %</button>
+          </div>
+        </div>
+        <div id="method-stack-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Data hygiene note (Hudson County):</strong> Hudson County&rsquo;s Nov. 18 periodic report PDF inadvertently printed cumulative ballots cast (<code>156,796</code>) in its Election Day column and had a VBM-issued typo. For Hudson, method shares come directly from Hudson County&rsquo;s official Clarity ENR <code>detailxml.zip</code> (reconciling 100% with Hudson&rsquo;s official Senate tally).
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INSIDE THE BALLOT BOX (10-COUNTY CANDIDATE MARGINS BY METHOD) -->
+    <section id="chasm-section">
+      <div class="prose">
+        <h2>3. Inside the Ballot Box: The 60-Point Chasm Between Mail-In and Election Day</h2>
+        <p>
+          Periodic reports count <em>ballots</em>, not candidate votes. To see how differently each voting channel broke politically, we extracted candidate-level 2026 U.S. Senate returns broken down by vote method across <strong>10 counties</strong> spanning all six New Jersey archetypes (<code>1,279,635</code> Senate votes, or <strong>42.7%</strong> of the entire state): Atlantic, Burlington, Camden, Cape May, Essex, Hudson, Hunterdon, Mercer, Ocean, and Salem.
+        </p>
+        <p>
+          The partisan divide across methods is staggering. Combined across those 10 counties, Cory Booker won <strong>Election Day by <span class="pill-dem">D+22.3</span></strong>, <strong>Early In-Person Voting by <span class="pill-dem">D+37.2</span></strong>, and <strong>Vote-by-Mail by <span class="pill-dem">D+57.4</span></strong>&mdash;a <strong>+35.1-point</strong> chasm between Mail-In and Election Day.
+        </p>
+        <p>
+          In swing and Republican-leaning counties, that chasm widens to <strong>45 to 60 points</strong>&mdash;and literally flips counties on its own. Look at <strong>Hunterdon County</strong>: Justin Murphy actually <em>won</em> Election Day in Hunterdon by <span class="pill-rep">R+15.0</span> (<code>18,083</code> to <code>13,259</code>). Yet Cory Booker carried Early Voting by <span class="pill-dem">D+20.1</span> and crushed Vote-by-Mail by <span class="pill-dem">D+45.4</span> (<code>9,615</code> to <code>3,468</code>)&mdash;a <strong>60.4-point gap</strong> that turned a 15-point Election Day deficit into a <span class="pill-dem">D+7.5</span> county victory.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">2026 U.S. Senate Margin Inside Each Vote Method (10 Counties, 1.28M Votes)</div>
+            <p class="viz-subtitle">Sorted from widest Mail-In vs. Election Day chasm (top) to narrowest (bottom). Hover any county for exact Booker vs. Murphy tallies inside each voting method.</p>
+          </div>
+        </div>
+        <div id="method-chasm-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Why Election Day shifts can be misleading:</strong> Because Republicans heavily concentrate on Election Day while Democrats dominate Vote-by-Mail and Early Voting, a bluer Election Day margin in 2026 often reflects <em>Republican Election Day stay-home</em> rather than a Democratic Election Day surge. All 10 county breakdowns above reconcile 100.0% to the single vote against official county totals.
+        </div>
+      </div>
+
+      <div class="spotlight-grid">
+        <div class="spotlight-card">
+          <div class="spotlight-kicker">60.4-pt Chasm &middot; Hunterdon</div>
+          <h3>Lost E-Day by 15, Won County by 7.5</h3>
+          <p>Booker trailed <span class="pill-rep">R+15.0</span> on Election Day in Hunterdon, then ran <span class="pill-dem">D+20.1</span> in Early Voting and <span class="pill-dem">D+45.4</span> in Mail-In to flip the county blue.</p>
+        </div>
+        <div class="spotlight-card">
+          <div class="spotlight-kicker">56.4-pt Chasm &middot; Cape May</div>
+          <h3>Even at the Shore, Mail-In Went D+31</h3>
+          <p>In deeply Republican Cape May, Election Day stayed <span class="pill-rep">R+25.8</span>, yet Early Voting flipped narrowly blue (<span class="pill-dem">D+2.9</span>) and Mail-In broke <span class="pill-dem">D+30.6</span>.</p>
+        </div>
+        <div class="spotlight-card">
+          <div class="spotlight-kicker">46.9-pt Chasm &middot; Ocean</div>
+          <h3>A Tale of Two Ocean Electorates</h3>
+          <p>Ocean&rsquo;s Election Day voters went <span class="pill-rep">R+21.8</span>, Early Voting nearly tied (<span class="pill-rep">R+3.1</span>), and Mail-In ballots broke <span class="pill-dem">D+25.0</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: THE REGISTRATION PARADOX -->
+    <section id="registration-section">
+      <div class="prose">
+        <h2>4. The Registration Paradox: +180,000 New Republicans, Yet a +25-Point Blue Wave</h2>
+        <p>
+          For the past five years, one of the most repeated storylines in New Jersey politics has been the steady Republican surge on the voter rolls. The official SVRS numbers confirm the registration trend is real: between November 2021 and November 2026, New Jersey Republicans added <strong>+180,311 net registrants</strong> while Democrats added just <strong>+2,217</strong>, shrinking the Democrats&rsquo; statewide registration edge by <strong>3.1 points</strong> (from <span class="pill-dem">D+16.3</span> down to <span class="pill-dem">D+13.2</span>) and shifting the rolls rightward in <strong>18 of 21 counties</strong>.
+        </p>
+        <p>
+          Now compare that registration line to actual election results. Over those exact same five years, statewide margins moved <strong>+24.7 points in the opposite direction</strong>&mdash;from Phil Murphy&rsquo;s nail-biting <span class="pill-dem">D+3.2</span> in 2021 (<code>13.1</code> points <em>behind</em> Democratic registration) to Cory Booker&rsquo;s <span class="pill-dem">D+27.9</span> in 2026 (<code>14.7</code> points <em>ahead</em> of Democratic registration).
+        </p>
+        <p>
+          Across all 21 counties, the correlation between five-year party registration change and five-year election swing is literally zero (<code>r = +0.07</code>, <code>R&sup2; = 0.005</code>). Three counties with <strong>more registered Republicans than Democrats</strong>&mdash;<strong>Hunterdon (<span class="pill-rep">R+11.0</span> reg)</strong>, <strong>Monmouth (<span class="pill-rep">R+5.2</span>)</strong>, and <strong>Morris (<span class="pill-rep">R+3.8</span>)</strong>&mdash;all voted decisively Democratic in 2026!
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title" id="reg-chart-title">Statewide Party Registration Edge vs. Actual Election Margin (2021&ndash;2026)</div>
+            <p class="viz-subtitle" id="reg-chart-sub">
+              Watch the two lines cross: Democrats&rsquo; voter-roll edge steadily narrowed from D+16.3 to D+13.2 while actual vote margins jumped from D+3.2 to D+27.9.
+            </p>
+          </div>
+          <div class="btn-group" id="reg-chart-toggle">
+            <button class="btn btn-amber active" data-mode="timeline">Statewide Divergence</button>
+            <button class="btn" data-mode="county26">2026 Reg vs. Vote (21 Counties)</button>
+            <button class="btn" data-mode="shift">5-Year Shift Scatter (r = +0.07)</button>
+          </div>
+        </div>
+        <div id="reg-chart-wrap"></div>
+        <div class="viz-footnote">
+          <strong>Two New Jersey&ndash;specific registration caveats:</strong> (1) <strong>Unaffiliated voters (<code>35.7%</code>, <code>2.41M</code>)</strong> are nearly as large as Democrats (<code>38.2%</code>), reinforced by Automatic Voter Registration (AVR) through the NJ Motor Vehicle Commission, which defaults most new registrants to Unaffiliated. (2) <strong>Ancestral registration lag</strong> cuts both ways: older South Jersey Democrats (e.g., Salem, where 2026 Vote &minus; Reg was just <code>+1.2</code> pts) often vote Republican, while affluent exurbs like Hunterdon (<code>+18.5</code>) and Morris (<code>+17.2</code>) retain older Republican registrations that vote heavily Democratic.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 21-COUNTY EXPLORER & NOTES -->
+    <section id="explorer-section">
+      <div class="prose">
+        <h2>5. Look Up All 21 Counties</h2>
+        <p>
+          Search or sort New Jersey&rsquo;s 21 counties across 2026 turnout, Democratic and Republican retention from 2025, ballot methods, and party registration. Click any column header to sort.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="explorer-controls">
+          <input type="search" id="county-search" class="search-input" placeholder="Search county..." />
+          <div class="btn-group" id="county-filter-group">
+            <button class="btn btn-amber active" data-filter="all">All 21</button>
+            <button class="btn" data-filter="beat">Booker &gt; Sherrill Raw (11)</button>
+            <button class="btn" data-filter="r_reg">GOP-Registered Counties (8)</button>
+          </div>
+        </div>
+        <div class="table-wrap" id="county-table-wrap"></div>
+      </div>
+
+      <div class="notes-box">
+        <h3>Notes, Sources &amp; Technical Details</h3>
+        <ul>
+          <li><strong>Voter Turnout Baselines (2020&ndash;2025):</strong> Certified NJ Division of Elections <em>Official General Election Voter Turnout</em> PDFs (registered voters, ballots cast, and rejected ballots). 2026 ballots cast combines Clarity ENR <code>sum.json</code> <code>BC</code> totals (14 counties) with official county summary/periodic ballot counts (7 counties), divided by official Nov. 3, 2026 SVRS registered voters.</li>
+          <li><strong>Party Registration (2021&ndash;2026):</strong> Official NJ Division of Elections SVRS Election-Day / Nov. 1 <em>Statewide Voter Registration Summary by County</em> PDFs (11/1/2021, 11/5/2024, 11/4/2025, and 11/3/2026). Every county&rsquo;s 10 party columns reconcile 100% to reported county totals.</li>
+          <li><strong>2026 Ballot Methods (All 21 Counties):</strong> Official Nov. 18&ndash;19, 2026 NJ Periodic Election Reporting PDFs across 20 counties, plus Hudson County&rsquo;s official Clarity ENR <code>detailxml.zip</code> (correcting Hudson&rsquo;s periodic PDF where cumulative ballots were printed in the Election Day column).</li>
+          <li><strong>Candidate Margins by Vote Method (10 Counties):</strong> Official 2026 Clarity ENR <code>detailxml.zip</code> (Atlantic, Burlington, Cape May, Essex, Hudson, Mercer, Ocean&mdash;with individual write-in rows excluded in Burlington to prevent double-counting) and official county PDFs (Camden, Hunterdon, Salem). All 10 counties reconcile 100.0% to official D/R totals.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="story-footer">
+    <div class="container">
+      <div class="footer-nav">
+        <a href="./house-map.html">&larr; Story 3: House Map &amp; Bergen</a>
+        <a href="../">Back to New Jersey Election Atlas Overview</a>
+        <a href="./index.html">Story 1: Two Blue Waves &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const tipEl = document.getElementById('tooltip');
+
+    function showTip(e, html) {
+      tipEl.innerHTML = html;
+      tipEl.style.opacity = '1';
+      moveTip(e);
+    }
+
+    function moveTip(e) {
+      const pad = 14;
+      let x = e.clientX + pad;
+      let y = e.clientY + pad;
+      const rect = tipEl.getBoundingClientRect();
+      if (x + rect.width > window.innerWidth - 10) x = e.clientX - rect.width - pad;
+      if (y + rect.height > window.innerHeight - 10) y = e.clientY - rect.height - pad;
+      tipEl.style.left = x + 'px';
+      tipEl.style.top = y + 'px';
+    }
+
+    function hideTip() { tipEl.style.opacity = '0'; }
+
+    function fmtMargin(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      if (Math.abs(v) < 0.05) return 'Even';
+      return (v > 0 ? 'D+' : 'R+') + Math.abs(v).toFixed(1);
+    }
+
+    function fmtPts(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      const s = v > 0 ? '+' : (v < 0 ? '−' : '');
+      return s + Math.abs(v).toFixed(1);
+    }
+
+    function fmtSignedInt(v) {
+      if (v === null || v === undefined) return '—';
+      return (v > 0 ? '+' : (v < 0 ? '−' : '')) + Math.abs(v).toLocaleString();
+    }
+
+    function marginColor(v) { return v >= 0 ? '#1d5fa7' : '#b8322a'; }
+
+    function colorScaleSeq(v, stops, colors) {
+      for (let i = stops.length - 1; i >= 0; i--) {
+        if (v >= stops[i]) return colors[i];
+      }
+      return colors[0];
+    }
+
+    // ---------------------------------------------------------
+    // 0. Turnout Timeline Strip
+    // ---------------------------------------------------------
+    function renderTurnoutTimeline(tl) {
+      const wrap = document.getElementById('turnout-timeline-strip');
+      wrap.innerHTML = tl.map((d) => `
+        <div class="tl-card ${d.year === 2026 ? 'hl' : ''}">
+          <div class="tl-year">${d.label}</div>
+          <div class="tl-pct">${d.turnout_pct.toFixed(1)}%</div>
+          <div class="tl-cast">${(d.cast / 1e6).toFixed(2)}M ballots</div>
+        </div>
+      `).join('');
+    }
+
+    // ---------------------------------------------------------
+    // 1. Retention & Drop-Off Chart
+    // ---------------------------------------------------------
+    function renderRetentionChart(data, mode) {
+      const wrap = document.getElementById('retention-chart-wrap');
+      const title = document.getElementById('ret-chart-title');
+      const sub = document.getElementById('ret-chart-sub');
+      const counties = data.counties;
+
+      if (mode === 'ret25' || mode === 'ret24') {
+        const is25 = mode === 'ret25';
+        title.textContent = is25
+          ? '2025 → 2026 Vote Retention: Cory Booker vs. Justin Murphy'
+          : '2024 → 2026 Vote Retention: Booker ÷ Harris vs. Murphy ÷ Trump';
+        sub.textContent = is25
+          ? 'Each party’s 2026 Senate vote as a percentage of its 2025 Governor vote. Highlighted rows show the 11 counties where Booker beat Sherrill’s raw total.'
+          : 'Each party’s 2026 Senate vote as a percentage of its 2024 Presidential vote. Statewide: Booker kept 84.4% of Harris; Murphy kept just 52.8% of Trump.';
+
+        const dKey = is25 ? 'ret_d25' : 'ret_d24';
+        const rKey = is25 ? 'ret_r25' : 'ret_r24';
+        const rows = [...counties].sort((a, b) => (b[dKey] - b[rKey]) - (a[dKey] - a[rKey]));
+
+        const W = 940, rowH = 28, padL = 128, padR = 112, padT = 32, padB = 34;
+        const H = padT + rows.length * rowH + padB;
+        const plotW = W - padL - padR;
+        const minX = is25 ? 58 : 28;
+        const maxX = is25 ? 112 : 100;
+        const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+
+        let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Party vote retention chart">`;
+        const ticks = is25 ? [60, 70, 80, 90, 100, 110] : [30, 40, 50, 60, 70, 80, 90, 100];
+        for (const t of ticks) {
+          const x = xScale(t);
+          svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${t === 100 ? '#555' : '#e6e3db'}" stroke-dasharray="${t === 100 ? '4 3' : ''}" stroke-width="${t === 100 ? 1.5 : 1}" />`;
+          svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${t}%</text>`;
+        }
+
+        // Legend
+        svg += `<circle cx="${padL + 8}" cy="12" r="5" fill="#b8322a" /><text x="${padL + 18}" y="16" font-size="11.2" font-weight="600" fill="#b8322a">${is25 ? 'Murphy ÷ Ciattarelli (State: 73.3%)' : 'Murphy ÷ Trump (State: 52.8%)'}</text>`;
+        svg += `<circle cx="${padL + 300}" cy="12" r="5.5" fill="#1d5fa7" /><text x="${padL + 310}" y="16" font-size="11.2" font-weight="700" fill="#1d5fa7">${is25 ? 'Booker ÷ Sherrill (State: 98.8%)' : 'Booker ÷ Harris (State: 84.4%)'}</text>`;
+
+        rows.forEach((d, i) => {
+          const y = padT + i * rowH;
+          const cy = y + rowH / 2;
+          const xR = xScale(d[rKey]);
+          const xD = xScale(d[dKey]);
+          const hl = is25 && d.beat_sherrill;
+          svg += `<g class="ret-row" data-county="${d.county}" style="cursor:pointer;">`;
+          svg += `<rect x="0" y="${y}" width="${W}" height="${rowH}" fill="${hl ? '#fef9e7' : 'transparent'}" rx="4" />`;
+          svg += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" font-size="12" font-weight="${hl ? '700' : '500'}" fill="${hl ? '#78350f' : '#1a1c1e'}">${d.county}</text>`;
+          svg += `<line x1="${xR}" y1="${cy}" x2="${xD}" y2="${cy}" stroke="#94a3b8" stroke-width="2.4" />`;
+          svg += `<circle cx="${xR}" cy="${cy}" r="4.8" fill="#b8322a" />`;
+          svg += `<circle cx="${xD}" cy="${cy}" r="5.4" fill="#1d5fa7" />`;
+          svg += `<text x="${xD + 9}" y="${cy + 4}" font-size="10.8" font-weight="600" font-family="JetBrains Mono, monospace" fill="#334155">${d[rKey].toFixed(0)}% / ${d[dKey].toFixed(1)}%</text>`;
+          svg += `</g>`;
+        });
+
+        svg += `</svg>`;
+        wrap.innerHTML = svg;
+        const byName = Object.fromEntries(rows.map((r) => [r.county, r]));
+        wrap.querySelectorAll('.ret-row').forEach((g) => {
+          const d = byName[g.dataset.county];
+          g.addEventListener('mouseenter', (e) => {
+            showTip(e, `
+              <div class="tip-title">${d.county} County (${d.arch_label})</div>
+              <div>Booker ÷ Sherrill (25→26): <span class="mono">${d.ret_d25.toFixed(1)}%</span> (${fmtSignedInt(d.dD25)} votes)</div>
+              <div>Murphy ÷ Ciattarelli (25→26): <span class="mono">${d.ret_r25.toFixed(1)}%</span> (${fmtSignedInt(d.dR25)} votes)</div>
+              <div>Total Senate Votes (25→26): <span class="mono">${d.ret_t25.toFixed(1)}%</span> (${fmtSignedInt(d.dT25)})</div>
+              <div>2024→2026 Retention: <span class="mono">${d.ret_d24.toFixed(1)}% D</span> / <span class="mono">${d.ret_r24.toFixed(1)}% R</span></div>
+            `);
+          });
+          g.addEventListener('mousemove', moveTip);
+          g.addEventListener('mouseleave', hideTip);
+        });
+      } else {
+        // Scatter: Total vote retention (x) vs 25->26 Swing (y)
+        title.textContent = 'Did Turnout Drop-Off Drive the 2025 → 2026 Swing?';
+        sub.textContent = 'Total vote retention (2026 ÷ 2025) vs. 2025→2026 margin swing. Stronger drop-off correlates with bigger Democratic gains (r = −0.74; ex-Ocean r = −0.36).';
+        const W = 900, H = 420, padL = 68, padR = 36, padT = 30, padB = 52;
+        const plotW = W - padL - padR, plotH = H - padT - padB;
+        const minX = 76, maxX = 99, minY = 7, maxY = 28;
+        const xS = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+        const yS = (v) => padT + ((maxY - v) / (maxY - minY)) * plotH;
+
+        let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Turnout drop-off vs swing scatter">`;
+        for (const tx of [80, 85, 90, 95]) {
+          const x = xS(tx);
+          svg += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#e6e3db" />`;
+          svg += `<text x="${x}" y="${H - padB + 18}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${tx}%</text>`;
+        }
+        for (const ty of [10, 15, 20, 25]) {
+          const y = yS(ty);
+          svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e6e3db" />`;
+          svg += `<text x="${padL - 10}" y="${y + 4}" text-anchor="end" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">+${ty}</text>`;
+        }
+        svg += `<text x="${padL + plotW / 2}" y="${H - 10}" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Total Senate Votes Retained (2026 ÷ 2025 %) — lower = bigger turnout drop</text>`;
+        svg += `<text x="18" y="${padT + plotH / 2}" text-anchor="middle" font-size="12" font-weight="600" fill="#475569" transform="rotate(-90 18 ${padT + plotH / 2})">2025 → 2026 Margin Swing (pts D)</text>`;
+
+        // Regression line (all 21)
+        const c = data.meta.correlations.turnout_ret_vs_swing_25_26;
+        const x1 = 77.5, x2 = 97.5;
+        svg += `<line x1="${xS(x1)}" y1="${yS(c.slope * x1 + c.intercept)}" x2="${xS(x2)}" y2="${yS(c.slope * x2 + c.intercept)}" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" opacity="0.7" />`;
+        svg += `<text x="${xS(83)}" y="${yS(23.8)}" font-size="11.5" font-weight="700" fill="#b45309" font-family="JetBrains Mono, monospace">r = −0.74 (ex-Ocean: r = −0.36)</text>`;
+
+        counties.forEach((d) => {
+          const cx = xS(d.ret_t25), cy = yS(d.sw25_26);
+          svg += `<g class="sc-dot" data-county="${d.county}" style="cursor:pointer;">`;
+          svg += `<circle cx="${cx}" cy="${cy}" r="${d.county === 'Ocean' || d.county === 'Monmouth' ? 7.5 : 6}" fill="${d.arch_color}" stroke="#fff" stroke-width="1.5" opacity="0.9" />`;
+          const showLbl = ['Ocean', 'Monmouth', 'Warren', 'Gloucester', 'Bergen', 'Essex', 'Hudson', 'Union', 'Somerset', 'Sussex', 'Cape May'].includes(d.county);
+          if (showLbl) {
+            const dx = d.county === 'Union' || d.county === 'Somerset' || d.county === 'Cape May' ? -8 : 8;
+            const dy = d.county === 'Cape May' ? -6 : (d.county === 'Essex' ? 12 : 4);
+            const anch = dx < 0 ? 'end' : 'start';
+            svg += `<text x="${cx + dx}" y="${cy + dy}" text-anchor="${anch}" font-size="11" font-weight="600" fill="#1e293b">${d.county}</text>`;
+          }
+          svg += `</g>`;
+        });
+        svg += `</svg>`;
+        wrap.innerHTML = svg;
+
+        const byName = Object.fromEntries(counties.map((r) => [r.county, r]));
+        wrap.querySelectorAll('.sc-dot').forEach((g) => {
+          const d = byName[g.dataset.county];
+          g.addEventListener('mouseenter', (e) => {
+            showTip(e, `
+              <div class="tip-title">${d.county} County (${d.arch_label})</div>
+              <div>Total Vote Retention (25→26): <span class="mono">${d.ret_t25.toFixed(1)}%</span></div>
+              <div>2025 → 2026 Margin Swing: <span class="mono">${fmtPts(d.sw25_26)} pts</span></div>
+              <div>Booker / Murphy Retention: <span class="mono">${d.ret_d25.toFixed(1)}% D</span> / <span class="mono">${d.ret_r25.toFixed(1)}% R</span></div>
+            `);
+          });
+          g.addEventListener('mousemove', moveTip);
+          g.addEventListener('mouseleave', hideTip);
+        });
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 2. 21-County Interactive Leaflet Map + Inspector
+    // ---------------------------------------------------------
+    function initCountyMap(njGeo, counties) {
+      const byFips = Object.fromEntries(counties.map((c) => [c.fips, c]));
+      const byName = Object.fromEntries(counties.map((c) => [c.county, c]));
+      const map = L.map('nj-map', { center: [40.14, -74.55], zoom: 8, scrollWheelZoom: false });
+
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &middot; Boundaries: NJGIN',
+        maxZoom: 13,
+      }).addTo(map);
+
+      let activeLayer = 'vbm_pct';
+      let pinnedCounty = 'Hunterdon';
+      const layersByName = {};
+
+      const palettes = {
+        vbm_pct: {
+          title: '2026 Vote-by-Mail Share of Ballots Cast (%)',
+          stops: [11, 16, 20, 25, 32, 39],
+          colors: ['#eff6ff', '#bfdbfe', '#60a5fa', '#2563eb', '#1d4ed8', '#1e3a8a'],
+          ticks: ['12%', '18%', '24%', '30%', '40%+'],
+        },
+        early_pct: {
+          title: '2026 Early In-Person Voting Share (%)',
+          stops: [9, 15, 19, 22, 24.5, 26],
+          colors: ['#fffbeb', '#fde68a', '#fbbf24', '#d97706', '#b45309', '#78350f'],
+          ticks: ['9%', '15%', '20%', '24%', '27%'],
+        },
+        eday_pct: {
+          title: '2026 Election Day Share (%)',
+          stops: [46, 51, 55, 59, 62, 65],
+          colors: ['#f1f5f9', '#cbd5e1', '#94a3b8', '#64748b', '#475569', '#1e293b'],
+          ticks: ['46%', '52%', '58%', '62%', '66%'],
+        },
+        t26: {
+          title: '2026 General Election Turnout (% of SVRS Registered)',
+          stops: [35, 41, 45, 49, 53, 57],
+          colors: ['#ecfdf5', '#a7f3d0', '#34d399', '#059669', '#047857', '#064e3b'],
+          ticks: ['35%', '42%', '48%', '54%', '59%'],
+        },
+        vote_minus_reg_26: {
+          title: '2026 Vote Margin Minus Party Registration Edge (pts Dem)',
+          stops: [1, 8, 12, 16, 19, 22],
+          colors: ['#f5f3ff', '#ddd6fe', '#a78bfa', '#7c3aed', '#5b21b6', '#3b0764'],
+          ticks: ['+1', '+8', '+14', '+19', '+24 pts'],
+        },
+      };
+
+      function updateLegend(key) {
+        const p = palettes[key];
+        const grad = p.colors.map((c, i) => `${c} ${Math.round((i / (p.colors.length - 1)) * 100)}%`).join(', ');
+        document.getElementById('nj-map-legend').innerHTML = `
+          <div class="legend-title">${p.title}</div>
+          <div class="legend-bar" style="background: linear-gradient(90deg, ${grad});"></div>
+          <div class="legend-ticks">${p.ticks.map((t) => `<span>${t}</span>`).join('')}</div>
+        `;
+      }
+
+      function renderInspector(name) {
+        const d = byName[name];
+        if (!d) return;
+        const badge = document.getElementById('ci-badge');
+        badge.style.background = d.arch_color;
+        badge.textContent = d.arch_label;
+        document.getElementById('ci-name').textContent = `${d.county} County`;
+        document.getElementById('ci-meta').textContent = `2026 Turnout: ${d.t26.toFixed(1)}% (${d.bc26.toLocaleString()} ballots)`;
+
+        document.getElementById('ci-rows').innerHTML = `
+          <div class="stat-row"><span><strong>2026 Vote Methods</strong></span><span class="val">${d.eday_pct}% ED / ${d.early_pct}% EV / ${d.vbm_pct}% VBM</span></div>
+          <div class="stat-row"><span>VBM Return Rate (Recv ÷ Issued)</span><span class="val">${d.vbm_ret !== null ? d.vbm_ret.toFixed(1) + '%' : 'N/A (Clarity XML)'}</span></div>
+          <div class="stat-row"><span>Turnout Arc (21 &rarr; 24 &rarr; 25 &rarr; 26)</span><span class="val">${d.t21}% &rarr; ${d.t24}% &rarr; ${d.t25}% &rarr; ${d.t26}%</span></div>
+          <div class="stat-row"><span>25&rarr;26 Retention (D / R)</span><span class="val"><span style="color:var(--dem)">${d.ret_d25}%</span> / <span style="color:var(--rep)">${d.ret_r25}%</span></span></div>
+          <div class="stat-row"><span>25&rarr;26 Raw Vote Shift</span><span class="val">${fmtSignedInt(d.dD25)} D / ${fmtSignedInt(d.dR25)} R</span></div>
+          <div class="stat-row"><span>2026 Party Rolls (D / R / UNA)</span><span class="val">${d.reg26_dem_pct}% / ${d.reg26_rep_pct}% / ${d.reg26_una_pct}%</span></div>
+          <div class="stat-row"><span>2026 Reg Edge vs. Vote Margin</span><span class="val">${fmtMargin(d.reg26_m)} vs. <span style="color:${marginColor(d.sen26)}">${fmtMargin(d.sen26)}</span></span></div>
+          <div class="stat-row"><span><strong>Vote &minus; Registration Gap</strong></span><span class="val" style="color:var(--split)">${fmtPts(d.vote_minus_reg_26)} pts</span></div>
+        `;
+
+        document.getElementById('ci-note').innerHTML =
+          `From 2021 to 2026, ${d.county}’s party rolls shifted <strong>${fmtPts(d.reg_shift_21_26)} pts</strong> while its election margin moved <strong>${fmtPts(d.vote_shift_21_26)} pts</strong> toward Democrats.`;
+      }
+
+      function styleFeature(feat) {
+        const d = byFips[feat.properties.fips];
+        const pal = palettes[activeLayer];
+        const isPinned = d && d.county === pinnedCounty;
+        return {
+          fillColor: d ? colorScaleSeq(d[activeLayer], pal.stops, pal.colors) : '#ddd',
+          weight: isPinned ? 3 : 1.1,
+          color: isPinned ? '#111315' : '#ffffff',
+          fillOpacity: isPinned ? 0.94 : 0.84,
+        };
+      }
+
+      const geoLayer = L.geoJSON(njGeo, {
+        style: styleFeature,
+        onEachFeature: (feat, layer) => {
+          const d = byFips[feat.properties.fips];
+          if (!d) return;
+          layersByName[d.county] = layer;
+          layer.bindTooltip(`${d.county}: ${d.vbm_pct}% VBM · ${d.early_pct}% Early · ${d.eday_pct}% E-Day`, { sticky: true });
+          layer.on('mouseover', () => { layer.setStyle({ weight: 2.8, color: '#111', fillOpacity: 0.95 }); layer.bringToFront(); });
+          layer.on('mouseout', () => { geoLayer.resetStyle(layer); if (layersByName[pinnedCounty]) layersByName[pinnedCounty].bringToFront(); });
+          layer.on('click', () => selectCounty(d.county));
+        },
+      }).addTo(map);
+      map.fitBounds(geoLayer.getBounds(), { padding: [14, 14] });
+
+      function selectCounty(nm) {
+        pinnedCounty = nm;
+        geoLayer.setStyle(styleFeature);
+        if (layersByName[nm]) layersByName[nm].bringToFront();
+        renderInspector(nm);
+        document.querySelectorAll('#county-quick-jumps .jump-pill').forEach((b) => b.classList.toggle('active', b.dataset.county === nm));
+      }
+
+      document.querySelectorAll('#county-map-layers .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#county-map-layers .btn').forEach((b) => b.classList.remove('active', 'btn-amber'));
+          btn.classList.add('active', 'btn-amber');
+          activeLayer = btn.dataset.layer;
+          geoLayer.setStyle(styleFeature);
+          updateLegend(activeLayer);
+          if (layersByName[pinnedCounty]) layersByName[pinnedCounty].bringToFront();
+        });
+      });
+
+      document.querySelectorAll('#county-quick-jumps .jump-pill').forEach((btn) => {
+        btn.addEventListener('click', () => selectCounty(btn.dataset.county));
+      });
+
+      updateLegend('vbm_pct');
+      selectCounty('Hunterdon');
+    }
+
+    // ---------------------------------------------------------
+    // 2b. 21-County Stacked Method Bar Chart
+    // ---------------------------------------------------------
+    function renderMethodStack(counties, sortKey) {
+      const wrap = document.getElementById('method-stack-wrap');
+      const rows = [...counties].sort((a, b) => b[sortKey] - a[sortKey]);
+      const W = 940, rowH = 26, padL = 120, padR = 40, padT = 30, padB = 18;
+      const H = padT + rows.length * rowH + padB;
+      const plotW = W - padL - padR;
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="21 county vote method breakdown">`;
+      // Legend
+      svg += `<rect x="${padL}" y="6" width="12" height="12" rx="2" fill="#1d5fa7" /><text x="${padL + 17}" y="16" font-size="11.2" font-weight="600" fill="#1d5fa7">Vote-by-Mail (21.2% NJ)</text>`;
+      svg += `<rect x="${padL + 185}" y="6" width="12" height="12" rx="2" fill="#d97706" /><text x="${padL + 202}" y="16" font-size="11.2" font-weight="600" fill="#b45309">Early In-Person (21.0%)</text>`;
+      svg += `<rect x="${padL + 375}" y="6" width="12" height="12" rx="2" fill="#64748b" /><text x="${padL + 392}" y="16" font-size="11.2" font-weight="600" fill="#475569">Election Day (56.1%)</text>`;
+      svg += `<rect x="${padL + 545}" y="6" width="12" height="12" rx="2" fill="#cbd5e1" /><text x="${padL + 562}" y="16" font-size="11.2" font-weight="600" fill="#64748b">Provisional (1.7%)</text>`;
+
+      rows.forEach((d, i) => {
+        const y = padT + i * rowH;
+        const wVbm = (d.vbm_pct / 100) * plotW;
+        const wEarly = (d.early_pct / 100) * plotW;
+        const wEday = (d.eday_pct / 100) * plotW;
+        const wProv = Math.max(0, plotW - wVbm - wEarly - wEday);
+
+        svg += `<g class="stk-row" data-county="${d.county}" style="cursor:pointer;">`;
+        svg += `<text x="${padL - 10}" y="${y + 17}" text-anchor="end" font-size="11.8" font-weight="600" fill="#1e293b">${d.county}</text>`;
+        svg += `<rect x="${padL}" y="${y + 3}" width="${wVbm}" height="${rowH - 6}" fill="#1d5fa7" />`;
+        svg += `<rect x="${padL + wVbm}" y="${y + 3}" width="${wEarly}" height="${rowH - 6}" fill="#d97706" />`;
+        svg += `<rect x="${padL + wVbm + wEarly}" y="${y + 3}" width="${wEday}" height="${rowH - 6}" fill="#64748b" />`;
+        svg += `<rect x="${padL + wVbm + wEarly + wEday}" y="${y + 3}" width="${wProv}" height="${rowH - 6}" fill="#cbd5e1" />`;
+        if (d.vbm_pct >= 11) svg += `<text x="${padL + wVbm / 2}" y="${y + 16.5}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" font-family="JetBrains Mono, monospace">${d.vbm_pct.toFixed(0)}%</text>`;
+        if (d.early_pct >= 10) svg += `<text x="${padL + wVbm + wEarly / 2}" y="${y + 16.5}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" font-family="JetBrains Mono, monospace">${d.early_pct.toFixed(0)}%</text>`;
+        svg += `<text x="${padL + wVbm + wEarly + wEday / 2}" y="${y + 16.5}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" font-family="JetBrains Mono, monospace">${d.eday_pct.toFixed(0)}%</text>`;
+        svg += `</g>`;
+      });
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+      const byName = Object.fromEntries(rows.map((r) => [r.county, r]));
+      wrap.querySelectorAll('.stk-row').forEach((g) => {
+        const d = byName[g.dataset.county];
+        g.addEventListener('mouseenter', (e) => {
+          showTip(e, `
+            <div class="tip-title">${d.county} County (2026 Ballot Methods)</div>
+            <div>Vote-by-Mail: <span class="mono">${d.vbm_pct.toFixed(1)}%</span> (${d.vbm_n.toLocaleString()})</div>
+            <div>Early In-Person: <span class="mono">${d.early_pct.toFixed(1)}%</span> (${d.early_n.toLocaleString()})</div>
+            <div>Election Day: <span class="mono">${d.eday_pct.toFixed(1)}%</span> (${d.eday_n.toLocaleString()})</div>
+            <div>Provisional: <span class="mono">${d.prov_pct.toFixed(1)}%</span> (${d.prov_n.toLocaleString()})</div>
+            <div>VBM Return Rate: <span class="mono">${d.vbm_ret !== null ? d.vbm_ret.toFixed(1) + '%' : 'N/A'}</span></div>
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 3. 10-County Vote-Method Margin Chasm Chart
+    // ---------------------------------------------------------
+    function renderMethodChasm(rows) {
+      const wrap = document.getElementById('method-chasm-wrap');
+      const W = 940, rowH = 38, padL = 128, padR = 110, padT = 36, padB = 34;
+      const H = padT + rows.length * rowH + padB;
+      const plotW = W - padL - padR;
+      const minX = -32, maxX = 82;
+      const xScale = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+
+      let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="10-county Senate margins by vote method">`;
+      for (const t of [-20, 0, 20, 40, 60, 80]) {
+        const x = xScale(t);
+        svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${t === 0 ? '#555' : '#e6e3db'}" stroke-width="${t === 0 ? 1.5 : 1}" />`;
+        const lbl = t === 0 ? 'Even' : (t > 0 ? 'D+' + t : 'R+' + Math.abs(t));
+        svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${lbl}</text>`;
+      }
+
+      // Legend
+      svg += `<circle cx="${padL + 8}" cy="13" r="5.5" fill="#64748b" /><text x="${padL + 18}" y="17" font-size="11.2" font-weight="600" fill="#475569">Election Day (red if R)</text>`;
+      svg += `<rect x="${padL + 195}" y="8.5" width="9" height="9" fill="#d97706" transform="rotate(45 ${padL + 199.5} 13)" /><text x="${padL + 210}" y="17" font-size="11.2" font-weight="600" fill="#b45309">Early In-Person</text>`;
+      svg += `<circle cx="${padL + 345}" cy="13" r="5.8" fill="#1d5fa7" /><text x="${padL + 356}" y="17" font-size="11.2" font-weight="700" fill="#1d5fa7">Vote-by-Mail</text>`;
+
+      rows.forEach((d, i) => {
+        const y = padT + i * rowH;
+        const cy = y + rowH / 2;
+        const xEd = xScale(d.eday), xEv = xScale(d.early), xVb = xScale(d.vbm);
+        const hl = d.county === 'Hunterdon' || d.county === 'Cape May' || d.county === 'Ocean';
+
+        svg += `<g class="ch-row" data-county="${d.county}" style="cursor:pointer;">`;
+        svg += `<rect x="0" y="${y + 2}" width="${W}" height="${rowH - 4}" fill="${hl ? '#fef9e7' : 'transparent'}" rx="5" />`;
+        svg += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" font-size="12.5" font-weight="${hl ? '700' : '600'}" fill="#1a1c1e">${d.county}</text>`;
+        svg += `<line x1="${xEd}" y1="${cy}" x2="${xVb}" y2="${cy}" stroke="#94a3b8" stroke-width="3" />`;
+        svg += `<circle cx="${xEd}" cy="${cy}" r="5.5" fill="${d.eday < 0 ? '#b8322a' : '#64748b'}" />`;
+        svg += `<rect x="${xEv - 4.8}" y="${cy - 4.8}" width="9.6" height="9.6" fill="#d97706" transform="rotate(45 ${xEv} ${cy})" />`;
+        svg += `<circle cx="${xVb}" cy="${cy}" r="6" fill="#1d5fa7" />`;
+        svg += `<text x="${xVb + 10}" y="${cy + 4}" font-size="11.2" font-weight="700" font-family="JetBrains Mono, monospace" fill="#0f766e">+${d.vbm_minus_eday.toFixed(1)} pts</text>`;
+        svg += `</g>`;
+      });
+
+      svg += `</svg>`;
+      wrap.innerHTML = svg;
+      const byName = Object.fromEntries(rows.map((r) => [r.county, r]));
+      wrap.querySelectorAll('.ch-row').forEach((g) => {
+        const d = byName[g.dataset.county];
+        g.addEventListener('mouseenter', (e) => {
+          showTip(e, `
+            <div class="tip-title">${d.county} County (Overall: ${fmtMargin(d.overall)})</div>
+            <div>Election Day (${d.eday_pct}%): <span class="mono">${fmtMargin(d.eday)}</span> (${d.eday_d.toLocaleString()}–${d.eday_r.toLocaleString()})</div>
+            <div>Early Voting (${d.early_pct}%): <span class="mono">${fmtMargin(d.early)}</span> (${d.early_d.toLocaleString()}–${d.early_r.toLocaleString()})</div>
+            <div>Vote-by-Mail (${d.vbm_pct}%): <span class="mono">${fmtMargin(d.vbm)}</span> (${d.vbm_d.toLocaleString()}–${d.vbm_r.toLocaleString()})</div>
+            <div><strong>Mail-In &minus; Election Day Chasm: <span class="mono">+${d.vbm_minus_eday.toFixed(1)} pts</span></strong></div>
+          `);
+        });
+        g.addEventListener('mousemove', moveTip);
+        g.addEventListener('mouseleave', hideTip);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // 4. Registration Paradox Chart (3 Modes)
+    // ---------------------------------------------------------
+    function renderRegChart(data, mode) {
+      const wrap = document.getElementById('reg-chart-wrap');
+      const title = document.getElementById('reg-chart-title');
+      const sub = document.getElementById('reg-chart-sub');
+
+      if (mode === 'timeline') {
+        title.textContent = 'Statewide Party Registration Edge vs. Actual Election Margin (2021–2026)';
+        sub.textContent = 'Two lines moving in opposite directions: NJ’s Democratic voter-roll edge shrank by 3.1 pts while Democratic election margins surged by 24.7 pts.';
+        const tl = data.reg_timeline;
+        const W = 900, H = 360, padL = 70, padR = 70, padT = 34, padB = 48;
+        const plotW = W - padL - padR, plotH = H - padT - padB;
+        const minY = 0, maxY = 32;
+        const xS = (i) => padL + (i / (tl.length - 1)) * plotW;
+        const yS = (v) => padT + ((maxY - v) / (maxY - minY)) * plotH;
+
+        let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Statewide registration vs vote margin">`;
+        for (const ty of [0, 5, 10, 15, 20, 25, 30]) {
+          const y = yS(ty);
+          svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e6e3db" />`;
+          svg += `<text x="${padL - 10}" y="${y + 4}" text-anchor="end" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">D+${ty}</text>`;
+        }
+
+        const regPts = tl.map((d, i) => `${xS(i)},${yS(d.reg_margin)}`).join(' ');
+        const votePts = tl.map((d, i) => `${xS(i)},${yS(d.vote_margin)}`).join(' ');
+
+        svg += `<polyline points="${regPts}" fill="none" stroke="#b45309" stroke-width="3.2" stroke-dasharray="7 4" />`;
+        svg += `<polyline points="${votePts}" fill="none" stroke="#1d5fa7" stroke-width="3.8" />`;
+
+        tl.forEach((d, i) => {
+          const x = xS(i), yr = yS(d.reg_margin), yv = yS(d.vote_margin);
+          svg += `<text x="${x}" y="${H - 16}" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">${d.label}</text>`;
+          svg += `<circle cx="${x}" cy="${yr}" r="6" fill="#b45309" stroke="#fff" stroke-width="2" />`;
+          svg += `<circle cx="${x}" cy="${yv}" r="6.5" fill="#1d5fa7" stroke="#fff" stroke-width="2" />`;
+          const vxOff = d.year === 2025 ? -18 : 0;
+          svg += `<text x="${x}" y="${yr + (d.year >= 2025 ? 20 : -12)}" text-anchor="middle" font-size="11.2" font-weight="700" font-family="JetBrains Mono, monospace" fill="#b45309">Reg D+${d.reg_margin.toFixed(1)}</text>`;
+          svg += `<text x="${x + vxOff}" y="${yv + (d.year >= 2025 ? -13 : 20)}" text-anchor="middle" font-size="11.5" font-weight="700" font-family="JetBrains Mono, monospace" fill="#1d5fa7">Vote D+${d.vote_margin.toFixed(1)}</text>`;
+        });
+
+        svg += `</svg>`;
+        wrap.innerHTML = svg;
+      } else if (mode === 'county26') {
+        title.textContent = '2026 Party Registration Edge vs. 2026 Senate Margin (All 21 Counties)';
+        sub.textContent = 'Every single county voted left of its party registration—including Hunterdon, Monmouth, and Morris, which have Republican registration edges yet voted blue.';
+        const rows = [...data.counties].sort((a, b) => b.vote_minus_reg_26 - a.vote_minus_reg_26);
+        const W = 940, rowH = 28, padL = 128, padR = 96, padT = 32, padB = 34;
+        const H = padT + rows.length * rowH + padB;
+        const plotW = W - padL - padR;
+        const minX = -26, maxX = 68;
+        const xS = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+
+        let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="2026 registration vs vote by county">`;
+        for (const t of [-20, 0, 20, 40, 60]) {
+          const x = xS(t);
+          svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB}" stroke="${t === 0 ? '#555' : '#e6e3db'}" stroke-width="${t === 0 ? 1.5 : 1}" />`;
+          svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${t === 0 ? 'Even' : (t > 0 ? 'D+' + t : 'R+' + Math.abs(t))}</text>`;
+        }
+        svg += `<circle cx="${padL + 8}" cy="12" r="5" fill="#b45309" /><text x="${padL + 18}" y="16" font-size="11.2" font-weight="600" fill="#b45309">Nov. 2026 Registration Edge (D − R)</text>`;
+        svg += `<circle cx="${padL + 285}" cy="12" r="5.5" fill="#1d5fa7" /><text x="${padL + 295}" y="16" font-size="11.2" font-weight="700" fill="#1d5fa7">2026 U.S. Senate Vote Margin</text>`;
+
+        rows.forEach((d, i) => {
+          const y = padT + i * rowH, cy = y + rowH / 2;
+          const xReg = xS(d.reg26_m), xVt = xS(d.sen26);
+          const flipReg = d.reg26_m < 0 && d.sen26 > 0;
+          svg += `<g class="rg-row" data-county="${d.county}" style="cursor:pointer;">`;
+          svg += `<rect x="0" y="${y}" width="${W}" height="${rowH}" fill="${flipReg ? '#fef9e7' : 'transparent'}" rx="4" />`;
+          svg += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" font-size="12" font-weight="${flipReg ? '700' : '500'}" fill="${flipReg ? '#78350f' : '#1a1c1e'}">${d.county}${flipReg ? ' *' : ''}</text>`;
+          svg += `<line x1="${xReg}" y1="${cy}" x2="${xVt}" y2="${cy}" stroke="#a78bfa" stroke-width="2.5" />`;
+          svg += `<circle cx="${xReg}" cy="${cy}" r="4.8" fill="#b45309" />`;
+          svg += `<circle cx="${xVt}" cy="${cy}" r="5.5" fill="${d.sen26 >= 0 ? '#1d5fa7' : '#b8322a'}" />`;
+          svg += `<text x="${xVt + 9}" y="${cy + 4}" font-size="10.8" font-weight="700" font-family="JetBrains Mono, monospace" fill="#5b2c91">${fmtPts(d.vote_minus_reg_26)}</text>`;
+          svg += `</g>`;
+        });
+        svg += `</svg>`;
+        wrap.innerHTML = svg;
+
+        const byName = Object.fromEntries(rows.map((r) => [r.county, r]));
+        wrap.querySelectorAll('.rg-row').forEach((g) => {
+          const d = byName[g.dataset.county];
+          g.addEventListener('mouseenter', (e) => {
+            showTip(e, `
+              <div class="tip-title">${d.county} County</div>
+              <div>2026 Party Rolls: <span class="mono">${d.reg26_dem_pct}% D / ${d.reg26_rep_pct}% R / ${d.reg26_una_pct}% UNA</span></div>
+              <div>2026 Registration Edge: <span class="mono">${fmtMargin(d.reg26_m)}</span></div>
+              <div>2026 Senate Margin: <span class="mono">${fmtMargin(d.sen26)}</span></div>
+              <div><strong>Vote &minus; Reg Gap: <span class="mono">${fmtPts(d.vote_minus_reg_26)} pts</span></strong></div>
+            `);
+          });
+          g.addEventListener('mousemove', moveTip);
+          g.addEventListener('mouseleave', hideTip);
+        });
+      } else {
+        // 5-year shift scatter
+        title.textContent = 'Did Republican Registration Gains (2021 → 2026) Translate Into Votes?';
+        sub.textContent = 'Horizontal axis: 5-year party registration shift (18 of 21 counties shifted R). Vertical axis: 5-year election swing (all 21 shifted +12 to +29 pts D). Correlation: r = +0.07.';
+        const counties = data.counties;
+        const W = 900, H = 410, padL = 68, padR = 36, padT = 30, padB = 52;
+        const plotW = W - padL - padR, plotH = H - padT - padB;
+        const minX = -7, maxX = 2.5, minY = 9, maxY = 32;
+        const xS = (v) => padL + ((v - minX) / (maxX - minX)) * plotW;
+        const yS = (v) => padT + ((maxY - v) / (maxY - minY)) * plotH;
+
+        let svg = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Registration shift vs vote shift scatter">`;
+        for (const tx of [-6, -4, -2, 0, 2]) {
+          const x = xS(tx);
+          svg += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="${tx === 0 ? '#555' : '#e6e3db'}" stroke-width="${tx === 0 ? 1.5 : 1}" />`;
+          svg += `<text x="${x}" y="${H - padB + 18}" text-anchor="middle" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">${tx === 0 ? '0' : (tx > 0 ? '+' + tx : '−' + Math.abs(tx))}</text>`;
+        }
+        for (const ty of [10, 15, 20, 25, 30]) {
+          const y = yS(ty);
+          svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e6e3db" />`;
+          svg += `<text x="${padL - 10}" y="${y + 4}" text-anchor="end" font-size="11" fill="#6b7178" font-family="JetBrains Mono, monospace">+${ty}</text>`;
+        }
+        svg += `<text x="${padL + plotW / 2}" y="${H - 10}" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">2021 → 2026 Party Registration Shift (pts; left = shifted Republican)</text>`;
+        svg += `<text x="18" y="${padT + plotH / 2}" text-anchor="middle" font-size="12" font-weight="600" fill="#475569" transform="rotate(-90 18 ${padT + plotH / 2})">2021 Gov → 2026 Sen Vote Swing (pts D)</text>`;
+        svg += `<text x="${xS(-5.8)}" y="${yS(30.4)}" font-size="11.5" font-weight="700" fill="#b45309" font-family="JetBrains Mono, monospace">r = +0.07 (R² = 0.005 — no relationship)</text>`;
+
+        counties.forEach((d) => {
+          const cx = xS(d.reg_shift_21_26), cy = yS(d.vote_shift_21_26);
+          svg += `<g class="rs-dot" data-county="${d.county}" style="cursor:pointer;">`;
+          svg += `<circle cx="${cx}" cy="${cy}" r="6.5" fill="${d.arch_color}" stroke="#fff" stroke-width="1.5" opacity="0.92" />`;
+          const showLbl = ['Salem', 'Gloucester', 'Ocean', 'Hudson', 'Sussex', 'Warren', 'Somerset', 'Hunterdon', 'Morris', 'Essex', 'Monmouth', 'Cumberland'].includes(d.county);
+          if (showLbl) {
+            const leftSet = new Set(['Somerset', 'Morris', 'Warren', 'Ocean']);
+            const dx = leftSet.has(d.county) ? -8 : 8;
+            const dy = d.county === 'Ocean' ? -7 : (d.county === 'Cumberland' ? 12 : 4);
+            svg += `<text x="${cx + dx}" y="${cy + dy}" text-anchor="${dx < 0 ? 'end' : 'start'}" font-size="11" font-weight="600" fill="#1e293b">${d.county}</text>`;
+          }
+          svg += `</g>`;
+        });
+        svg += `</svg>`;
+        wrap.innerHTML = svg;
+
+        const byName = Object.fromEntries(counties.map((r) => [r.county, r]));
+        wrap.querySelectorAll('.rs-dot').forEach((g) => {
+          const d = byName[g.dataset.county];
+          g.addEventListener('mouseenter', (e) => {
+            showTip(e, `
+              <div class="tip-title">${d.county} County</div>
+              <div>2021→2026 Registration Shift: <span class="mono">${fmtPts(d.reg_shift_21_26)} pts</span></div>
+              <div>2021→2026 Vote Margin Shift: <span class="mono">${fmtPts(d.vote_shift_21_26)} pts</span></div>
+              <div>2026 Reg Edge vs. Vote: <span class="mono">${fmtMargin(d.reg26_m)}</span> vs. <span class="mono">${fmtMargin(d.sen26)}</span></div>
+            `);
+          });
+          g.addEventListener('mousemove', moveTip);
+          g.addEventListener('mouseleave', hideTip);
+        });
+      }
+    }
+
+    // ---------------------------------------------------------
+    // 5. 21-County Explorer Table
+    // ---------------------------------------------------------
+    function initCountyTable(counties) {
+      let query = '';
+      let filter = 'all';
+      let sort = { col: 'ret_r25', asc: true };
+      const wrap = document.getElementById('county-table-wrap');
+
+      const cols = [
+        ['county', 'County', ''],
+        ['t26', '26 Turnout', 'num'],
+        ['ret_d25', 'D Ret (25→26)', 'num'],
+        ['ret_r25', 'R Ret (25→26)', 'num'],
+        ['vbm_pct', 'Mail-In %', 'num'],
+        ['early_pct', 'Early %', 'num'],
+        ['eday_pct', 'E-Day %', 'num'],
+        ['reg26_m', '26 Reg Edge', 'num'],
+        ['sen26', '26 Sen Vote', 'num'],
+        ['vote_minus_reg_26', 'Vote − Reg', 'num'],
+      ];
+
+      function render() {
+        let rows = counties.filter((r) => {
+          if (filter === 'beat' && !r.beat_sherrill) return false;
+          if (filter === 'r_reg' && r.reg26_m >= 0) return false;
+          if (query && !r.county.toLowerCase().includes(query)) return false;
+          return true;
+        });
+
+        rows.sort((a, b) => {
+          const av = a[sort.col], bv = b[sort.col];
+          if (typeof av === 'string') return sort.asc ? av.localeCompare(bv) : bv.localeCompare(av);
+          return sort.asc ? av - bv : bv - av;
+        });
+
+        const thead = cols.map(([k, lbl, cls]) => {
+          const arrow = sort.col === k ? (sort.asc ? ' ▲' : ' ▼') : '';
+          return `<th class="${cls}" data-col="${k}">${lbl}${arrow}</th>`;
+        }).join('');
+
+        const tbody = rows.map((r) => `
+          <tr>
+            <td><strong>${r.county}</strong></td>
+            <td class="num">${r.t26.toFixed(1)}%</td>
+            <td class="num" style="color:var(--dem); font-weight:${r.beat_sherrill ? '700' : '500'};">${r.ret_d25.toFixed(1)}%</td>
+            <td class="num" style="color:var(--rep);">${r.ret_r25.toFixed(1)}%</td>
+            <td class="num">${r.vbm_pct.toFixed(1)}%</td>
+            <td class="num">${r.early_pct.toFixed(1)}%</td>
+            <td class="num">${r.eday_pct.toFixed(1)}%</td>
+            <td class="num" style="color:${marginColor(r.reg26_m)}">${fmtMargin(r.reg26_m)}</td>
+            <td class="num" style="color:${marginColor(r.sen26)}; font-weight:700;">${fmtMargin(r.sen26)}</td>
+            <td class="num" style="color:var(--split); font-weight:700;">${fmtPts(r.vote_minus_reg_26)}</td>
+          </tr>
+        `).join('');
+
+        wrap.innerHTML = `<table class="data-table"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table>`;
+        wrap.querySelectorAll('thead th').forEach((th) => {
+          th.addEventListener('click', () => {
+            const col = th.dataset.col;
+            if (sort.col === col) sort.asc = !sort.asc;
+            else sort = { col, asc: col === 'county' || col === 'ret_r25' };
+            render();
+          });
+        });
+      }
+
+      document.getElementById('county-search').addEventListener('input', (e) => {
+        query = e.target.value.trim().toLowerCase();
+        render();
+      });
+
+      document.querySelectorAll('#county-filter-group .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#county-filter-group .btn').forEach((b) => b.classList.remove('active', 'btn-amber'));
+          btn.classList.add('active', 'btn-amber');
+          filter = btn.dataset.filter;
+          render();
+        });
+      });
+
+      render();
+    }
+
+    // ---------------------------------------------------------
+    // Boot
+    // ---------------------------------------------------------
+    Promise.all([
+      fetch('./data/turnout_story_data.json').then((r) => r.json()),
+      fetch('./data/nj_counties.geojson').then((r) => r.json()),
+    ]).then(([storyData, njGeo]) => {
+      renderTurnoutTimeline(storyData.turnout_timeline);
+
+      renderRetentionChart(storyData, 'ret25');
+      document.querySelectorAll('#ret-chart-toggle .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#ret-chart-toggle .btn').forEach((b) => b.classList.remove('active', 'btn-amber'));
+          btn.classList.add('active', 'btn-amber');
+          renderRetentionChart(storyData, btn.dataset.mode);
+        });
+      });
+
+      initCountyMap(njGeo, storyData.counties);
+
+      renderMethodStack(storyData.counties, 'vbm_pct');
+      document.querySelectorAll('#stack-sort-controls .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#stack-sort-controls .btn').forEach((b) => b.classList.remove('active', 'btn-amber'));
+          btn.classList.add('active', 'btn-amber');
+          renderMethodStack(storyData.counties, btn.dataset.sort);
+        });
+      });
+
+      renderMethodChasm(storyData.method_margins_10);
+
+      renderRegChart(storyData, 'timeline');
+      document.querySelectorAll('#reg-chart-toggle .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#reg-chart-toggle .btn').forEach((b) => b.classList.remove('active', 'btn-amber'));
+          btn.classList.add('active', 'btn-amber');
+          renderRegChart(storyData, btn.dataset.mode);
+        });
+      });
+
+      initCountyTable(storyData.counties);
+    }).catch((err) => {
+      console.error('Failed to load Story 04 data:', err);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+source: https://www.nj.gov/state/elections/assets/pdf/election-results/2024/2024-official-general-results-president-bergen.pdf
+accessed: 2026-12-04
+status: certified (NJ Division of Elections)

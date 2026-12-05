@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Atlantic/127487/387292/json/details.json
+accessed: 2026-12-04
+status: unofficial/county-certified (Atlantic County Clarity ENR vote types)

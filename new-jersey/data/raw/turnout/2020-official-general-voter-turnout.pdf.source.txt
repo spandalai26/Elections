@@ -1,0 +1,3 @@
+source: https://www.nj.gov/state/elections/assets/pdf/election-results/2020/2020-official-general-voter-turnout.pdf
+accessed: 2026-12-04
+status: certified (NJ Division of Elections Official Turnout Report)

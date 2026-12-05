@@ -1,0 +1,3 @@
+source: https://results.enr.clarityelections.com/NJ/Mercer/127554/387146/json/sum.json
+accessed: 2026-12-04
+status: unofficial/county-certified (Mercer County Clarity ENR vote-type summary)

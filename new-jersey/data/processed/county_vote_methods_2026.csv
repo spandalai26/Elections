@@ -1,0 +1,22 @@
+county,fips,archetype_key,archetype_label,archetype_color,early_ballots,eday_ballots,vbm_ballots,prov_ballots,method_total,early_share_pct,eday_share_pct,vbm_share_pct,prov_share_pct,vbm_issued,vbm_received,vbm_return_rate_pct,source
+ATLANTIC,34001,south_swing,South Jersey swing / rural,#c27803,21477,57510,15269,1689,95945,22.38,59.94,15.91,1.76,22113,15341,69.38,2026-1118-atlantic-periodic-report.pdf
+BERGEN,34003,affluent_suburbs,Affluent educated suburbs,#5b2c91,60373,200273,59097,4023,323766,18.65,61.86,18.25,1.24,83613,59297,70.92,2026-1118-bergen-periodic-report.pdf
+BURLINGTON,34005,philly_suburbs,Philly suburbs,#2563eb,43967,82383,42463,2212,171025,25.71,48.17,24.83,1.29,56750,42828,75.47,2026-1118-burlington-periodic-report.pdf
+CAMDEN,34007,philly_suburbs,Philly suburbs,#2563eb,16135,85458,72083,4004,177680,9.08,48.10,40.57,2.25,98117,72619,74.01,2026-1118-camden-periodic-report.pdf
+CAPE MAY,34009,shore_exurban_r,Shore / exurban R,#b8322a,9678,24033,8400,335,42446,22.80,56.62,19.79,0.79,10498,8424,80.24,2026-1118-capemay-periodic-report.pdf
+CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,#0f766e,7244,21858,9971,607,39680,18.26,55.09,25.13,1.53,13519,10056,74.38,2026-1118-cumberland-periodic-report.pdf
+ESSEX,34013,urban_core,Urban core,#1d5fa7,45282,140183,39958,5427,230850,19.62,60.72,17.31,2.35,63711,41893,65.75,2026-1118-essex-periodic-report.pdf
+GLOUCESTER,34015,philly_suburbs,Philly suburbs,#2563eb,20145,68967,27157,1087,117356,17.17,58.77,23.14,0.93,36019,27277,75.73,2026-1118-gloucester-periodic-report.pdf
+HUDSON,34017,urban_core,Urban core,#1d5fa7,38208,93103,19066,2797,153174,24.94,60.78,12.45,1.83,,,,hudson_127495_v387352_detailxml.zip (periodic PDF EDay was cumulative)
+HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,#5b2c91,16319,33180,13620,446,63565,25.67,52.20,21.43,0.70,17038,13712,80.48,2026-1118-hunterdon-periodic-report.pdf
+MERCER,34021,affluent_suburbs,Affluent educated suburbs,#5b2c91,29660,55326,31575,2987,119548,24.81,46.28,26.41,2.50,45608,32232,70.67,2026-1118-mercer-periodic-report.pdf
+MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,#0f766e,40418,123163,84852,7895,256328,15.77,48.05,33.10,3.08,125807,85905,68.28,2026-1118-middlesex-periodic-report.pdf
+MONMOUTH,34025,shore_exurban_r,Shore / exurban R,#b8322a,60268,138192,40501,3295,242256,24.88,57.04,16.72,1.36,52280,41135,78.68,2026-1118-monmouth-periodic-report.pdf
+MORRIS,34027,affluent_suburbs,Affluent educated suburbs,#5b2c91,43773,122457,37633,2616,206479,21.20,59.31,18.23,1.27,55124,37940,68.83,2026-1118-morris-periodic-report.pdf
+OCEAN,34029,shore_exurban_r,Shore / exurban R,#b8322a,50508,131097,42951,2275,226831,22.27,57.80,18.94,1.00,62061,43951,70.82,2026-1118-ocean-periodic-report.pdf
+PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,#0f766e,31431,87737,19805,2695,141668,22.19,61.93,13.98,1.90,31690,19803,62.49,2026-1118-passaic-periodic-report.pdf
+SALEM,34033,south_swing,South Jersey swing / rural,#c27803,3705,13820,3710,190,21425,17.29,64.50,17.32,0.89,5326,3704,69.55,2026-1118-salem-periodic-report.pdf
+SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,#5b2c91,35754,67119,31249,2374,136496,26.19,49.17,22.89,1.74,44297,31788,71.76,2026-1118-somerset-periodic-report.pdf
+SUSSEX,34037,shore_exurban_r,Shore / exurban R,#b8322a,11227,38038,8260,294,57819,19.42,65.79,14.29,0.51,11096,8600,77.51,2026-1118-sussex-periodic-report.pdf
+UNION,34039,urban_core,Urban core,#1d5fa7,42998,103785,32044,3107,181934,23.63,57.05,17.61,1.71,45852,32794,71.52,2026-1118-union-periodic-report.pdf
+WARREN,34041,shore_exurban_r,Shore / exurban R,#b8322a,10656,24121,8049,464,43290,24.62,55.72,18.59,1.07,11215,8211,73.21,2026-1119-warren-periodic-report.pdf
