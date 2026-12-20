@@ -1227,7 +1227,7 @@
       <div class="notes-box">
         <h3>Notes, Sources &amp; Technical Details</h3>
         <ul>
-          <li><strong>2026 Election Results (Official County Returns):</strong> Compiled from official county clerk and board of elections sources across all 21 counties (Clarity ENR JSONs and official county PDFs; unofficial / county-certified pending statewide certification by the NJ Division of Elections). Bergen County municipal and Teaneck precinct totals come directly from Bergen County&rsquo;s official 735-page district report (<code>bergen.pdf</code>, refreshed Nov. 16, 2026) and reconcile 100.0% against Bergen&rsquo;s countywide Contest Totals for U.S. Senate (<code>317,443</code>), NJ-05 (<code>223,226</code>), NJ-09 (<code>91,687</code>), and County Executive (<code>311,440</code>).</li>
+          <li><strong>2026 Election Results (Certified Statewide &amp; Bergen Precinct Returns):</strong> All 12 congressional district totals and 21-county U.S. Senate and U.S. House totals come from certified NJ Division of Elections statewide Official List PDFs. Bergen County&rsquo;s 70-municipality and 23-precinct Teaneck breakdowns (including County Executive) come directly from Bergen County&rsquo;s official 735-page district report (<code>bergen.pdf</code>), matching certified NJ DOS Democratic and Republican vote totals to the exact single vote for U.S. Senate (<code>193,707</code> D / <code>115,114</code> R), NJ-05 (<code>146,636</code> D / <code>69,424</code> R), and NJ-09 (<code>56,200</code> D / <code>34,243</code> R).</li>
           <li><strong>Historical Baselines (Certified State Returns):</strong> 2022 and 2024 U.S. House district and county-by-district totals, the April 16, 2026 NJ-11 special general election, and Bergen County&rsquo;s 2024 President, 2024 U.S. Senate, and 2025 Governor municipal baselines are parsed from certified NJ Division of Elections Official List PDFs.</li>
           <li><strong>Margin Convention:</strong> Every margin is share of total votes cast for the office (<code>(Dem &minus; Rep) / Total Votes</code>, including third-party and write-in ballots), matching AP and DDHQ conventions. Swings are <code>Margin_Target &minus; Margin_Baseline</code> (positive = toward Democrats).</li>
           <li><strong>Uncontested NJ-08 Handling:</strong> Because Republicans did not field a nominee in NJ-08 (parts of Essex, Hudson, and Union), NJ-08 is excluded from two-party House swings, and Essex, Hudson, and Union are excluded from the 18-county Senate-minus-House comparison so every bar compares identical geographic footprints.</li>
@@ -1462,7 +1462,7 @@
         } else if (cd === 'NJ-05') {
           noteEl.innerHTML = '<strong>Gottheimer’s Crossover Machine:</strong> NJ-05 accounts for 92.4% of Bergen’s Democratic House surplus over Cory Booker—see Section 4 below.';
         } else if (cd === 'NJ-09') {
-          noteEl.innerHTML = '<strong>Biggest Swing in NJ (+30.6 pts):</strong> After a 4.9-point scare in 2024, Nellie Pou snapped back +33.4 pts in Passaic, +31.0 in Hudson, and +27.9 in Bergen.';
+          noteEl.innerHTML = '<strong>Biggest Swing in NJ (+30.7 pts):</strong> After a 4.9-point scare in 2024, Nellie Pou snapped back +33.4 pts in Passaic, +31.1 in Hudson, and +28.0 in Bergen.';
         } else if (cd === 'NJ-08') {
           noteEl.innerHTML = '<strong>Uncontested Caveat:</strong> Rob Menendez had no Republican opponent (87.9% vs. three minor candidates). Excluded from two-party House swings.';
         } else {

@@ -72,17 +72,17 @@ def test_house_2026_flips_and_reconciliation(
     assert not bool(by_cd.loc["NJ-08", "contested_2026"])
     assert pd.isna(_as_float(by_cd.loc["NJ-08", "house26_margin"]))
 
-    # Headline swings
-    assert by_cd.loc["NJ-07", "house26_margin"] == pytest.approx(16.68, abs=0.01)
+    # Headline swings (certified NJ DOS)
+    assert by_cd.loc["NJ-07", "house26_margin"] == pytest.approx(16.71, abs=0.01)
     assert by_cd.loc["NJ-07", "swing_house24_to_house26"] == pytest.approx(
-        22.08, abs=0.02
+        22.11, abs=0.02
     )
     assert by_cd.loc["NJ-02", "house26_margin"] == pytest.approx(3.30, abs=0.01)
     assert by_cd.loc["NJ-02", "swing_house24_to_house26"] == pytest.approx(
         20.21, abs=0.02
     )
     assert by_cd.loc["NJ-09", "swing_house24_to_house26"] == pytest.approx(
-        30.61, abs=0.02
+        30.68, abs=0.02
     )
 
     # Every county-district row sums back to the district total in all 3 years
@@ -113,12 +113,14 @@ def test_bergen_municipal_and_teaneck_outputs_reconcile() -> None:
     teaneck_df = pd.read_csv(OUT_TEANECK_CSV)
     svh = pd.read_csv(SEN_VS_HOUSE_CSV).set_index("county")
 
-    # 70 municipalities reconcile 100% against official county totals
+    # 70 municipalities reconcile 100% against certified NJ DOS D/R totals
+    # (bergen.pdf totals include 317 Senate and 367 House write-ins omitted by NJ DOS).
     assert len(muni_df) == 70
     assert int(muni_df["sen26_dem"].sum()) == _as_int(svh.loc["BERGEN", "sen26_dem"])
     assert int(muni_df["sen26_rep"].sum()) == _as_int(svh.loc["BERGEN", "sen26_rep"])
-    assert int(muni_df["sen26_total"].sum()) == _as_int(
-        svh.loc["BERGEN", "sen26_total"]
+    assert (
+        int(muni_df["sen26_total"].sum()) - _as_int(svh.loc["BERGEN", "sen26_total"])
+        == 317
     )
     assert int(muni_df["house26_dem"].sum()) == _as_int(
         svh.loc["BERGEN", "house26_dem"]
@@ -126,8 +128,10 @@ def test_bergen_municipal_and_teaneck_outputs_reconcile() -> None:
     assert int(muni_df["house26_rep"].sum()) == _as_int(
         svh.loc["BERGEN", "house26_rep"]
     )
-    assert int(muni_df["house26_total"].sum()) == _as_int(
-        svh.loc["BERGEN", "house26_total"]
+    assert (
+        int(muni_df["house26_total"].sum())
+        - _as_int(svh.loc["BERGEN", "house26_total"])
+        == 367
     )
 
     # NJ-05 vs NJ-09 decomposition within Bergen

@@ -30,7 +30,6 @@ from __future__ import annotations
 import json
 import logging
 import re
-from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -38,8 +37,9 @@ import numpy as np
 import pandas as pd
 import pdfplumber
 
-from src.counties import COUNTY_FIPS, COUNTY_NAMES
-from src.parse_state_pdf import parse_contest_pdf
+from src.build_senate_vs_house import load_house26_county_district
+from src.counties import COUNTY_FIPS
+from src.parse_state_pdf import DistrictResult, parse_contest_pdf, parse_house_pdf
 
 logger = logging.getLogger(__name__)
 
@@ -82,37 +82,6 @@ OUT_BERGEN_GEOJSON = OUTPUTS / "bergen_municipal_2026.geojson"
 OUT_WEB_BERGEN_GEOJSON = DOCS_DATA / "bergen_munis.geojson"
 OUT_WEB_JSON = DOCS_DATA / "house_story_data.json"
 
-_COUNTY_ALT = "|".join(
-    re.escape(c) for c in sorted(COUNTY_NAMES, key=len, reverse=True)
-)
-_COUNTY_LINE = re.compile(rf"^({_COUNTY_ALT})(?:\s+(.*?))?\s+([\d,]+)$")
-_TOTAL_LINE = re.compile(r"^Total\s+([\d,]+)$")
-_ADDRESS_TAIL = re.compile(r",\s*[A-Z]{2}\s+\d{5}(-\d{4})?$")
-_CD_HEADER = re.compile(
-    r"^(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth)"
-    r"\s+Congressional\s+District:",
-    re.IGNORECASE,
-)
-_CD_CONT_LINE = re.compile(r"^(?:[A-Z\s()\-]+)?Counties$")
-_PAGE_HEADER = re.compile(
-    r"^(\d{2}/\d{2}/\d{4} Official List Page|Candidates for |"
-    r"For (?:GENERAL ELECTION|1 Election)|Name Address Party County)"
-)
-_ORDINAL_TO_CD: dict[str, str] = {
-    "first": "NJ-01",
-    "second": "NJ-02",
-    "third": "NJ-03",
-    "fourth": "NJ-04",
-    "fifth": "NJ-05",
-    "sixth": "NJ-06",
-    "seventh": "NJ-07",
-    "eighth": "NJ-08",
-    "ninth": "NJ-09",
-    "tenth": "NJ-10",
-    "eleventh": "NJ-11",
-    "twelfth": "NJ-12",
-}
-
 _BERGEN_TOTAL_ROW = re.compile(r"^(.+?)\s+Total\s+(\d+)\s+(\d+)\s+([\d.]+)%\s*(.*)$")
 _TEANECK_DIST_ROW = re.compile(
     r"^Teaneck\s+(\d+)\s+Total\s+(\d+)\s+(\d+)\s+([\d.]+)%\s*(.*)$"
@@ -151,16 +120,7 @@ HOUSE_2024_DISPLAY: dict[str, tuple[str, str]] = {
 }
 
 
-@dataclass(frozen=True)
-class HistoricalDistrict:
-    cd: str
-    dem_name: str
-    rep_name: str
-    dem: int
-    rep: int
-    total: int
-    margin: float
-    county_votes: dict[str, tuple[int, int, int]]
+HistoricalDistrict = DistrictResult
 
 
 def _margin(dem: int, rep: int, total: int) -> float:
@@ -182,114 +142,8 @@ def _r(val: Any, digits: int = 2) -> float | None:
 
 
 def parse_njdos_house_pdf(path: Path) -> dict[str, HistoricalDistrict]:
-    """Parse an NJ Division of Elections certified U.S. House PDF (2022 or 2024)."""
-    with pdfplumber.open(path) as pdf:
-        lines = [
-            ln.strip()
-            for page in pdf.pages
-            for ln in (page.extract_text() or "").splitlines()
-            if ln.strip()
-        ]
-
-    current_cd: str | None = None
-    by_cd: dict[str, list[dict[str, Any]]] = {}
-    header: list[str] = []
-    votes: dict[str, int] = {}
-    county_text: list[str] = []
-    skip_cd_continuation = False
-
-    for ln in lines:
-        if ln.startswith("Candidate Totals for Party"):
-            break
-        if m := _CD_HEADER.match(ln):
-            new_cd = _ORDINAL_TO_CD[m.group(1).lower()]
-            skip_cd_continuation = not ln.endswith("Counties")
-            if new_cd != current_cd:
-                current_cd = new_cd
-                by_cd.setdefault(current_cd, [])
-                header, votes, county_text = [], {}, []
-            continue
-        if skip_cd_continuation:
-            if _CD_CONT_LINE.match(ln) or "Counties" in ln:
-                skip_cd_continuation = False
-                continue
-            skip_cd_continuation = False
-        if _PAGE_HEADER.match(ln):
-            continue
-        if m := _TOTAL_LINE.match(ln):
-            reported = int(m.group(1).replace(",", ""))
-            if current_cd is None:
-                raise ValueError(f"{path.name}: Total line before any CD header")
-            if not votes:
-                sec_sum = sum(int(c["total"]) for c in by_cd[current_cd])
-                if reported != sec_sum:
-                    raise ValueError(
-                        f"{path.name} {current_cd}: section total {reported} != {sec_sum}"
-                    )
-                header, votes, county_text = [], {}, []
-                continue
-            if sum(votes.values()) != reported:
-                raise ValueError(
-                    f"{path.name} {current_cd} {header[:1]}: "
-                    f"county sum {sum(votes.values())} != {reported}"
-                )
-            full_hdr = " ".join(header + county_text)
-            if re.search(r"\bDemocratic\b", full_hdr, re.IGNORECASE):
-                party = "DEM"
-            elif re.search(r"\bRepublican\b", full_hdr, re.IGNORECASE):
-                party = "REP"
-            else:
-                party = "OTH"
-            first = header[0] if header else ""
-            nm_m = re.match(
-                r"^(.*?)(?:\s+\(w\)|\s+\*|\s+P\.?\s?O\.?\s+BOX|\s+\d)", first
-            )
-            name = (nm_m.group(1) if nm_m else first).strip()
-            by_cd[current_cd].append(
-                {
-                    "name": name,
-                    "party": party,
-                    "votes": dict(votes),
-                    "total": reported,
-                }
-            )
-            header, votes, county_text = [], {}, []
-            continue
-        if (m := _COUNTY_LINE.match(ln)) and not _ADDRESS_TAIL.search(ln):
-            votes[m.group(1)] = int(m.group(3).replace(",", ""))
-            if m.group(2):
-                county_text.append(m.group(2))
-            continue
-        header.append(ln)
-
-    if len(by_cd) != 12:
-        raise ValueError(f"{path.name}: expected 12 CDs, got {len(by_cd)}")
-
-    out: dict[str, HistoricalDistrict] = {}
-    for cd, cands in sorted(by_cd.items()):
-        dems = [c for c in cands if c["party"] == "DEM"]
-        reps = [c for c in cands if c["party"] == "REP"]
-        dem = sum(int(c["total"]) for c in dems)
-        rep = sum(int(c["total"]) for c in reps)
-        tot = sum(int(c["total"]) for c in cands)
-        counties = sorted({cnty for c in cands for cnty in c["votes"]})
-        county_votes: dict[str, tuple[int, int, int]] = {}
-        for cnty in counties:
-            c_d = sum(int(c["votes"].get(cnty, 0)) for c in dems)
-            c_r = sum(int(c["votes"].get(cnty, 0)) for c in reps)
-            c_t = sum(int(c["votes"].get(cnty, 0)) for c in cands)
-            county_votes[cnty] = (c_d, c_r, c_t)
-        out[cd] = HistoricalDistrict(
-            cd=cd,
-            dem_name=str(dems[0]["name"]) if dems else "",
-            rep_name=str(reps[0]["name"]) if reps else "",
-            dem=dem,
-            rep=rep,
-            total=tot,
-            margin=_margin(dem, rep, tot),
-            county_votes=county_votes,
-        )
-    return out
+    """Parse an NJ Division of Elections certified U.S. House PDF (2022, 2024, or 2026)."""
+    return parse_house_pdf(path)
 
 
 def parse_nj11_special() -> dict[str, Any]:
@@ -663,7 +517,7 @@ def build_house_tables() -> tuple[pd.DataFrame, pd.DataFrame]:
     h22 = parse_njdos_house_pdf(HOUSE_2022_PDF)
     h24 = parse_njdos_house_pdf(HOUSE_2024_PDF)
     h26_dist = pd.read_csv(HOUSE26_DIST_CSV).set_index("cd")
-    h26_cd = pd.read_csv(HOUSE26_CD_CSV)
+    h26_cd, _ = load_house26_county_district()
 
     dist_rows: list[dict[str, Any]] = []
     for cd in sorted(h24):

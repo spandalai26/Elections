@@ -173,10 +173,10 @@ def test_ocean_county_outlier_numbers_and_rank(
     assert (ocean["house26_dem"], ocean["house26_rep"], ocean["house26_total"]) == (
         82_914,
         133_851,
-        217_467,
+        217_230,
     )
-    assert ocean["house26_margin"] == pytest.approx(-23.42, abs=0.01)
-    assert ocean["sen_minus_house_margin"] == pytest.approx(15.17, abs=0.01)
+    assert ocean["house26_margin"] == pytest.approx(-23.45, abs=0.01)
+    assert ocean["sen_minus_house_margin"] == pytest.approx(15.18, abs=0.01)
     assert ocean["sen_minus_house_dem"] == 14_277
     assert ocean["sen_minus_house_rep"] == -18_774
     # Every other contested county is within [-7, +3] points.

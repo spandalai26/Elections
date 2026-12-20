@@ -103,9 +103,13 @@ def _discover_house_pdf_url(year: int) -> str:
 
 
 def fetch_nj_dos_house_pdfs() -> None:
-    """Download certified 2022 and 2024 statewide U.S. House results PDFs."""
-    for year in (2022, 2024):
-        target = RAW / str(year) / f"{year}-official-general-results-house.pdf"
+    """Download certified 2022, 2024, and 2026 statewide U.S. House results PDFs."""
+    for year, fname in (
+        (2022, "2022-official-general-results-house.pdf"),
+        (2024, "2024-official-general-results-house.pdf"),
+        (2026, "2026-official-general-results-us-house.pdf"),
+    ):
+        target = RAW / str(year) / fname
         if target.exists():
             logger.info("exists, skipping: %s", target)
             continue

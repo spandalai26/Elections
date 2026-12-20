@@ -21,13 +21,17 @@ import pandas as pd
 
 from src.counties import COUNTY_FIPS
 from src.county_2026 import HOUSE_DISTRICTS_2026
+from src.parse_state_pdf import parse_contest_pdf, parse_house_pdf
 
 logger = logging.getLogger(__name__)
 
 ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "data" / "raw"
 PROCESSED = ROOT / "data" / "processed"
 OUTPUTS = ROOT / "outputs"
 
+OFFICIAL_SENATE_2026 = RAW / "2026" / "2026-official-general-results-us-senate.pdf"
+OFFICIAL_HOUSE_2026 = RAW / "2026" / "2026-official-general-results-us-house.pdf"
 SENATE_CSV = PROCESSED / "sen26_county_official.csv"
 HOUSE_CD_CSV = PROCESSED / "house26_county_district.csv"
 MARGINS_CSV = PROCESSED / "county_margins.csv"
@@ -35,6 +39,69 @@ MARGINS_CSV = PROCESSED / "county_margins.csv"
 OUT_COUNTY_CSV = PROCESSED / "sen26_vs_house26_county.csv"
 OUT_DISTRICT_CSV = PROCESSED / "house26_district_totals.csv"
 OUT_MARKDOWN = OUTPUTS / "sen26_vs_house26_county.md"
+
+
+def load_senate26() -> tuple[pd.DataFrame, bool]:
+    """Load 2026 county Senate totals, preferring certified NJ DOS statewide PDF."""
+    if OFFICIAL_SENATE_2026.exists():
+        res = parse_contest_pdf(OFFICIAL_SENATE_2026)
+        rows: dict[str, dict[str, int]] = {
+            c: {"dem": 0, "rep": 0, "total": 0} for c in COUNTY_FIPS
+        }
+        for cand in res.candidates:
+            for county, votes in cand.county_votes.items():
+                rows[county]["total"] += votes
+                if cand.party == "DEM":
+                    rows[county]["dem"] += votes
+                elif cand.party == "REP":
+                    rows[county]["rep"] += votes
+        out_rows = [
+            {
+                "county": county,
+                "dem": vals["dem"],
+                "rep": vals["rep"],
+                "total": vals["total"],
+                "margin": (vals["dem"] - vals["rep"]) / vals["total"] * 100.0,
+                "source": OFFICIAL_SENATE_2026.name,
+            }
+            for county, vals in rows.items()
+        ]
+        return pd.DataFrame(out_rows), True
+    return pd.read_csv(SENATE_CSV), False
+
+
+def load_house26_county_district() -> tuple[pd.DataFrame, bool]:
+    """Load 2026 county-by-CD House totals, preferring certified NJ DOS statewide PDF."""
+    if OFFICIAL_HOUSE_2026.exists():
+        parsed = parse_house_pdf(OFFICIAL_HOUSE_2026)
+        out_rows: list[dict[str, object]] = []
+        for cd, spec in sorted(HOUSE_DISTRICTS_2026.items()):
+            dist = parsed[cd]
+            if set(dist.county_votes) != set(spec.counties):
+                raise ValueError(
+                    f"{OFFICIAL_HOUSE_2026.name} {cd}: counties "
+                    f"{sorted(dist.county_votes)} != expected {sorted(spec.counties)}"
+                )
+            for county in spec.counties:
+                dem, rep, total = dist.county_votes[county]
+                margin = (dem - rep) / total * 100.0 if spec.contested else np.nan
+                out_rows.append(
+                    {
+                        "county": county,
+                        "fips": COUNTY_FIPS[county],
+                        "cd": cd,
+                        "contested": spec.contested,
+                        "dem": dem,
+                        "rep": rep,
+                        "total": total,
+                        "margin": margin,
+                        "source": OFFICIAL_HOUSE_2026.name,
+                    }
+                )
+        return pd.DataFrame(out_rows).sort_values(["fips", "cd"]).reset_index(
+            drop=True
+        ), True
+    return pd.read_csv(HOUSE_CD_CSV), False
 
 
 def build_district_totals(house_cd: pd.DataFrame) -> pd.DataFrame:
@@ -67,6 +134,10 @@ def build_district_totals(house_cd: pd.DataFrame) -> pd.DataFrame:
 
 def _as_int(val: Any) -> int:
     return int(val)
+
+
+def _as_float(val: Any) -> float:
+    return float(val)
 
 
 def build_county_comparison(
@@ -234,13 +305,22 @@ def render_markdown(county_df: pd.DataFrame, district_df: pd.DataFrame) -> str:
         * 100
     )
 
+    is_certified = OFFICIAL_SENATE_2026.exists() and OFFICIAL_HOUSE_2026.exists()
+    source_line = (
+        "Source: Certified New Jersey Division of Elections statewide results "
+        "(Board of State Canvassers; ballot candidates, excluding scatter write-ins). "
+        if is_certified
+        else (
+            "Source: Official county clerk / board of elections results "
+            "(unofficial/county-certified; NJ Division of Elections statewide "
+            "certification pending). "
+        )
+    )
     lines = [
         "# 2026 New Jersey U.S. Senate vs. U.S. House Comparison (All 21 Counties)",
         "",
         (
-            "Source: Official county clerk / board of elections results "
-            "(unofficial/county-certified; NJ Division of Elections statewide "
-            "certification pending). Margins are `(Dem − Rep) / Total Votes` "
+            source_line + "Margins are `(Dem − Rep) / Total Votes` "
             "(percentage points, positive = Democratic). Positive `Sen − House` "
             "means Cory Booker ran ahead of Democratic U.S. House nominees in the county."
         ),
@@ -300,14 +380,18 @@ def render_markdown(county_df: pd.DataFrame, district_df: pd.DataFrame) -> str:
         f"**{int(county_df['house_minus_sen_total'].sum()):+,d}** |"
     )
 
+    essex_share = _as_float(partial.loc["ESSEX", "uncontested_house_share_pct"])
+    hudson_share = _as_float(partial.loc["HUDSON", "uncontested_house_share_pct"])
+    union_share = _as_float(partial.loc["UNION", "uncontested_house_share_pct"])
     lines.extend(
         [
             "",
             (
                 "> `*` **NJ-08 uncontested caveat (Essex, Hudson, Union):** NJ-08 had no "
                 "Republican nominee (Rob Menendez vs. three minor-party/independent "
-                "candidates) and accounted for 5.8% of House votes in Essex, 71.6% in "
-                "Hudson, and 9.8% in Union. Contested House margins above exclude NJ-08. "
+                f"candidates) and accounted for {essex_share:.1f}% of House votes in Essex, "
+                f"{hudson_share:.1f}% in Hudson, and {union_share:.1f}% in Union. "
+                "Contested House margins above exclude NJ-08. "
                 "In Union County, where district-level Senate returns are available in "
                 "`union.pdf`, an exact like-for-like comparison across the 376 "
                 "contested-CD precincts (NJ-07, NJ-10, NJ-12) yields Senate `D+44.05` "
@@ -337,8 +421,13 @@ def render_markdown(county_df: pd.DataFrame, district_df: pd.DataFrame) -> str:
 
 
 def build() -> tuple[pd.DataFrame, pd.DataFrame]:
-    senate = pd.read_csv(SENATE_CSV)
-    house_cd = pd.read_csv(HOUSE_CD_CSV)
+    senate, sen_cert = load_senate26()
+    house_cd, house_cert = load_house26_county_district()
+    logger.info(
+        "loaded 2026 Senate (%s) and House (%s)",
+        "certified NJ DOS" if sen_cert else "county official",
+        "certified NJ DOS" if house_cert else "county official",
+    )
     margins = pd.read_csv(MARGINS_CSV)
     district_df = build_district_totals(house_cd)
     county_df = build_county_comparison(senate, house_cd, margins)

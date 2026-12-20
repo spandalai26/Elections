@@ -43,7 +43,7 @@ def test_registration_pdfs_parse_and_reconcile_all_21_counties() -> None:
 
 
 def test_turnout_pdfs_parse_all_21_counties() -> None:
-    for year in (2020, 2021, 2024, 2025):
+    for year in (2020, 2021, 2024, 2025, 2026):
         df = parse_turnout_pdf(year)
         assert list(df.index) == list(COUNTY_FIPS)
         assert (df["cast"] > 0).all()
@@ -64,6 +64,8 @@ def test_turnout_and_retention_csv_reconciles() -> None:
         cm["sen26_rep"].sum() - cm["gov25_rep"].sum()
     )
     assert int(df["booker_beat_sherrill_raw"].sum()) == 11
+    assert int(df["ballots26"].sum()) == 3_057_283
+    assert int(df["reg26_official"].sum()) == 6_686_130
 
 
 def test_vote_methods_21_counties_and_10county_margins_reconcile() -> None:
@@ -119,4 +121,7 @@ def test_registration_paradox_and_web_bundle() -> None:
     assert len(bundle["counties"]) == 21
     assert len(bundle["method_margins_10"]) == 10
     assert len(bundle["turnout_timeline"]) == 5
+    assert bundle["turnout_timeline"][-1]["turnout_pct"] == pytest.approx(
+        45.73, abs=0.01
+    )
     assert len(bundle["reg_timeline"]) == 4

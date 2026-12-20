@@ -50,16 +50,20 @@ def test_ocean_2026_precincts_reconcile_with_county_totals(
     assert len(physical) == 418
     assert set(physical["municipality"]) == set(OCEAN_MUNICIPALITIES)
 
-    # Reconcile exact Senate & House sums with sen26_vs_house26_county.csv
+    # Reconcile exact Senate & House D/R sums with certified sen26_vs_house26_county.csv.
+    # Clarity precinct totals include scatter write-ins (337 Senate, 237 House) omitted by NJ DOS.
     svh = pd.read_csv(PROCESSED / "sen26_vs_house26_county.csv").set_index("county")
     ocean = svh.loc["OCEAN"]
     assert int(ocean_precincts["sen26_dem"].sum()) == _as_int(ocean["sen26_dem"])
     assert int(ocean_precincts["sen26_rep"].sum()) == _as_int(ocean["sen26_rep"])
-    assert int(ocean_precincts["sen26_total"].sum()) == _as_int(ocean["sen26_total"])
+    assert (
+        int(ocean_precincts["sen26_total"].sum()) - _as_int(ocean["sen26_total"]) == 337
+    )
     assert int(ocean_precincts["house26_dem"].sum()) == _as_int(ocean["house26_dem"])
     assert int(ocean_precincts["house26_rep"].sum()) == _as_int(ocean["house26_rep"])
-    assert int(ocean_precincts["house26_total"].sum()) == _as_int(
-        ocean["house26_total"]
+    assert (
+        int(ocean_precincts["house26_total"].sum()) - _as_int(ocean["house26_total"])
+        == 237
     )
 
 

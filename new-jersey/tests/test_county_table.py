@@ -91,7 +91,7 @@ def test_known_statewide_margins(table: pd.DataFrame) -> None:
 def test_sen26_uses_official_sources_for_every_county(
     table: pd.DataFrame,
 ) -> None:
-    assert table["sen26_source"].isin({"county official", "certified (NJ DOS)"}).all()
+    assert (table["sen26_source"] == "certified (NJ DOS)").all()
 
 
 def test_sen26_county_sums_reconcile_with_ap_statewide(table: pd.DataFrame) -> None:
@@ -257,6 +257,7 @@ def test_senate_2026_ddhq_fallback_preserves_nullable_ints(
     partial = partial[partial["county"] != "WARREN"]
     partial_csv = tmp_path / "sen26_partial.csv"
     partial.to_csv(partial_csv, index=False)
+    monkeypatch.setattr(bct, "OFFICIAL_2026", tmp_path / "missing_certified.pdf")
     monkeypatch.setattr(bct, "COUNTY_2026", partial_csv)
     frame, status = senate_2026_frame()
     assert "WARREN" in status

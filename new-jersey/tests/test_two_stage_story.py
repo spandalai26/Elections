@@ -80,13 +80,13 @@ def test_two_stage_wave_headline_metrics_and_correlations(
     assert sw["pres24"]["margin"] == pytest.approx(5.91, abs=0.01)
     assert sw["sen24"]["margin"] == pytest.approx(9.62, abs=0.01)
     assert sw["gov25"]["margin"] == pytest.approx(14.36, abs=0.01)
-    assert sw["sen26"]["margin"] == pytest.approx(27.87, abs=0.01)
+    assert sw["sen26"]["margin"] == pytest.approx(27.92, abs=0.01)
 
     swings = bundle["statewide_swings"]
     assert swings["pres24_to_gov25"] == pytest.approx(8.45, abs=0.02)
-    assert swings["gov25_to_sen26"] == pytest.approx(13.51, abs=0.02)
-    assert swings["pres24_to_sen26"] == pytest.approx(21.96, abs=0.02)
-    assert swings["sen20_to_sen26"] == pytest.approx(11.56, abs=0.02)
+    assert swings["gov25_to_sen26"] == pytest.approx(13.55, abs=0.02)
+    assert swings["pres24_to_sen26"] == pytest.approx(22.01, abs=0.02)
+    assert swings["sen20_to_sen26"] == pytest.approx(11.61, abs=0.02)
     assert swings["gov21_to_gov25"] == pytest.approx(11.14, abs=0.02)
     assert swings["gov17_to_gov25"] == pytest.approx(0.23, abs=0.02)
 
@@ -95,9 +95,9 @@ def test_two_stage_wave_headline_metrics_and_correlations(
     assert corr["stage1_vs_2024"]["r"] == pytest.approx(-0.845, abs=0.005)
     assert corr["stage1_vs_2024"]["slope"] == pytest.approx(-1.003, abs=0.01)
     # Stage 2: NOT a rubber band
-    assert corr["stage2_vs_2024"]["r"] == pytest.approx(0.139, abs=0.005)
-    assert corr["stage2_vs_2024_ex_ocean"]["r"] == pytest.approx(0.178, abs=0.005)
-    assert corr["stage1_vs_stage2"]["r"] == pytest.approx(-0.397, abs=0.005)
+    assert corr["stage2_vs_2024"]["r"] == pytest.approx(0.130, abs=0.005)
+    assert corr["stage2_vs_2024_ex_ocean"]["r"] == pytest.approx(0.160, abs=0.005)
+    assert corr["stage1_vs_stage2"]["r"] == pytest.approx(-0.386, abs=0.005)
 
 
 def test_county_geojson_covers_all_21_counties_with_valid_fips(

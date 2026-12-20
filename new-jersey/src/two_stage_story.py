@@ -125,7 +125,7 @@ CONTEST_META: tuple[dict[str, str], ...] = (
         "office": "U.S. Senate",
         "short": "2026 Sen",
         "matchup": "Booker (D) v. Murphy (R)",
-        "status": "county official (unofficial/county-certified)",
+        "status": "certified",
     },
 )
 

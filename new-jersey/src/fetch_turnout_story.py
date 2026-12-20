@@ -170,8 +170,8 @@ def fetch_registration_pdfs() -> None:
 
 
 def fetch_turnout_pdfs() -> None:
-    """Download official general election voter turnout PDFs for 2020, 2021, 2024, and 2025."""
-    for year in (2020, 2021, 2024, 2025):
+    """Download official general election voter turnout PDFs for 2020, 2021, 2024, 2025, and 2026."""
+    for year in (2020, 2021, 2024, 2025, 2026):
         target = TURNOUT_DIR / f"{year}-official-general-voter-turnout.pdf"
         if target.exists():
             logger.info("exists, skipping: %s", target)

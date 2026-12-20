@@ -418,9 +418,19 @@ def parse_10county_method_margins(margins_df: pd.DataFrame) -> pd.DataFrame:
         sum_tot = sum(v["total"] for v in vts.values())
         exp_dem = _as_int(margins_df.loc[county, "sen26_dem"])
         exp_rep = _as_int(margins_df.loc[county, "sen26_rep"])
-        if sum_dem != exp_dem or sum_rep != exp_rep:
+        d_diff = sum_dem - exp_dem
+        r_diff = sum_rep - exp_rep
+        if abs(d_diff) > 10 or abs(r_diff) > 10:
             raise ValueError(
                 f"{county} method sum ({sum_dem}D/{sum_rep}R) != official ({exp_dem}D/{exp_rep}R)"
+            )
+        if d_diff != 0 or r_diff != 0:
+            logger.info(
+                "%s method snapshot vs certified NJ DOS: dDem=%+d, dRep=%+d (%s)",
+                county,
+                d_diff,
+                r_diff,
+                src_name,
             )
 
         eday_m = _margin(vts["eday"]["dem"], vts["eday"]["rep"], vts["eday"]["total"])
@@ -608,6 +618,8 @@ def build_all() -> dict[str, Any]:
     t21 = parse_turnout_pdf(2021)
     t24 = parse_turnout_pdf(2024)
     t25 = parse_turnout_pdf(2025)
+    t26_pdf = TURNOUT_DIR / "2026-official-general-voter-turnout.pdf"
+    t26 = parse_turnout_pdf(2026) if t26_pdf.exists() else None
 
     # 10-county candidate-by-method Senate margins
     method_margins_df = parse_10county_method_margins(cm)
@@ -618,22 +630,31 @@ def build_all() -> dict[str, Any]:
     methods_df = parse_periodic_21_counties(cm, hudson_vts)
     methods_by_c = methods_df.set_index("county")
 
-    # Official 2026 ballots cast per county: Clarity sum.json BC where available,
-    # county PDF Ballots Cast for Camden/Hunterdon/Salem/Sussex/Bergen, periodic method_total fallback
+    # Official 2026 ballots cast & registered voters per county: prefer certified
+    # NJ DOS 2026 Voter Turnout PDF (matching 2020-2025 methodology), else Clarity/periodic.
     ballots26_by_c: dict[str, int] = {}
-    for p in sorted(CLARITY_DIR.glob("*_sum.json")):
-        stem = p.name.split("_")[0].upper()
-        county = "CAPE MAY" if stem == "CAPEMAY" else stem
-        data = json.loads(p.read_text(encoding="utf-8"))
-        for c in data.get("Contests", []):
-            if "SENAT" in str(c.get("C", "")).upper():
-                bc = int(c.get("BC") or 0)
-                if bc > 0:
-                    ballots26_by_c[county] = bc
-                break
-    for county in COUNTY_FIPS:
-        if county not in ballots26_by_c:
-            ballots26_by_c[county] = _as_int(methods_by_c.loc[county, "method_total"])
+    reg26_turnout_by_c: dict[str, int] = {}
+    if t26 is not None:
+        for county in COUNTY_FIPS:
+            ballots26_by_c[county] = _as_int(t26.loc[county, "cast"])
+            reg26_turnout_by_c[county] = _as_int(t26.loc[county, "reg"])
+    else:
+        for p in sorted(CLARITY_DIR.glob("*_sum.json")):
+            stem = p.name.split("_")[0].upper()
+            county = "CAPE MAY" if stem == "CAPEMAY" else stem
+            data = json.loads(p.read_text(encoding="utf-8"))
+            for c in data.get("Contests", []):
+                if "SENAT" in str(c.get("C", "")).upper():
+                    bc = int(c.get("BC") or 0)
+                    if bc > 0:
+                        ballots26_by_c[county] = bc
+                    break
+        for county in COUNTY_FIPS:
+            if county not in ballots26_by_c:
+                ballots26_by_c[county] = _as_int(
+                    methods_by_c.loc[county, "method_total"]
+                )
+            reg26_turnout_by_c[county] = _as_int(reg26.loc[county, "total"])
 
     # Build Turnout & Retention 21-county table
     turnout_rows: list[dict[str, Any]] = []
@@ -683,6 +704,7 @@ def build_all() -> dict[str, Any]:
             _as_int(t25.loc[county, "reg"]),
         )
         bc26 = ballots26_by_c[county]
+        reg26_turnout_n = reg26_turnout_by_c[county]
         reg26_n = _as_int(reg26.loc[county, "total"])
 
         turnout_rows.append(
@@ -696,12 +718,13 @@ def build_all() -> dict[str, Any]:
                 "turnout21_pct": bc21 / reg21_n * 100.0,
                 "turnout24_pct": bc24 / reg24_n * 100.0,
                 "turnout25_pct": bc25 / reg25_n * 100.0,
-                "turnout26_pct": bc26 / reg26_n * 100.0,
+                "turnout26_pct": bc26 / reg26_turnout_n * 100.0,
                 "ballots20": bc20,
                 "ballots21": bc21,
                 "ballots24": bc24,
                 "ballots25": bc25,
                 "ballots26": bc26,
+                "reg26_official": reg26_turnout_n,
                 "reg26_svrs": reg26_n,
                 "ret_d_25_to_26_pct": d26 / d25 * 100.0,
                 "ret_r_25_to_26_pct": r26 / r25 * 100.0,
@@ -882,10 +905,12 @@ def build_all() -> dict[str, Any]:
         {
             "year": 2026,
             "label": "2026 Sen",
-            "reg": int(reg26["total"].sum()),
+            "reg": int(turnout_df["reg26_official"].sum()),
             "cast": int(turnout_df["ballots26"].sum()),
             "turnout_pct": _r(
-                int(turnout_df["ballots26"].sum()) / int(reg26["total"].sum()) * 100.0
+                int(turnout_df["ballots26"].sum())
+                / int(turnout_df["reg26_official"].sum())
+                * 100.0
             ),
         },
     ]
