@@ -26,12 +26,17 @@ __pycache__/
 !new-jersey/data/raw/2025/
 !new-jersey/data/raw/2026/
 !new-jersey/data/raw/geo/
+!new-jersey/data/raw/acs/
+!new-jersey/data/raw/tax/
 !new-jersey/data/raw/registration/
 !new-jersey/data/raw/turnout/
 new-jersey/data/raw/2026/*
 !new-jersey/data/raw/2026/*.csv
 !new-jersey/data/raw/2026/*.pdf
 !new-jersey/data/raw/2026/*.source.txt
+!new-jersey/data/raw/2026/municipal/
+new-jersey/data/raw/2026/municipal/*
+!new-jersey/data/raw/2026/municipal/*.source.txt
 !new-jersey/data/raw/2026/clarity/
 new-jersey/data/raw/2026/clarity/*_detailxml.zip
 new-jersey/data/raw/2026/clarity/*_votetypes.json

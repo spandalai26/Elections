@@ -1,0 +1,3 @@
+source: https://www.nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-result-ballotscast-camden.pdf
+accessed: 2026-12-24
+status: certified (NJ Division of Elections)

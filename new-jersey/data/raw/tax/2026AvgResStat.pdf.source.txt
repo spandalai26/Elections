@@ -1,0 +1,3 @@
+source: https://www.nj.gov/treasury/taxation/pdf/lpt/class4/2026AvgResStat.pdf
+accessed: 2026-12-24
+status: official (NJ Division of Taxation 2026 Average Residential Property Tax Statistics)
