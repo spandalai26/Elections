@@ -13,7 +13,7 @@ Everything shown is in this folder.
 |---|---|
 | `index.html` | Standalone GitHub Pages entry point: loads D3, fetches `story/index.html` and `data/*` directly in the browser. |
 | `story/index.html` | The story page: text, layout, and the map code (d3). |
-| `data/races.csv` | Results for the five races, with a source URL per row. Compiled by hand from the sources below, as of Nov 24, 2026. |
+| `data/races.csv` | Final certified results for the five races (plus 2024 House benchmarks and source URLs), updated as of Dec 24, 2026. |
 | `data/districts.geo.json` | The five district boundaries, as GeoJSON (built by `scripts/build_geo.py`). |
 | `data/districts_2024.geo.json` | Previous 2024 (119th Congress) district boundaries for redistricting overlays on NC-3, TN-4 and FL-27 (built by `scripts/build_geo.py`). |
 | `data/basemap.geo.json` | State outlines for the national view and locator insets, plus county outlines around each district, as GeoJSON. |
@@ -53,8 +53,7 @@ Then the county results (after the results downloads below are in `data/raw/`):
 .venv\Scripts\python -I scripts\build_results.py .
 ```
 
-It logs each district's totals, which should match `data/races.csv` (North Carolina's Nov 14 file
-gives NC-5's Hubbard one vote more than the final count).
+It logs each district's totals and reconciles them against `data/races.csv` (exact match across MN-1, NC-3, NC-5 and TN-4).
 
 `build_geo.py` logs which counties each district covers. That log is the check that these are the
 2026 lines: NC-3 should include Greene, Lenoir, Wayne and Wilson counties (added in North Carolina's
@@ -71,20 +70,20 @@ October 2025 map), and TN-4 should reach into Davidson County (Tennessee's May 2
 
 ## How the numbers were chosen
 
-- Ranking is by the winner's lead as a share of all votes cast, so MN-1 (324 of 326,197 votes) ranks
-  above NC-3 (258 votes) and TN-4 (280 votes), whose totals are smaller.
+- Ranking is by the winner's lead as a share of all votes cast, so MN-1 (317 of 326,382 votes) ranks
+  above NC-3 (258 of 239,614 votes), whose total is smaller.
 - `margin_pts` is the gap between the two candidates' reported vote shares, rounded to 0.1.
-- MN-1 is certified but in a recount that begins Nov 30, 2026. When it ends, update `data/races.csv`
-  (including setting `recount_pending` to `no` and updating `status`) and update the MN-1 and
-  "What comes next" prose in `story/index.html`.
+- All five races are certified as of December 2026, including MN-1's Nov 30–Dec 3 hand recount
+  (certified Dec 8, narrowing Johnson's lead from 324 to 317) and Tennessee's Dec 1 certification
+  (widening Broderick's TN-4 lead from 280 to 359).
 
 ## County results: where they come from
 
 | District | File in `data/raw/` | Source |
 |---|---|---|
 | MN-1 | `mn_sos_20261103_allracesbyprecinct/allracesbyprecinct.txt` | https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt (Minnesota SOS, by precinct; county ID n is county FIPS 2n-1) |
-| NC-3, NC-5 | `ncsbe_results_pct_20261103/results_pct_20261103.txt` | https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip (NC State Board of Elections, by precinct, dated Nov 14) |
-| TN-4 | `tn_sos_tn4/TN04.csv` | Tennessee Secretary of State county breakdown for U.S. House District 4 (https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204), saved by hand on Nov 24, 2026 because the site refuses automated downloads. All four candidates; totals match the certified result. |
+| NC-3, NC-5 | `ncsbe_results_pct_20261103/results_pct_20261103.txt` | https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip (NC State Board of Elections, by precinct, certified Nov 30 export) |
+| TN-4 | `tn_sos_tn4/TN04.csv` | Tennessee Secretary of State Dec 1 certified county breakdown for U.S. House District 4 (https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204; updated from Tennessee Firefly's Dec 1 certified table). All four named candidates; D/R totals match the certified result. |
 | FL-27 | `miamidade_results_4087/` | Not used yet. Miami-Dade's precinct export (election 4087) leaves out CD-27, which went to a recount; the recount certificate is saved there. `miamidade_precincts/precincts.geojson` holds the county's precinct boundaries (ArcGIS layer `Precinct_gdb`, 757 precincts) for when precinct results appear. |
 
 ## Sources

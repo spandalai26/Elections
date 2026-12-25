@@ -48,8 +48,8 @@ SOURCES: dict[str, str] = {
     "NC-5": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
     "TN-4": "https://www.elections.tn.gov/county-breakdown/United%20States%20House%20of%20Representatives%20District%204",
 }
-# Documented vote differences vs data/races.csv (Nov 14 NC precinct export gives NC-5's Hubbard +1 vote)
-KNOWN_VOTE_DIFFS: dict[str, int] = {"NC-5": 1}
+# Documented vote differences vs data/races.csv (empty once all states are certified)
+KNOWN_VOTE_DIFFS: dict[str, int] = {}
 
 Tally = dict[str, int]  # "dem", "rep", "other"
 
