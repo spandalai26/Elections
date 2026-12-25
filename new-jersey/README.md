@@ -35,6 +35,11 @@ uv run python -m src.house_story
 uv run python -m src.fetch_turnout_story
 uv run python -m src.turnout_story
 
+# Fetch 2020-2026 NJ DOS municipal PDFs, ACS 2024, NJ Taxation & NJGIN/NJDEP GeoJSON, then build Story 05 datasets & GitHub Pages bundle
+uv run python -m src.fetch_municipal_story
+uv run python -m src.municipal_data
+uv run python -m src.municipal_story
+
 # Quality checks
 uv run pytest -q
 uv run ruff check src tests
@@ -46,4 +51,4 @@ uv run mypy --strict src tests
 
 Small archival sources (2017–2025 NJ DOS certified statewide PDFs, 2026 Clarity ENR JSONs, the hand-transcribed DDHQ fallback CSV, Warren County's browser-saved PDF, and all `.source.txt` provenance sidecars) are committed under `data/raw/`.
 
-Larger re-downloadable PDFs (`data/raw/2026/county_pdf/` except `warren.pdf`, and `data/raw/2026/periodic/*.pdf`) are ignored by git; see each file's corresponding `.source.txt` sidecar for the official source URL to re-download locally.
+Larger re-downloadable PDFs (`data/raw/2026/county_pdf/` except `warren.pdf`, `data/raw/2026/periodic/*.pdf`, and `data/raw/*/municipal/*.pdf`) are ignored by git; see each file's corresponding `.source.txt` sidecar for the official source URL to re-download locally.

@@ -25,6 +25,8 @@
       --split-soft: #f2ecfa;
       --amber: #b45309;
       --amber-soft: #fef3c7;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
       --shadow: 0 2px 12px rgba(20, 24, 31, 0.06);
       --shadow-hover: 0 8px 26px rgba(20, 24, 31, 0.10);
       --radius: 12px;
@@ -52,31 +54,32 @@
     }
 
     .series-nav-inner {
-      max-width: 1080px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 10px 24px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 8px 16px;
+      gap: 8px 14px;
     }
 
     .nav-left {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
     .nav-back {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 600;
       color: #94a3b8;
       text-decoration: none;
-      padding: 4px 8px;
+      padding: 4px 7px;
       border-radius: 5px;
       border: 1px solid #2c333e;
+      white-space: nowrap;
       transition: color 0.15s ease, border-color 0.15s ease;
     }
 
@@ -87,34 +90,36 @@
 
     .series-brand {
       font-family: 'Newsreader', Georgia, serif;
-      font-size: 0.98rem;
+      font-size: 0.94rem;
       font-weight: 700;
       color: #ffffff;
       text-decoration: none;
       letter-spacing: -0.01em;
+      white-space: nowrap;
     }
 
     .series-brand span {
       color: #93c5fd;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 600;
-      margin-left: 6px;
+      margin-left: 5px;
     }
 
     .series-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 4px;
     }
 
     .series-link {
-      font-size: 0.8rem;
+      font-size: 0.74rem;
       font-weight: 600;
       color: #cbd5e1;
       text-decoration: none;
-      padding: 5px 11px;
+      padding: 4px 8px;
       border-radius: 6px;
+      white-space: nowrap;
       transition: background 0.15s ease, color 0.15s ease;
     }
 
@@ -264,6 +269,10 @@
       color: var(--amber);
     }
 
+    .story-card.accent-emerald .story-num {
+      color: var(--emerald);
+    }
+
     .story-card h2 {
       font-family: 'Newsreader', Georgia, serif;
       font-size: 1.68rem;
@@ -300,6 +309,8 @@
     .hl-val.dem { color: var(--dem); }
     .hl-val.teal { color: var(--teal); }
     .hl-val.split { color: var(--split); }
+    .hl-val.amber { color: var(--amber); }
+    .hl-val.emerald { color: var(--emerald); }
 
     .hl-lbl {
       font-size: 0.76rem;
@@ -343,6 +354,14 @@
 
     .story-card.accent-amber .story-cta {
       color: var(--amber);
+    }
+
+    .story-card.accent-emerald .story-cta {
+      color: var(--emerald);
+    }
+
+    .story-card.accent-emerald::before {
+      background: var(--emerald);
     }
 
     .hl-val.amber { color: var(--amber); }
@@ -452,6 +471,7 @@
         <a class="series-link" href="./docs/lakewood-split.html">2. The Lakewood Split</a>
         <a class="series-link" href="./docs/house-map.html">3. House Map &amp; Bergen</a>
         <a class="series-link" href="./docs/turnout-and-registration.html">4. Turnout &amp; Registration</a>
+        <a class="series-link" href="./docs/564-towns.html">5. Inside 564 Towns</a>
       </div>
     </div>
   </nav>
@@ -466,8 +486,8 @@
         </p>
         <div class="hero-stats">
           <span><strong>21</strong> Counties &middot; <strong>12</strong> House Districts</span>
-          <span><strong>70</strong> Bergen Towns &middot; <strong>418</strong> Ocean Precincts</span>
-          <span><strong>100%</strong> Official County &amp; State Returns</span>
+          <span><strong>564</strong> NJ Towns &middot; <strong>418</strong> Ocean Precincts</span>
+          <span><strong>100%</strong> Certified County &amp; State Returns</span>
         </div>
       </div>
     </div>
@@ -581,18 +601,32 @@
           </div>
           <div class="story-cta">Read Story 4 &rarr;</div>
         </a>
-      </div>
-    </section>
 
-    <section aria-labelledby="upcoming-heading">
-      <div class="section-eyebrow" id="upcoming-heading">Coming Next in This Series</div>
-
-      <div class="upcoming-grid">
-        <div class="upcoming-card">
-          <span class="upcoming-badge">Next Up &middot; Story 05</span>
-          <h3>Inside New Jersey’s 564 Towns</h3>
-          <p>Connecting town-level swings across the state to Census ACS demographics, commuter patterns, property taxes, and local cost-of-living pressures.</p>
-        </div>
+        <!-- STORY 5 -->
+        <a class="story-card accent-emerald" href="./docs/564-towns.html">
+          <div class="story-num">Story 05 &middot; 564-Town Statistical Analysis</div>
+          <h2>Inside New Jersey&rsquo;s 564 Towns</h2>
+          <p>
+            Zooming into every single certified municipality across New Jersey connects six years of swings to Census ACS demographics, out-of-state commuters, property taxes, and electric utilities&mdash;proving demographics explained 81% of 2025, then collapsed to 24% of 2026&rsquo;s broad House wave.
+          </p>
+          <div class="story-highlights">
+            <div>
+              <div class="hl-val emerald" style="white-space:nowrap;">81% &rarr; 24% R&sup2;</div>
+              <div class="hl-lbl">Demographic variance explained: Act I (2025) vs. Act II (2026)</div>
+            </div>
+            <div>
+              <div class="hl-val dem" style="white-space:nowrap;">252 &rarr; 392</div>
+              <div class="hl-lbl">D-won towns (139 flipped; 4 ticket-splitting pockets)</div>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">564-Town Interactive Map</span>
+            <span class="tag">WLS + HC1 Models</span>
+            <span class="tag">Taxes &amp; Electric Utilities</span>
+            <span class="tag">4 Statewide Splits</span>
+          </div>
+          <div class="story-cta">Read Story 5 &rarr;</div>
+        </a>
       </div>
     </section>
   </main>

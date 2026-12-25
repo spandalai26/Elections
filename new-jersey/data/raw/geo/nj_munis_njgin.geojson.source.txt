@@ -1,0 +1,3 @@
+source: https://maps.nj.gov/arcgis/rest/services/Framework/Government_Boundaries/MapServer/8/query?where=1%3D1&outFields=MUN,MUN_LABEL,MUN_TYPE,MUN_CODE,COUNTY,CENSUS2010,GNIS,SQ_MILES&outSR=4326&f=geojson&geometryPrecision=4&maxAllowableOffset=0.0005
+accessed: 2026-12-24
+status: official (New Jersey Office of GIS / NJGIN Government Boundaries Layer 8)

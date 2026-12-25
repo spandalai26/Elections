@@ -1,0 +1,3 @@
+source: https://mapsdep.nj.gov/arcgis/rest/services/Features/Utilities/MapServer/10/query?where=1%3D1&outFields=NAME,LABEL,TYPE,PARENT&outSR=4326&f=geojson&geometryPrecision=4&maxAllowableOffset=0.001
+accessed: 2026-12-24
+status: official (NJDEP / NJBPU Electric Utilities Territory Map Layer 10)

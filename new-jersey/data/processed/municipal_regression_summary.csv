@@ -1,0 +1,83 @@
+model_key,model_label,outcome,n,r2,adj_r2,term,label,group,coef,se_hc1,t_stat,p_value,sig,pts_per_sd,std_beta
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,intercept,Intercept,Baseline,-12.3984,2.6835,-4.62,0.0,True,,
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,hispanic_pct,% Hispanic,Demographics,-0.3214,0.0225,-14.28,0.0,True,-5.03,-0.759
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,asian_pct,% Asian (non-Hisp.),Demographics,-0.205,0.0163,-12.59,0.0,True,-2.28,-0.344
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,black_pct,% Black (non-Hisp.),Demographics,0.0085,0.0195,0.43,0.66365,False,0.11,0.016
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,college_pct,% College Degree (BA+),Socioeconomic,0.0961,0.0213,4.52,1e-05,True,1.7,0.256
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,income_10k,Median Income ($10k),Socioeconomic,-0.1783,0.0746,-2.39,0.01684,True,-0.77,-0.116
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,out_of_state_commute_pct,% Out-of-State Commuters,Commuting,-0.0813,0.0391,-2.08,0.03745,True,-0.59,-0.088
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,median_age,Median Age (years),Demographics,0.1506,0.0272,5.53,0.0,True,0.89,0.134
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,effective_tax_rate_2025,2025 Effective Tax Rate,Pocketbook,1.8099,0.7037,2.57,0.01011,True,1.01,0.152
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,is_jcpl,JCP&L Territory (vs. PSE&G),Utilities,-1.1282,0.4907,-2.3,0.02149,True,-0.53,-0.079
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,is_ace,ACE Territory (vs. PSE&G),Utilities,-0.4901,0.464,-1.06,0.29083,False,-0.16,-0.025
+trump_20_24,2020→2024 President (Trump Shift),swing_pres20_to_pres24,561,0.7671,0.7625,is_reco,RECO Territory (vs. PSE&G),Utilities,-1.8882,0.5615,-3.36,0.00077,True,-0.3,-0.045
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,intercept,Intercept,Baseline,10.6937,7.1635,1.49,0.13548,False,,
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,hispanic_pct,% Hispanic,Demographics,0.3748,0.0463,8.1,0.0,True,5.87,0.608
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,asian_pct,% Asian (non-Hisp.),Demographics,0.2694,0.0382,7.05,0.0,True,2.99,0.31
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,black_pct,% Black (non-Hisp.),Demographics,-0.0543,0.0284,-1.91,0.05571,False,-0.7,-0.072
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,college_pct,% College Degree (BA+),Socioeconomic,-0.1143,0.028,-4.08,4e-05,True,-2.02,-0.209
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,income_10k,Median Income ($10k),Socioeconomic,-0.4402,0.12,-3.67,0.00024,True,-1.9,-0.197
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,out_of_state_commute_pct,% Out-of-State Commuters,Commuting,-0.0088,0.0473,-0.19,0.85234,False,-0.06,-0.007
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,median_age,Median Age (years),Demographics,-0.0041,0.1083,-0.04,0.97016,False,-0.02,-0.002
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,effective_tax_rate_2025,2025 Effective Tax Rate,Pocketbook,0.76,0.4963,1.53,0.12568,False,0.42,0.044
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,is_jcpl,JCP&L Territory (vs. PSE&G),Utilities,-2.4089,0.6329,-3.81,0.00014,True,-1.12,-0.116
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,is_ace,ACE Territory (vs. PSE&G),Utilities,-2.3142,0.9171,-2.52,0.01162,True,-0.77,-0.08
+stage1_24_25,Act I: 2024→2025 Governor Snapback,swing_pres24_to_gov25,561,0.8099,0.8061,is_reco,RECO Territory (vs. PSE&G),Utilities,-3.8217,1.1482,-3.33,0.00087,True,-0.6,-0.063
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,intercept,Intercept,Baseline,54.8618,20.2351,2.71,0.0067,True,,
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,hispanic_pct,% Hispanic,Demographics,-0.1898,0.0727,-2.61,0.00906,True,-2.97,-0.347
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,asian_pct,% Asian (non-Hisp.),Demographics,-0.059,0.0379,-1.56,0.11942,False,-0.66,-0.077
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,black_pct,% Black (non-Hisp.),Demographics,-0.2722,0.0595,-4.57,0.0,True,-3.5,-0.409
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,college_pct,% College Degree (BA+),Socioeconomic,-0.1098,0.0343,-3.2,0.00139,True,-1.94,-0.226
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,income_10k,Median Income ($10k),Socioeconomic,0.0042,0.2612,0.02,0.98716,False,0.02,0.002
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,out_of_state_commute_pct,% Out-of-State Commuters,Commuting,0.0091,0.07,0.13,0.89667,False,0.07,0.008
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,median_age,Median Age (years),Demographics,-0.6879,0.3383,-2.03,0.04201,True,-4.06,-0.475
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,effective_tax_rate_2025,2025 Effective Tax Rate,Pocketbook,-1.7854,1.0689,-1.67,0.09486,False,-0.99,-0.116
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_jcpl,JCP&L Territory (vs. PSE&G),Utilities,1.2056,0.6865,1.76,0.07908,False,0.56,0.066
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_ace,ACE Territory (vs. PSE&G),Utilities,-0.3796,0.7913,-0.48,0.63143,False,-0.13,-0.015
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_reco,RECO Territory (vs. PSE&G),Utilities,0.4928,1.1599,0.42,0.67097,False,0.08,0.009
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_lakewood_corridor,Ocean Vaad Corridor (4 towns),Local Split,20.0217,9.765,2.05,0.04033,True,3.49,0.408
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_nj05_bergen,Bergen NJ-05 Towns,Local Split,3.4519,1.5308,2.25,0.02413,True,0.91,0.107
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_monmouth_nj06_shore,Monmouth NJ-06 Shore Split,Local Split,-7.5149,5.2555,-1.43,0.15274,False,-0.44,-0.052
+stage2_sen_25_26,Act II: 2025→2026 Senate Surge (with Split Controls),swing_gov25_to_sen26,561,0.554,0.5417,is_essex_nj11_affluent,Essex NJ-11 Suburbs,Local Split,2.5493,2.0178,1.26,0.20645,False,0.24,0.028
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,intercept,Intercept,Baseline,20.452,4.1523,4.93,0.0,True,,
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,hispanic_pct,% Hispanic,Demographics,-0.007,0.0408,-0.17,0.86284,False,-0.09,-0.015
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,asian_pct,% Asian (non-Hisp.),Demographics,0.0312,0.042,0.74,0.45745,False,0.35,0.056
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,black_pct,% Black (non-Hisp.),Demographics,-0.2125,0.0275,-7.72,0.0,True,-2.62,-0.418
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,college_pct,% College Degree (BA+),Socioeconomic,-0.1388,0.0468,-2.96,0.00305,True,-2.41,-0.384
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,income_10k,Median Income ($10k),Socioeconomic,0.1954,0.176,1.11,0.26674,False,0.83,0.133
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,out_of_state_commute_pct,% Out-of-State Commuters,Commuting,0.3606,0.1023,3.53,0.00042,True,2.28,0.363
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,median_age,Median Age (years),Demographics,-0.1471,0.0677,-2.17,0.02983,True,-0.86,-0.138
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,effective_tax_rate_2025,2025 Effective Tax Rate,Pocketbook,0.0431,0.4682,0.09,0.92674,False,0.02,0.004
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,is_jcpl,JCP&L Territory (vs. PSE&G),Utilities,0.3099,0.876,0.35,0.72353,False,0.15,0.023
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,is_ace,ACE Territory (vs. PSE&G),Utilities,-0.9824,0.8428,-1.17,0.24375,False,-0.34,-0.054
+stage2_hse_25_26,Act II Clean: 2025→2026 Contested House Wave,swing_gov25_to_house26,548,0.2401,0.2245,is_reco,RECO Territory (vs. PSE&G),Utilities,4.9116,1.3305,3.69,0.00022,True,0.81,0.128
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,intercept,Intercept,Baseline,44.3255,16.3162,2.72,0.00659,True,,
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,hispanic_pct,% Hispanic,Demographics,-0.2097,0.0626,-3.35,0.00081,True,-3.28,-0.431
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,asian_pct,% Asian (non-Hisp.),Demographics,-0.017,0.0378,-0.45,0.65178,False,-0.19,-0.025
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,black_pct,% Black (non-Hisp.),Demographics,-0.2879,0.0507,-5.68,0.0,True,-3.7,-0.486
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,college_pct,% College Degree (BA+),Socioeconomic,-0.0294,0.0364,-0.81,0.41931,False,-0.52,-0.068
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,income_10k,Median Income ($10k),Socioeconomic,-0.2575,0.2301,-1.12,0.26305,False,-1.11,-0.146
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,out_of_state_commute_pct,% Out-of-State Commuters,Commuting,-0.0539,0.0711,-0.76,0.44854,False,-0.39,-0.051
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,median_age,Median Age (years),Demographics,-0.5019,0.2732,-1.84,0.06624,False,-2.97,-0.389
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,effective_tax_rate_2025,2025 Effective Tax Rate,Pocketbook,0.5239,0.6992,0.75,0.45371,False,0.29,0.038
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_jcpl,JCP&L Territory (vs. PSE&G),Utilities,-0.9865,0.784,-1.26,0.20826,False,-0.46,-0.06
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_ace,ACE Territory (vs. PSE&G),Utilities,-2.6986,0.9429,-2.86,0.00421,True,-0.9,-0.117
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_reco,RECO Territory (vs. PSE&G),Utilities,-1.6817,1.1762,-1.43,0.15277,False,-0.27,-0.035
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_lakewood_corridor,Ocean Vaad Corridor (4 towns),Local Split,12.3262,8.1906,1.5,0.13235,False,2.15,0.282
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_nj05_bergen,Bergen NJ-05 Towns,Local Split,-5.1319,1.4972,-3.43,0.00061,True,-1.36,-0.178
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_monmouth_nj06_shore,Monmouth NJ-06 Shore Split,Local Split,-14.6718,4.0013,-3.67,0.00025,True,-0.87,-0.114
+booker_20_26,Same-Candidate: 2020→2026 Booker vs. Booker,swing_sen20_to_sen26,561,0.4769,0.4625,is_essex_nj11_affluent,Essex NJ-11 Suburbs,Local Split,-6.009,1.8737,-3.21,0.00134,True,-0.56,-0.073
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,intercept,Intercept,Baseline,22.8133,5.17,4.41,1e-05,True,,
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,hispanic_pct,% Hispanic,Demographics,-0.0213,0.0412,-0.52,0.60552,False,-0.28,-0.045
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,asian_pct,% Asian (non-Hisp.),Demographics,0.0544,0.0418,1.3,0.19324,False,0.61,0.097
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,black_pct,% Black (non-Hisp.),Demographics,-0.2137,0.03,-7.13,0.0,True,-2.64,-0.421
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,college_pct,% College Degree (BA+),Socioeconomic,-0.1223,0.0487,-2.51,0.01212,True,-2.12,-0.338
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,income_10k,Median Income ($10k),Socioeconomic,0.1244,0.1796,0.69,0.48869,False,0.53,0.085
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,out_of_state_commute_pct,% Out-of-State Commuters,Commuting,0.3748,0.1032,3.63,0.00028,True,2.37,0.378
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,median_age,Median Age (years),Demographics,-0.1533,0.0698,-2.2,0.02813,True,-0.9,-0.144
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,effective_tax_rate_2025,2025 Effective Tax Rate,Pocketbook,0.2474,0.5196,0.48,0.63407,False,0.14,0.022
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,is_jcpl,JCP&L Territory (vs. PSE&G),Utilities,-0.0025,0.8799,-0.0,0.9977,False,-0.0,-0.0
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,is_ace,ACE Territory (vs. PSE&G),Utilities,-0.7836,0.9864,-0.79,0.42698,False,-0.27,-0.043
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,is_reco,RECO Territory (vs. PSE&G),Utilities,4.2864,1.4073,3.05,0.00232,True,0.7,0.112
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,turnout_change_25_to_26,2025→2026 Turnout Δ (pts),Turnout,-0.0206,0.0913,-0.23,0.82179,False,-0.09,-0.014
+stage2_hse_turnout,Act II House + Turnout & Mail-In Controls,swing_gov25_to_house26,548,0.256,0.2378,vbm_26_share_pct,2026 Mail-In Ballot Share (%),Turnout,-0.1179,0.0408,-2.89,0.00385,True,-0.93,-0.149

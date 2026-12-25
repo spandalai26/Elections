@@ -1,0 +1,565 @@
+mun_code,geoid,county,county_fips,archetype_key,archetype_label,mun_label,mun_short,mun_type,cds_2026,electric_utility,sq_miles,centroid_lon,centroid_lat
+0101,3400100100,ATLANTIC,34001,south_swing,South Jersey swing / rural,Absecon City,Absecon City,City,NJ-02,ACE,7.22,-74.4991,39.42571
+0102,3400102080,ATLANTIC,34001,south_swing,South Jersey swing / rural,Atlantic City,Atlantic City,City,NJ-02,ACE,15.9,-74.43527,39.3655
+0103,3400107810,ATLANTIC,34001,south_swing,South Jersey swing / rural,Brigantine City,Brigantine City,City,NJ-02,ACE,10.700000000000001,-74.41032,39.38091
+0104,3400108680,ATLANTIC,34001,south_swing,South Jersey swing / rural,Buena Borough,Buena,Borough,NJ-02,ACE,7.57,-74.94476,39.52827
+0105,3400108710,ATLANTIC,34001,south_swing,South Jersey swing / rural,Buena Vista Township,Buena Vista,Township,NJ-02,ACE,41.57,-74.88825,39.51502
+0106,3400115160,ATLANTIC,34001,south_swing,South Jersey swing / rural,Corbin City,Corbin City,City,NJ-02,ACE,8.97,-74.75913,39.30942
+0107,3400120350,ATLANTIC,34001,south_swing,South Jersey swing / rural,Egg Harbor City,Egg Harbor City,City,NJ-02,ACE,11.38,-74.59806,39.56301
+0108,3400120290,ATLANTIC,34001,south_swing,South Jersey swing / rural,Egg Harbor Township,Egg Harbor,Township,NJ-02,ACE,75.53,-74.6224,39.38902
+0109,3400121870,ATLANTIC,34001,south_swing,South Jersey swing / rural,Estell Manor City,Estell Manor City,City,NJ-02,ACE,55.18,-74.78191,39.36064
+0110,3400123940,ATLANTIC,34001,south_swing,South Jersey swing / rural,Folsom Borough,Folsom,Borough,NJ-02,ACE,8.5,-74.84245,39.59289
+0111,3400125560,ATLANTIC,34001,south_swing,South Jersey swing / rural,Galloway Township,Galloway,Township,NJ-02,ACE,111.28,-74.52659,39.50146
+0112,3400129280,ATLANTIC,34001,south_swing,South Jersey swing / rural,Hamilton Township,Hamilton,Township,NJ-02,ACE,112.92,-74.74349,39.49282
+0113,3400129430,ATLANTIC,34001,south_swing,South Jersey swing / rural,Hammonton Town,Hammonton,Town,NJ-02,ACE,41.31,-74.76785,39.65716
+0114,3400140530,ATLANTIC,34001,south_swing,South Jersey swing / rural,Linwood City,Linwood City,City,NJ-02,ACE,4.36,-74.57188,39.34394
+0115,3400141370,ATLANTIC,34001,south_swing,South Jersey swing / rural,Longport Borough,Longport,Borough,NJ-02,ACE,0.59,-74.52542,39.31388
+0116,3400143890,ATLANTIC,34001,south_swing,South Jersey swing / rural,Margate City,Margate City,City,NJ-02,ACE,1.6300000000000001,-74.50642,39.33033
+0117,3400149410,ATLANTIC,34001,south_swing,South Jersey swing / rural,Mullica Township,Mullica,Township,NJ-02,ACE,56.83,-74.6813,39.59689
+0118,3400152950,ATLANTIC,34001,south_swing,South Jersey swing / rural,Northfield City,Northfield City,City,NJ-02,ACE,3.61,-74.55434,39.37181
+0119,3400159640,ATLANTIC,34001,south_swing,South Jersey swing / rural,Pleasantville City,Pleasantville City,City,NJ-02,ACE,7.26,-74.51852,39.39561
+0120,3400160600,ATLANTIC,34001,south_swing,South Jersey swing / rural,Port Republic City,Port Republic City,City,NJ-02,ACE,8.55,-74.48784,39.53063
+0121,3400168430,ATLANTIC,34001,south_swing,South Jersey swing / rural,Somers Point City,Somers Point City,City,NJ-02,ACE,4.97,-74.60467,39.32017
+0122,3400175620,ATLANTIC,34001,south_swing,South Jersey swing / rural,Ventnor City,Ventnor City,City,NJ-02,ACE,2.54,-74.48553,39.34032
+0123,3400180330,ATLANTIC,34001,south_swing,South Jersey swing / rural,Weymouth Township,Weymouth,Township,NJ-02,ACE,12.16,-74.81238,39.41348
+0201,3400300700,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Allendale Borough,Allendale,Borough,NJ-05,RECO,3.11,-74.13333,41.03319
+0202,3400301090,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Alpine Borough,Alpine,Borough,NJ-05,RECO,6.390000000000001,-73.92405,40.96443
+0203,3400305170,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Bergenfield Borough,Bergenfield,Borough,NJ-05,PSE&G,2.9,-73.99826,40.92357
+0204,3400306490,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Bogota Borough,Bogota,Borough,NJ-05,PSE&G,0.79,-74.02947,40.87522
+0205,3400310480,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Carlstadt Borough,Carlstadt,Borough,NJ-09,PSE&G,4.2,-74.06376,40.82613
+0206,3400313570,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Cliffside Park Borough,Cliffside Park,Borough,NJ-09,PSE&G,0.9500000000000001,-73.98794,40.82213
+0207,3400313810,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Closter Borough,Closter,Borough,NJ-05,RECO,3.29,-73.96056,40.97335
+0208,3400315820,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Cresskill Borough,Cresskill,Borough,NJ-05,RECO,2.07,-73.9596,40.94055
+0209,3400317530,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Demarest Borough,Demarest,Borough,NJ-05,RECO,2.07,-73.95672,40.95509
+0210,3400318400,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Dumont Borough,Dumont,Borough,NJ-05,PSE&G,1.95,-73.9923,40.94522
+0211,3400321300,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Elmwood Park Borough,Elmwood Park,Borough,NJ-09,PSE&G,2.73,-74.12006,40.90498
+0212,3400319510,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,East Rutherford Borough,East Rutherford,Borough,NJ-09,PSE&G,4.04,-74.08606,40.81908
+0213,3400320020,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Edgewater Borough,Edgewater,Borough,NJ-09,PSE&G,0.96,-73.97854,40.82281
+0214,3400321450,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Emerson Borough,Emerson,Borough,NJ-05,PSE&G,2.41,-74.02394,40.97485
+0215,3400321480,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Englewood City,Englewood City,City,NJ-05,PSE&G,4.94,-73.97359,40.89168
+0216,3400321510,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Englewood Cliffs Borough,Englewood Cliffs,Borough,NJ-05,PSE&G,2.08,-73.9506,40.88395
+0217,3400322470,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Fair Lawn Borough,Fair Lawn,Borough,NJ-05,PSE&G,5.21,-74.11771,40.93591
+0218,3400322560,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Fairview Borough,Fairview,Borough,NJ-09,PSE&G,0.84,-74.00215,40.81818
+0219,3400324420,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Fort Lee Borough,Fort Lee,Borough,NJ-05,PSE&G,2.5,-73.97345,40.85046
+0220,3400324990,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Franklin Lakes Borough,Franklin Lakes,Borough,NJ-09,RECO,9.870000000000001,-74.2083,41.00865
+0221,3400325770,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Garfield City,Garfield City,City,NJ-09,PSE&G,2.19,-74.10847,40.87916
+0222,3400326640,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Glen Rock Borough,Glen Rock,Borough,NJ-05,PSE&G,2.71,-74.12489,40.96012
+0223,3400328680,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Hackensack City,Hackensack City,City,NJ-05,PSE&G,4.34,-74.04613,40.88901
+0224,3400330150,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Harrington Park Borough,Harrington Park,Borough,NJ-05,RECO,2.06,-73.9803,40.98994
+0225,3400330420,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Hasbrouck Heights Borough,Hasbrouck Heights,Borough,NJ-09,PSE&G,1.53,-74.07414,40.8619
+0226,3400330540,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Haworth Borough,Haworth,Borough,NJ-05,PSE&G,2.34,-73.99763,40.96232
+0227,3400331920,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Hillsdale Borough,Hillsdale,Borough,NJ-05,PSE&G,2.93,-74.04399,41.00744
+0228,3400332310,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Ho-Ho-Kus Borough,Ho-Ho-Kus,Borough,NJ-05,PSE&G,1.75,-74.09724,41.00006
+0229,3400340020,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Leonia Borough,Leonia,Borough,NJ-05,PSE&G,1.62,-73.98983,40.86382
+0230,3400340680,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Little Ferry Borough,Little Ferry,Borough,NJ-09,PSE&G,1.67,-74.03936,40.84688
+0231,3400341100,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Lodi Borough,Lodi,Borough,NJ-09,PSE&G,2.29,-74.08153,40.87839
+0232,3400342090,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Lyndhurst Township,Lyndhurst,Township,NJ-09,PSE&G,4.96,-74.11197,40.79975
+0233,3400342750,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Mahwah Township,Mahwah,Township,NJ-05,RECO,25.88,-74.1857,41.08157
+0234,3400344880,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Maywood Borough,Maywood,Borough,NJ-05+NJ-09,PSE&G,1.28,-74.06339,40.90243
+0235,3400346110,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Midland Park Borough,Midland Park,Borough,NJ-05,PSE&G,1.58,-74.14108,40.99517
+0236,3400347610,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Montvale Borough,Montvale,Borough,NJ-05,RECO,4.03,-74.04981,41.0529
+0237,3400347700,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Moonachie Borough,Moonachie,Borough,NJ-09,PSE&G,1.74,-74.059,40.84085
+0238,3400351660,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,New Milford Borough,New Milford,Borough,NJ-05,PSE&G,2.32,-74.0196,40.93358
+0239,3400352320,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,North Arlington Borough,North Arlington,Borough,NJ-09,PSE&G,2.5300000000000002,-74.12705,40.78724
+0240,3400353430,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Northvale Borough,Northvale,Borough,NJ-05,RECO,1.26,-73.95048,41.01008
+0241,3400353610,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Norwood Borough,Norwood,Borough,NJ-05,RECO,2.79,-73.951,40.99331
+0242,3400353850,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Oakland Borough,Oakland,Borough,NJ-09,RECO,8.76,-74.24078,41.0313
+0243,3400354870,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Old Tappan Borough,Old Tappan,Borough,NJ-05,RECO,4.16,-73.98556,41.01639
+0244,3400354990,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Oradell Borough,Oradell,Borough,NJ-05,PSE&G,2.5500000000000003,-74.03133,40.95625
+0245,3400355770,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Palisades Park Borough,Palisades Park,Borough,NJ-05,PSE&G,1.28,-73.99659,40.84714
+0246,3400355950,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Paramus Borough,Paramus,Borough,NJ-05,PSE&G,10.5,-74.07117,40.94555
+0247,3400356130,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Park Ridge Borough,Park Ridge,Borough,NJ-05,Municipal,2.62,-74.04236,41.03532
+0248,3400361680,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Ramsey Borough,Ramsey,Borough,NJ-05,RECO,5.57,-74.14532,41.05947
+0249,3400362910,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Ridgefield Borough,Ridgefield,Borough,NJ-09,PSE&G,2.85,-74.01338,40.83151
+0250,3400362940,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Ridgefield Park Village,Ridgefield Park,Village,NJ-05,PSE&G,1.92,-74.02013,40.85449
+0251,3400363000,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Ridgewood Village,Ridgewood,Village,NJ-05,PSE&G,5.8,-74.11268,40.98222
+0252,3400363360,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,River Edge Borough,River Edge,Borough,NJ-05,PSE&G,1.8800000000000001,-74.0387,40.92688
+0253,3400363690,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,River Vale Township,River Vale,Township,NJ-05,PSE&G,4.3100000000000005,-74.00803,41.01373
+0254,3400363990,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Rochelle Park Township,Rochelle Park,Township,NJ-09,PSE&G,1.02,-74.07909,40.90693
+0255,3400364170,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Rockleigh Borough,Rockleigh,Borough,NJ-05,RECO,1.01,-73.9327,41.00262
+0256,3400365280,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Rutherford Borough,Rutherford,Borough,NJ-09,PSE&G,2.89,-74.10601,40.82067
+0257,3400365340,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Saddle Brook Township,Saddle Brook,Township,NJ-09,PSE&G,2.74,-74.09544,40.90325
+0258,3400365400,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Saddle River Borough,Saddle River,Borough,NJ-05,RECO,4.96,-74.09552,41.02723
+0259,3400368970,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,South Hackensack Township,South Hackensack,Township,NJ-09,PSE&G,0.74,-74.04792,40.8648
+0260,3400372360,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Teaneck Township,Teaneck,Township,NJ-05,PSE&G,6.23,-74.01066,40.88995
+0261,3400372420,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Tenafly Borough,Tenafly,Borough,NJ-05,PSE&G,4.55,-73.95665,40.91899
+0262,3400372480,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Teterboro Borough,Teterboro,Borough,NJ-09,PSE&G,1.11,-74.05939,40.85796
+0263,3400375140,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Upper Saddle River Borough,Upper Saddle River,Borough,NJ-05,RECO,5.2700000000000005,-74.09845,41.06334
+0264,3400376400,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Waldwick Borough,Waldwick,Borough,NJ-05,PSE&G,2.06,-74.1258,41.01331
+0265,3400376490,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Wallington Borough,Wallington,Borough,NJ-09,PSE&G,1.04,-74.10689,40.85363
+0266,3400377135,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Washington Township,Washington,Township,NJ-05,PSE&G,3.0,-74.06351,40.98855
+0267,3400380270,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Westwood Borough,Westwood,Borough,NJ-05,PSE&G,2.3000000000000003,-74.03081,40.98782
+0268,3400382300,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Woodcliff Lake Borough,Woodcliff Lake,Borough,NJ-05,PSE&G,3.54,-74.06026,41.02531
+0269,3400382570,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Wood-Ridge Borough,Wood-Ridge,Borough,NJ-09,PSE&G,1.1,-74.0878,40.85082
+0270,3400383050,BERGEN,34003,affluent_suburbs,Affluent educated suburbs,Wyckoff Township,Wyckoff,Township,NJ-05,RECO,6.640000000000001,-74.16756,40.99894
+0301,3400503370,BURLINGTON,34005,philly_suburbs,Philly suburbs,Bass River Township,Bass River,Township,NJ-03,ACE,78.34,-74.44442,39.66446
+0302,3400505740,BURLINGTON,34005,philly_suburbs,Philly suburbs,Beverly City,Beverly City,City,NJ-03,PSE&G,0.76,-74.92228,40.06368
+0303,3400506670,BURLINGTON,34005,philly_suburbs,Philly suburbs,Bordentown City,Bordentown City,City,NJ-03,PSE&G,0.96,-74.70864,40.1493
+0304,3400506700,BURLINGTON,34005,philly_suburbs,Philly suburbs,Bordentown Township,Bordentown,Township,NJ-03,PSE&G,9.26,-74.72886,40.12034
+0305,3400508920,BURLINGTON,34005,philly_suburbs,Philly suburbs,Burlington City,Burlington City,City,NJ-03,PSE&G,3.77,-74.85333,40.07394
+0306,3400508950,BURLINGTON,34005,philly_suburbs,Philly suburbs,Burlington Township,Burlington,Township,NJ-03,PSE&G,14.07,-74.83886,40.0632
+0307,3400512670,BURLINGTON,34005,philly_suburbs,Philly suburbs,Chesterfield Township,Chesterfield,Township,NJ-03,PSE&G,21.46,-74.64597,40.11655
+0308,3400512940,BURLINGTON,34005,philly_suburbs,Philly suburbs,Cinnaminson Township,Cinnaminson,Township,NJ-03,PSE&G,7.95,-74.99252,39.99925
+0309,3400517080,BURLINGTON,34005,philly_suburbs,Philly suburbs,Delanco Township,Delanco,Township,NJ-03,PSE&G,3.42,-74.94227,40.04826
+0310,3400517440,BURLINGTON,34005,philly_suburbs,Philly suburbs,Delran Township,Delran,Township,NJ-03,PSE&G,7.25,-74.94836,40.01576
+0311,3400518790,BURLINGTON,34005,philly_suburbs,Philly suburbs,Eastampton Township,Eastampton,Township,NJ-03,PSE&G,5.8100000000000005,-74.75534,40.00099
+0312,3400520050,BURLINGTON,34005,philly_suburbs,Philly suburbs,Edgewater Park Township,Edgewater Park,Township,NJ-03,PSE&G,3.08,-74.91207,40.05331
+0313,3400522110,BURLINGTON,34005,philly_suburbs,Philly suburbs,Evesham Township,Evesham,Township,NJ-03,PSE&G,29.580000000000002,-74.89482,39.86047
+0314,3400523250,BURLINGTON,34005,philly_suburbs,Philly suburbs,Fieldsboro Borough,Fieldsboro,Borough,NJ-03,PSE&G,0.35000000000000003,-74.73028,40.13585
+0315,3400523850,BURLINGTON,34005,philly_suburbs,Philly suburbs,Florence Township,Florence,Township,NJ-03,PSE&G,10.23,-74.78821,40.09683
+0316,3400529010,BURLINGTON,34005,philly_suburbs,Philly suburbs,Hainesport Township,Hainesport,Township,NJ-03,PSE&G,6.78,-74.83679,39.97629
+0317,3400542060,BURLINGTON,34005,philly_suburbs,Philly suburbs,Lumberton Township,Lumberton,Township,NJ-03,PSE&G,13.01,-74.80357,39.95687
+0318,3400543290,BURLINGTON,34005,philly_suburbs,Philly suburbs,Mansfield Township,Mansfield,Township,NJ-03,PSE&G,21.900000000000002,-74.71481,40.08527
+0319,3400543740,BURLINGTON,34005,philly_suburbs,Philly suburbs,Maple Shade Township,Maple Shade,Township,NJ-01,PSE&G,3.8200000000000003,-74.99499,39.95201
+0320,3400545120,BURLINGTON,34005,philly_suburbs,Philly suburbs,Medford Township,Medford,Township,NJ-03,PSE&G,39.800000000000004,-74.82255,39.86366
+0321,3400545210,BURLINGTON,34005,philly_suburbs,Philly suburbs,Medford Lakes Borough,Medford Lakes,Borough,NJ-03,PSE&G,1.26,-74.81621,39.84969
+0322,3400547880,BURLINGTON,34005,philly_suburbs,Philly suburbs,Moorestown Township,Moorestown,Township,NJ-03,PSE&G,14.96,-74.94145,39.97823
+0323,3400548900,BURLINGTON,34005,philly_suburbs,Philly suburbs,Mount Holly Township,Mount Holly,Township,NJ-03,PSE&G,2.87,-74.78628,39.995
+0324,3400549020,BURLINGTON,34005,philly_suburbs,Philly suburbs,Mount Laurel Township,Mount Laurel,Township,NJ-03,PSE&G,21.98,-74.90475,39.94813
+0325,3400551510,BURLINGTON,34005,philly_suburbs,Philly suburbs,New Hanover Township,New Hanover,Township,NJ-03,JCP&L,22.62,-74.57421,40.01581
+0326,3400553070,BURLINGTON,34005,philly_suburbs,Philly suburbs,North Hanover Township,North Hanover,Township,NJ-03,JCP&L,17.5,-74.58692,40.07986
+0327,3400555800,BURLINGTON,34005,philly_suburbs,Philly suburbs,Palmyra Borough,Palmyra,Borough,NJ-01,PSE&G,2.61,-75.03199,40.00225
+0328,3400557480,BURLINGTON,34005,philly_suburbs,Philly suburbs,Pemberton Borough,Pemberton Borough,Borough,NJ-03,Municipal,0.62,-74.68568,39.97138
+0329,3400557510,BURLINGTON,34005,philly_suburbs,Philly suburbs,Pemberton Township,Pemberton Township,Township,NJ-03,JCP&L,62.75,-74.60082,39.95636
+0330,3400563510,BURLINGTON,34005,philly_suburbs,Philly suburbs,Riverside Township,Riverside,Township,NJ-03,PSE&G,1.6300000000000001,-74.95649,40.03532
+0331,3400563660,BURLINGTON,34005,philly_suburbs,Philly suburbs,Riverton Borough,Riverton,Borough,NJ-03,PSE&G,0.96,-75.01232,40.00955
+0332,3400566810,BURLINGTON,34005,philly_suburbs,Philly suburbs,Shamong Township,Shamong,Township,NJ-03,ACE,45.03,-74.72707,39.77808
+0333,3400568610,BURLINGTON,34005,philly_suburbs,Philly suburbs,Southampton Township,Southampton,Township,NJ-03,PSE&G,44.4,-74.71708,39.91374
+0334,3400569990,BURLINGTON,34005,philly_suburbs,Philly suburbs,Springfield Township,Springfield,Township,NJ-03,PSE&G,29.560000000000002,-74.71011,40.03691
+0335,3400572060,BURLINGTON,34005,philly_suburbs,Philly suburbs,Tabernacle Township,Tabernacle,Township,NJ-03,ACE,49.56,-74.6552,39.8193
+0336,3400577150,BURLINGTON,34005,philly_suburbs,Philly suburbs,Washington Township,Washington,Township,NJ-03,ACE,104.79,-74.57157,39.68591
+0337,3400578200,BURLINGTON,34005,philly_suburbs,Philly suburbs,Westampton Township,Westampton,Township,NJ-03,PSE&G,11.09,-74.8211,40.017
+0338,3400581440,BURLINGTON,34005,philly_suburbs,Philly suburbs,Willingboro Township,Willingboro,Township,NJ-03,PSE&G,8.11,-74.88758,40.02849
+0339,3400582420,BURLINGTON,34005,philly_suburbs,Philly suburbs,Woodland Township,Woodland,Township,NJ-03,ACE,94.43,-74.51592,39.84161
+0340,3400582960,BURLINGTON,34005,philly_suburbs,Philly suburbs,Wrightstown Borough,Wrightstown,Borough,NJ-03,JCP&L,1.78,-74.63209,40.02678
+0401,3400702200,CAMDEN,34007,philly_suburbs,Philly suburbs,Audubon Borough,Audubon,Borough,NJ-01,PSE&G,1.49,-75.07229,39.89064
+0402,3400702230,CAMDEN,34007,philly_suburbs,Philly suburbs,Audubon Park Borough,Audubon Park,Borough,NJ-01,PSE&G,0.16,-75.08898,39.8969
+0403,3400703250,CAMDEN,34007,philly_suburbs,Philly suburbs,Barrington Borough,Barrington,Borough,NJ-01,PSE&G,1.57,-75.05137,39.86903
+0404,3400704750,CAMDEN,34007,philly_suburbs,Philly suburbs,Bellmawr Borough,Bellmawr,Borough,NJ-01,PSE&G,3.09,-75.09404,39.8666
+0405,3400705440,CAMDEN,34007,philly_suburbs,Philly suburbs,Berlin Borough,Berlin Borough,Borough,NJ-01,ACE,3.61,-74.93744,39.79149
+0406,3400705470,CAMDEN,34007,philly_suburbs,Philly suburbs,Berlin Township,Berlin Township,Township,NJ-01,ACE,3.33,-74.92569,39.80539
+0407,3400708170,CAMDEN,34007,philly_suburbs,Philly suburbs,Brooklawn Borough,Brooklawn,Borough,NJ-01,PSE&G,0.53,-75.12055,39.8787
+0408,3400710000,CAMDEN,34007,philly_suburbs,Philly suburbs,Camden City,Camden City,City,NJ-01,PSE&G,10.46,-75.10515,39.93541
+0409,3400712280,CAMDEN,34007,philly_suburbs,Philly suburbs,Cherry Hill Township,Cherry Hill,Township,NJ-01,PSE&G,24.17,-74.99462,39.90344
+0410,3400712550,CAMDEN,34007,philly_suburbs,Philly suburbs,Chesilhurst Borough,Chesilhurst,Borough,NJ-01,ACE,1.72,-74.87854,39.73065
+0411,3400713420,CAMDEN,34007,philly_suburbs,Philly suburbs,Clementon Borough,Clementon,Borough,NJ-01,ACE,1.95,-74.98512,39.80466
+0412,3400714260,CAMDEN,34007,philly_suburbs,Philly suburbs,Collingswood Borough,Collingswood,Borough,NJ-01,PSE&G,1.93,-75.07583,39.91606
+0413,3400726070,CAMDEN,34007,philly_suburbs,Philly suburbs,Gibbsboro Borough,Gibbsboro,Borough,NJ-01,ACE,2.19,-74.96571,39.8332
+0414,3400726820,CAMDEN,34007,philly_suburbs,Philly suburbs,Gloucester City,Gloucester City,City,NJ-01,PSE&G,2.79,-75.11502,39.89206
+0415,3400726760,CAMDEN,34007,philly_suburbs,Philly suburbs,Gloucester Township,Gloucester,Township,NJ-01,ACE,23.28,-75.0362,39.7923
+0416,3400728740,CAMDEN,34007,philly_suburbs,Philly suburbs,Haddon Township,Haddon,Township,NJ-01,PSE&G,2.82,-75.05515,39.90837
+0417,3400728770,CAMDEN,34007,philly_suburbs,Philly suburbs,Haddonfield Borough,Haddonfield,Borough,NJ-01,PSE&G,2.84,-75.03452,39.89553
+0418,3400728800,CAMDEN,34007,philly_suburbs,Philly suburbs,Haddon Heights Borough,Haddon Heights,Borough,NJ-01,PSE&G,1.57,-75.0645,39.87911
+0419,3400732220,CAMDEN,34007,philly_suburbs,Philly suburbs,Hi-Nella Borough,Hi-Nella,Borough,NJ-01,PSE&G,0.22,-75.02194,39.83662
+0420,3400739210,CAMDEN,34007,philly_suburbs,Philly suburbs,Laurel Springs Borough,Laurel Springs,Borough,NJ-01,ACE,0.46,-75.00522,39.82139
+0421,3400739420,CAMDEN,34007,philly_suburbs,Philly suburbs,Lawnside Borough,Lawnside,Borough,NJ-01,PSE&G,1.42,-75.02896,39.8673
+0422,3400740440,CAMDEN,34007,philly_suburbs,Philly suburbs,Lindenwold Borough,Lindenwold,Borough,NJ-01,ACE,3.94,-74.98984,39.81725
+0423,3400742630,CAMDEN,34007,philly_suburbs,Philly suburbs,Magnolia Borough,Magnolia,Borough,NJ-01,PSE&G,0.97,-75.03637,39.85616
+0424,3400745510,CAMDEN,34007,philly_suburbs,Philly suburbs,Merchantville Borough,Merchantville,Borough,NJ-01,PSE&G,0.59,-75.05051,39.95024
+0425,3400748750,CAMDEN,34007,philly_suburbs,Philly suburbs,Mount Ephraim Borough,Mount Ephraim,Borough,NJ-01,PSE&G,0.9,-75.09168,39.88064
+0426,3400753880,CAMDEN,34007,philly_suburbs,Philly suburbs,Oaklyn Borough,Oaklyn,Borough,NJ-01,PSE&G,0.7000000000000001,-75.08127,39.9024
+0427,3400757660,CAMDEN,34007,philly_suburbs,Philly suburbs,Pennsauken Township,Pennsauken,Township,NJ-01,PSE&G,12.17,-75.04978,39.96371
+0428,3400758770,CAMDEN,34007,philly_suburbs,Philly suburbs,Pine Hill Borough,Pine Hill,Borough,NJ-01,ACE,4.94,-74.98572,39.78799
+0430,3400765160,CAMDEN,34007,philly_suburbs,Philly suburbs,Runnemede Borough,Runnemede,Borough,NJ-01,PSE&G,2.1,-75.0739,39.85213
+0431,3400768340,CAMDEN,34007,philly_suburbs,Philly suburbs,Somerdale Borough,Somerdale,Borough,NJ-01,PSE&G,1.3800000000000001,-75.02175,39.84544
+0432,3400771220,CAMDEN,34007,philly_suburbs,Philly suburbs,Stratford Borough,Stratford,Borough,NJ-01,ACE,1.57,-75.01546,39.82899
+0433,3400772240,CAMDEN,34007,philly_suburbs,Philly suburbs,Tavistock Borough,Tavistock,Borough,NJ-01,PSE&G,0.27,-75.02716,39.87574
+0434,3400776220,CAMDEN,34007,philly_suburbs,Philly suburbs,Voorhees Township,Voorhees,Township,NJ-01,ACE,11.620000000000001,-74.95503,39.84509
+0435,3400777630,CAMDEN,34007,philly_suburbs,Philly suburbs,Waterford Township,Waterford,Township,NJ-01,ACE,36.2,-74.82075,39.74151
+0436,3400781740,CAMDEN,34007,philly_suburbs,Philly suburbs,Winslow Township,Winslow,Township,NJ-01,ACE,58.230000000000004,-74.90291,39.70268
+0437,3400782450,CAMDEN,34007,philly_suburbs,Philly suburbs,Woodlynne Borough,Woodlynne,Borough,NJ-01,PSE&G,0.22,-75.09554,39.91671
+0501,3400902320,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Avalon Borough,Avalon,Borough,NJ-02,ACE,4.96,-74.72831,39.09442
+0502,3400910270,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Cape May City,Cape May City,City,NJ-02,ACE,2.88,-74.90558,38.93934
+0503,3400910330,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Cape May Point Borough,Cape May Point,Borough,NJ-02,ACE,0.3,-74.96525,38.9373
+0504,3400917560,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Dennis Township,Dennis,Township,NJ-02,ACE,63.78,-74.82417,39.20724
+0505,3400941610,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Lower Township,Lower,Township,NJ-02,ACE,31.01,-74.9148,38.99408
+0506,3400945810,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Middle Township,Middle,Township,NJ-02,ACE,82.71000000000001,-74.84942,39.09204
+0507,3400953490,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,North Wildwood City,North Wildwood City,City,NJ-02,ACE,2.48,-74.79943,39.00254
+0508,3400954360,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Ocean City,Ocean City,City,NJ-02,ACE,11.8,-74.60631,39.25619
+0509,3400966390,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Sea Isle City,Sea Isle City,City,NJ-02,ACE,2.75,-74.69737,39.15104
+0510,3400971010,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Stone Harbor Borough,Stone Harbor,Borough,NJ-02,ACE,2.31,-74.7631,39.04884
+0511,3400974810,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Upper Township,Upper,Township,NJ-02,ACE,68.41,-74.73714,39.26032
+0512,3400978530,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,West Cape May Borough,West Cape May,Borough,NJ-02,ACE,1.18,-74.93787,38.94229
+0513,3400980210,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,West Wildwood Borough,West Wildwood,Borough,NJ-02,ACE,0.36,-74.82489,39.00077
+0514,3400981170,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Wildwood City,Wildwood City,City,NJ-02,ACE,1.6500000000000001,-74.81845,38.98741
+0515,3400981200,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Wildwood Crest Borough,Wildwood Crest,Borough,NJ-02,ACE,1.48,-74.83757,38.97041
+0516,3400981890,CAPE MAY,34009,shore_exurban_r,Shore / exurban R,Woodbine Borough,Woodbine,Borough,NJ-02,ACE,8.01,-74.80955,39.22835
+0601,3401107600,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Bridgeton City,Bridgeton City,City,NJ-02,ACE,6.49,-75.22008,39.42842
+0602,3401114710,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Commercial Township,Commercial,Township,NJ-02,ACE,34.1,-75.03955,39.28287
+0603,3401116900,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Deerfield Township,Deerfield,Township,NJ-02,ACE,16.87,-75.13704,39.46424
+0604,3401118220,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Downe Township,Downe,Township,NJ-02,ACE,53.2,-75.1333,39.29065
+0605,3401122350,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Fairfield Township,Fairfield,Township,NJ-02,ACE,43.57,-75.23583,39.37803
+0606,3401128170,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Greenwich Township,Greenwich,Township,NJ-02,ACE,18.5,-75.36438,39.3971
+0607,3401133120,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Hopewell Township,Hopewell,Township,NJ-02,ACE,30.89,-75.27837,39.43953
+0608,3401139450,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Lawrence Township,Lawrence,Township,NJ-02,ACE,38.33,-75.18633,39.33602
+0609,3401144580,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Maurice River Township,Maurice River,Township,NJ-02,ACE,94.95,-74.93186,39.31173
+0610,3401146680,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Millville City,Millville City,City,NJ-02,ACE,44.5,-75.05687,39.39103
+0611,3401167020,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Shiloh Borough,Shiloh,Borough,NJ-02,ACE,1.2,-75.29678,39.45955
+0612,3401171160,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Stow Creek Township,Stow Creek,Township,NJ-02,ACE,18.8,-75.34941,39.45547
+0613,3401174870,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Upper Deerfield Township,Upper Deerfield,Township,NJ-02,ACE,31.38,-75.21579,39.49361
+0614,3401176070,CUMBERLAND,34011,diverse_hubs,Diverse / immigrant hubs,Vineland City,Vineland City,City,NJ-02,Municipal,68.98,-74.99818,39.46533
+0701,3401304695,ESSEX,34013,urban_core,Urban core,Belleville Township,Belleville,Township,NJ-11,PSE&G,3.36,-74.16204,40.79497
+0702,3401306260,ESSEX,34013,urban_core,Urban core,Bloomfield Township,Bloomfield,Township,NJ-11,PSE&G,5.36,-74.18688,40.80979
+0703,3401309250,ESSEX,34013,urban_core,Urban core,Caldwell Borough,Caldwell,Borough,NJ-10,PSE&G,1.18,-74.2777,40.83892
+0704,3401311200,ESSEX,34013,urban_core,Urban core,Cedar Grove Township,Cedar Grove,Township,NJ-11,PSE&G,4.36,-74.22873,40.85644
+0705,3401319390,ESSEX,34013,urban_core,Urban core,East Orange City,East Orange City,City,NJ-10,PSE&G,3.92,-74.21166,40.76507
+0706,3401321840,ESSEX,34013,urban_core,Urban core,Essex Fells Borough,Essex Fells,Borough,NJ-10,PSE&G,1.41,-74.2799,40.82704
+0707,3401322385,ESSEX,34013,urban_core,Urban core,Fairfield Township,Fairfield,Township,NJ-11,PSE&G,10.34,-74.30411,40.88286
+0708,3401326610,ESSEX,34013,urban_core,Urban core,Glen Ridge Borough,Glen Ridge,Borough,NJ-11,PSE&G,1.27,-74.20421,40.80421
+0709,3401334450,ESSEX,34013,urban_core,Urban core,Irvington Township,Irvington,Township,NJ-10,PSE&G,2.91,-74.23177,40.72432
+0710,3401340890,ESSEX,34013,urban_core,Urban core,Livingston Township,Livingston,Township,NJ-11,PSE&G,14.120000000000001,-74.32892,40.78551
+0711,3401343800,ESSEX,34013,urban_core,Urban core,Maplewood Township,Maplewood,Township,NJ-11,PSE&G,3.87,-74.27126,40.73318
+0712,3401346380,ESSEX,34013,urban_core,Urban core,Millburn Township,Millburn,Township,NJ-11,JCP&L,9.88,-74.32401,40.73935
+0713,3401347500,ESSEX,34013,urban_core,Urban core,Montclair Township,Montclair,Township,NJ-10+NJ-11,PSE&G,6.24,-74.21105,40.82536
+0714,3401351000,ESSEX,34013,urban_core,Urban core,Newark City,Newark City,City,NJ-08+NJ-10,PSE&G,26.21,-74.17529,40.72595
+0715,3401352620,ESSEX,34013,urban_core,Urban core,North Caldwell Borough,North Caldwell,Borough,NJ-11,PSE&G,3.0700000000000003,-74.25759,40.86295
+0716,3401353680,ESSEX,34013,urban_core,Urban core,Nutley Township,Nutley,Township,NJ-11,PSE&G,3.41,-74.15743,40.81928
+0717,3401313045,ESSEX,34013,urban_core,Urban core,City of Orange Township,City of Orange,City,NJ-10,PSE&G,2.21,-74.23473,40.76825
+0718,3401364590,ESSEX,34013,urban_core,Urban core,Roseland Borough,Roseland,Borough,NJ-11,PSE&G,3.68,-74.30881,40.821
+0719,3401369274,ESSEX,34013,urban_core,Urban core,South Orange Village Township,South Orange Village,Township,NJ-11,PSE&G,2.84,-74.26001,40.74905
+0720,3401375815,ESSEX,34013,urban_core,Urban core,Verona Township,Verona,Township,NJ-10,PSE&G,2.8000000000000003,-74.24315,40.83221
+0721,3401378510,ESSEX,34013,urban_core,Urban core,West Caldwell Township,West Caldwell,Township,NJ-11,PSE&G,5.0600000000000005,-74.29674,40.84905
+0722,3401379800,ESSEX,34013,urban_core,Urban core,West Orange Township,West Orange,Township,NJ-10,PSE&G,12.11,-74.26271,40.78932
+0801,3401513360,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Clayton Borough,Clayton,Borough,NJ-02,ACE,7.25,-75.07827,39.66273
+0802,3401517710,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Deptford Township,Deptford,Township,NJ-01,PSE&G,17.57,-75.11814,39.81572
+0803,3401519180,GLOUCESTER,34015,philly_suburbs,Philly suburbs,East Greenwich Township,East Greenwich,Township,NJ-01+NJ-02,ACE,14.92,-75.23967,39.79035
+0804,3401521060,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Elk Township,Elk,Township,NJ-02,ACE,19.32,-75.15314,39.66551
+0805,3401524840,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Franklin Township,Franklin,Township,NJ-02,ACE,56.370000000000005,-75.01893,39.59539
+0806,3401526340,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Glassboro Borough,Glassboro,Borough,NJ-01,ACE,9.36,-75.11122,39.70135
+0807,3401528185,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Greenwich Township,Greenwich,Township,NJ-02,ACE,11.69,-75.28414,39.82566
+0808,3401530180,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Harrison Township,Harrison,Township,NJ-02,ACE,19.01,-75.2074,39.72669
+0809,3401541160,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Logan Township,Logan,Township,NJ-02,ACE,26.310000000000002,-75.35163,39.78842
+0810,3401543440,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Mantua Township,Mantua,Township,NJ-01,ACE,16.080000000000002,-75.16861,39.76187
+0811,3401547250,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Monroe Township,Monroe,Township,NJ-01,ACE,46.92,-74.9721,39.65988
+0812,3401549680,GLOUCESTER,34015,philly_suburbs,Philly suburbs,National Park Borough,National Park,Borough,NJ-01,PSE&G,1.45,-75.18205,39.86528
+0813,3401551390,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Newfield Borough,Newfield,Borough,NJ-02,ACE,1.74,-75.01663,39.54842
+0814,3401557150,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Paulsboro Borough,Paulsboro,Borough,NJ-01,ACE,2.66,-75.24066,39.83637
+0815,3401559070,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Pitman Borough,Pitman,Borough,NJ-01,ACE,2.25,-75.13059,39.73354
+0816,3401569030,GLOUCESTER,34015,philly_suburbs,Philly suburbs,South Harrison Township,South Harrison,Township,NJ-02,ACE,15.950000000000001,-75.25656,39.6969
+0817,3401571850,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Swedesboro Borough,Swedesboro,Borough,NJ-02,ACE,0.77,-75.3117,39.74585
+0818,3401577180,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Washington Township,Washington,Township,NJ-01,ACE,21.54,-75.07233,39.74694
+0819,3401578110,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Wenonah Borough,Wenonah,Borough,NJ-01,ACE,1.0,-75.14857,39.79131
+0820,3401578800,GLOUCESTER,34015,philly_suburbs,Philly suburbs,West Deptford Township,West Deptford,Township,NJ-01,PSE&G,17.84,-75.18448,39.83979
+0821,3401580120,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Westville Borough,Westville,Borough,NJ-01,PSE&G,1.36,-75.12798,39.86588
+0822,3401582120,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Woodbury City,Woodbury City,City,NJ-01,PSE&G,2.1,-75.15245,39.8379
+0823,3401582180,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Woodbury Heights Borough,Woodbury Heights,Borough,NJ-01,PSE&G,1.25,-75.15116,39.81604
+0824,3401582840,GLOUCESTER,34015,philly_suburbs,Philly suburbs,Woolwich Township,Woolwich,Township,NJ-02,ACE,21.38,-75.31687,39.74024
+0901,3401703580,HUDSON,34017,urban_core,Urban core,Bayonne City,Bayonne City,City,NJ-08,PSE&G,7.68,-74.11031,40.66511
+0902,3401719360,HUDSON,34017,urban_core,Urban core,East Newark Borough,East Newark,Borough,NJ-08,PSE&G,0.11,-74.16165,40.75103
+0903,3401728650,HUDSON,34017,urban_core,Urban core,Guttenberg Town,Guttenberg,Town,NJ-08,PSE&G,0.19,-74.00702,40.79364
+0904,3401730210,HUDSON,34017,urban_core,Urban core,Harrison Town,Harrison,Town,NJ-08,PSE&G,1.32,-74.1529,40.74359
+0905,3401732250,HUDSON,34017,urban_core,Urban core,Hoboken City,Hoboken City,City,NJ-08,PSE&G,1.23,-74.03218,40.74533
+0906,3401736000,HUDSON,34017,urban_core,Urban core,Jersey City,Jersey City,City,NJ-08+NJ-10,PSE&G,15.860000000000001,-74.06897,40.71885
+0907,3401736510,HUDSON,34017,urban_core,Urban core,Kearny Town,Kearny,Town,NJ-08+NJ-09,PSE&G,10.18,-74.12279,40.75416
+0908,3401752470,HUDSON,34017,urban_core,Urban core,North Bergen Township,North Bergen,Township,NJ-08,PSE&G,5.28,-74.02574,40.7935
+0909,3401766570,HUDSON,34017,urban_core,Urban core,Secaucus Town,Secaucus,Town,NJ-09,PSE&G,6.55,-74.06574,40.77996
+0910,3401774630,HUDSON,34017,urban_core,Urban core,Union City,Union City,City,NJ-08,PSE&G,1.28,-74.03233,40.76727
+0911,3401777930,HUDSON,34017,urban_core,Urban core,Weehawken Township,Weehawken,Township,NJ-08,PSE&G,0.79,-74.02071,40.76837
+0912,3401779610,HUDSON,34017,urban_core,Urban core,West New York Town,West New York,Town,NJ-08,PSE&G,0.99,-74.0123,40.78693
+1001,3401900550,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Alexandria Township,Alexandria,Township,NJ-07,JCP&L,27.740000000000002,-75.03096,40.58867
+1002,3401905650,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Bethlehem Township,Bethlehem,Township,NJ-07,JCP&L,20.76,-75.00906,40.66898
+1003,3401906370,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Bloomsbury Borough,Bloomsbury,Borough,NJ-07,JCP&L,0.98,-75.08407,40.65339
+1004,3401909280,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Califon Borough,Califon,Borough,NJ-07,JCP&L,0.98,-74.83715,40.71926
+1005,3401913720,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Clinton Town,Clinton Town,Town,NJ-07,JCP&L,1.43,-74.91241,40.63598
+1006,3401913750,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Clinton Township,Clinton Township,Township,NJ-07,JCP&L,33.910000000000004,-74.85488,40.63187
+1007,3401917170,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Delaware Township,Delaware,Township,NJ-07,JCP&L,37.03,-74.95344,40.44528
+1008,3401918820,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,East Amwell Township,East Amwell,Township,NJ-07,JCP&L,28.55,-74.82201,40.43467
+1009,3401923700,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Flemington Borough,Flemington,Borough,NJ-07,JCP&L,1.07,-74.85987,40.50864
+1010,3401924870,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Franklin Township,Franklin,Township,NJ-07,JCP&L,23.17,-74.93512,40.56624
+1011,3401925350,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Frenchtown Borough,Frenchtown,Borough,NJ-07,JCP&L,1.22,-75.05644,40.52732
+1012,3401926550,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Glen Gardner Borough,Glen Gardner,Borough,NJ-07,JCP&L,1.54,-74.93951,40.70038
+1013,3401929460,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Hampton Borough,Hampton,Borough,NJ-07,JCP&L,1.51,-74.96414,40.70684
+1014,3401931320,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,High Bridge Borough,High Bridge,Borough,NJ-07,JCP&L,2.43,-74.89404,40.66839
+1015,3401932460,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Holland Township,Holland,Township,NJ-07,JCP&L,23.94,-75.12152,40.59697
+1016,3401937065,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Kingwood Township,Kingwood,Township,NJ-07,JCP&L,35.63,-75.01866,40.49112
+1017,3401938610,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Lambertville City,Lambertville City,City,NJ-07,JCP&L,1.22,-74.94193,40.36884
+1018,3401939630,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Lebanon Borough,Lebanon Borough,Borough,NJ-07,JCP&L,0.9,-74.83504,40.64322
+1019,3401939660,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Lebanon Township,Lebanon Township,Township,NJ-07,JCP&L,31.67,-74.89028,40.72776
+1020,3401946260,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Milford Borough,Milford,Borough,NJ-07,JCP&L,1.27,-75.09144,40.56985
+1021,3401961920,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Raritan Township,Raritan,Township,NJ-07,JCP&L,37.64,-74.86601,40.50704
+1022,3401962250,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Readington Township,Readington,Township,NJ-07,JCP&L,47.83,-74.77958,40.58221
+1023,3401970980,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Stockton Borough,Stockton,Borough,NJ-07,JCP&L,0.61,-74.97558,40.40675
+1024,3401972510,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Tewksbury Township,Tewksbury,Township,NJ-07,JCP&L,31.75,-74.7783,40.69511
+1025,3401974420,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,Union Township,Union,Township,NJ-07,JCP&L,20.57,-74.96731,40.63384
+1026,3401978230,HUNTERDON,34019,affluent_suburbs,Affluent educated suburbs,West Amwell Township,West Amwell,Township,NJ-07,JCP&L,21.84,-74.8952,40.37924
+1101,3402119780,MERCER,34021,affluent_suburbs,Affluent educated suburbs,East Windsor Township,East Windsor,Township,NJ-03,JCP&L,15.65,-74.52922,40.26123
+1102,3402122185,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Ewing Township,Ewing,Township,NJ-12,PSE&G,15.55,-74.79987,40.2652
+1103,3402129310,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Hamilton Township,Hamilton,Township,NJ-03,PSE&G,40.230000000000004,-74.67566,40.20512
+1104,3402131620,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Hightstown Borough,Hightstown,Borough,NJ-03,JCP&L,1.26,-74.52525,40.26859
+1105,3402133150,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Hopewell Borough,Hopewell Borough,Borough,NJ-12,PSE&G,0.72,-74.76386,40.3893
+1106,3402133180,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Hopewell Township,Hopewell Township,Township,NJ-12,PSE&G,58.93,-74.80533,40.34671
+1107,3402139510,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Lawrence Township,Lawrence,Township,NJ-03,PSE&G,21.97,-74.72058,40.29538
+1108,3402157600,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Pennington Borough,Pennington,Borough,NJ-12,PSE&G,0.97,-74.79076,40.32637
+1111,3402174000,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Trenton City,Trenton City,City,NJ-12,PSE&G,8.23,-74.76225,40.22396
+1112,3402163850,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Robbinsville Township,Robbinsville,Township,NJ-03,JCP&L,20.57,-74.59095,40.22196
+1113,3402180240,MERCER,34021,affluent_suburbs,Affluent educated suburbs,West Windsor Township,West Windsor,Township,NJ-12,PSE&G,26.25,-74.62668,40.28968
+1114,3402160900,MERCER,34021,affluent_suburbs,Affluent educated suburbs,Princeton,Princeton,Borough,NJ-12,PSE&G,18.41,-74.66932,40.35619
+1201,3402310750,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Carteret Borough,Carteret,Borough,NJ-06,PSE&G,4.5,-74.22883,40.58455
+1202,3402315550,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Cranbury Township,Cranbury,Township,NJ-12,PSE&G,13.43,-74.52018,40.31124
+1203,3402318490,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Dunellen Borough,Dunellen,Borough,NJ-12,PSE&G,1.06,-74.46566,40.59034
+1204,3402319000,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,East Brunswick Township,East Brunswick,Township,NJ-12,PSE&G,22.41,-74.41804,40.42798
+1205,3402320230,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Edison Township,Edison,Township,NJ-06,PSE&G,30.64,-74.3694,40.53761
+1206,3402330840,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Helmetta Borough,Helmetta,Borough,NJ-12,JCP&L,0.87,-74.42396,40.37765
+1207,3402331470,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Highland Park Borough,Highland Park,Borough,NJ-06,PSE&G,1.82,-74.42837,40.50057
+1208,3402334890,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Jamesburg Borough,Jamesburg,Borough,NJ-12,JCP&L,0.89,-74.43981,40.3493
+1209,3402345690,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Metuchen Borough,Metuchen,Borough,NJ-06,PSE&G,2.83,-74.36284,40.54249
+1210,3402345900,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Middlesex Borough,Middlesex,Borough,NJ-12,PSE&G,3.5100000000000002,-74.50101,40.57447
+1211,3402346620,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Milltown Borough,Milltown,Borough,NJ-12,Municipal,1.59,-74.43509,40.45048
+1212,3402347280,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Monroe Township,Monroe,Township,NJ-12,JCP&L,42.160000000000004,-74.42878,40.31977
+1213,3402351210,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,New Brunswick City,New Brunswick City,City,NJ-06,PSE&G,5.75,-74.44672,40.48609
+1214,3402352560,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,North Brunswick Township,North Brunswick,Township,NJ-12,PSE&G,12.280000000000001,-74.47994,40.45054
+1215,3402354705,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Old Bridge Township,Old Bridge,Township,NJ-06+NJ-12,JCP&L,38.68,-74.313,40.39997
+1216,3402358200,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Perth Amboy City,Perth Amboy City,City,NJ-06,PSE&G,5.17,-74.27238,40.52196
+1217,3402359010,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Piscataway Township,Piscataway,Township,NJ-06,PSE&G,18.95,-74.46335,40.54683
+1218,3402359280,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Plainsboro Township,Plainsboro,Township,NJ-12,PSE&G,12.11,-74.58784,40.33773
+1219,3402365790,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Sayreville Borough,Sayreville,Borough,NJ-06,JCP&L,17.580000000000002,-74.32214,40.46388
+1220,3402368550,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,South Amboy City,South Amboy City,City,NJ-06,JCP&L,1.97,-74.2844,40.48299
+1221,3402368790,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,South Brunswick Township,South Brunswick,Township,NJ-12,PSE&G,41.0,-74.52542,40.38406
+1222,3402369390,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,South Plainfield Borough,South Plainfield,Borough,NJ-06,PSE&G,8.32,-74.41525,40.5748
+1223,3402369420,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,South River Borough,South River,Borough,NJ-12,Municipal,2.92,-74.37873,40.44546
+1224,3402369810,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Spotswood Borough,Spotswood,Borough,NJ-12,JCP&L,2.41,-74.39199,40.3948
+1225,3402382000,MIDDLESEX,34023,diverse_hubs,Diverse / immigrant hubs,Woodbridge Township,Woodbridge,Township,NJ-06,PSE&G,24.01,-74.29406,40.56265
+1301,3402500070,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Aberdeen Township,Aberdeen,Township,NJ-06,JCP&L,5.65,-74.21873,40.40342
+1302,3402500730,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Allenhurst Borough,Allenhurst,Borough,NJ-06,JCP&L,0.26,-74.00198,40.23623
+1303,3402500760,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Allentown Borough,Allentown,Borough,NJ-03,PSE&G,0.61,-74.58732,40.17772
+1304,3402501960,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Asbury Park City,Asbury Park City,City,NJ-06,JCP&L,1.52,-74.0115,40.22261
+1305,3402502110,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Atlantic Highlands Borough,Atlantic Highlands,Borough,NJ-06,JCP&L,1.23,-74.02992,40.41132
+1306,3402502440,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Avon-by-the-Sea Borough,Avon-by-the-Sea,Borough,NJ-04,JCP&L,0.49,-74.0159,40.19167
+1307,3402504930,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Belmar Borough,Belmar,Borough,NJ-04,JCP&L,1.48,-74.02115,40.17878
+1308,3402506970,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Bradley Beach Borough,Bradley Beach,Borough,NJ-06,JCP&L,0.64,-74.01238,40.20175
+1309,3402507750,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Brielle Borough,Brielle,Borough,NJ-04,JCP&L,2.25,-74.06448,40.10677
+1310,3402514560,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Colts Neck Township,Colts Neck,Township,NJ-04,JCP&L,31.75,-74.16801,40.29291
+1311,3402516660,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Deal Borough,Deal,Borough,NJ-06,JCP&L,1.2,-73.99801,40.24998
+1312,3402519840,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Eatontown Borough,Eatontown,Borough,NJ-04,JCP&L,5.89,-74.05577,40.29129
+1313,3402521570,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Englishtown Borough,Englishtown,Borough,NJ-03,JCP&L,0.59,-74.3607,40.29709
+1314,3402522440,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Fair Haven Borough,Fair Haven,Borough,NJ-06,JCP&L,2.08,-74.03829,40.35982
+1315,3402522950,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Farmingdale Borough,Farmingdale,Borough,NJ-04,JCP&L,0.52,-74.17005,40.19823
+1316,3402525200,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Freehold Borough,Freehold Borough,Borough,NJ-03,JCP&L,1.93,-74.27556,40.25951
+1317,3402525230,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Freehold Township,Freehold Township,Township,NJ-03+NJ-04,JCP&L,38.87,-74.29752,40.22491
+1318,3402530690,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Hazlet Township,Hazlet,Township,NJ-06,JCP&L,5.66,-74.17136,40.42643
+1319,3402531500,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Highlands Borough,Highlands,Borough,NJ-06,JCP&L,0.85,-73.99037,40.401
+1320,3402532640,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Holmdel Township,Holmdel,Township,NJ-03,JCP&L,18.06,-74.1725,40.37676
+1321,3402533300,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Howell Township,Howell,Township,NJ-04,JCP&L,61.17,-74.19745,40.18214
+1322,3402534200,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Interlaken Borough,Interlaken,Borough,NJ-06,JCP&L,0.39,-74.01635,40.2348
+1323,3402536480,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Keansburg Borough,Keansburg,Borough,NJ-06,JCP&L,1.21,-74.13111,40.44676
+1324,3402536810,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Keyport Borough,Keyport,Borough,NJ-06,JCP&L,1.44,-74.20088,40.43251
+1325,3402540770,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Little Silver Borough,Little Silver,Borough,NJ-06,JCP&L,3.18,-74.03874,40.33626
+1326,3402541010,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Loch Arbour Village,Loch Arbour,Village,NJ-06,JCP&L,0.11,-74.0013,40.23235
+1327,3402541310,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Long Branch City,Long Branch City,City,NJ-06,JCP&L,5.47,-73.99128,40.29572
+1328,3402542990,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Manalapan Township,Manalapan,Township,NJ-03,JCP&L,30.88,-74.34384,40.28032
+1329,3402543050,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Manasquan Borough,Manasquan,Borough,NJ-04,JCP&L,1.57,-74.04489,40.1191
+1330,3402544070,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Marlboro Township,Marlboro,Township,NJ-03,JCP&L,30.43,-74.25666,40.34268
+1331,3402544520,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Matawan Borough,Matawan,Borough,NJ-06,JCP&L,2.4,-74.23656,40.41276
+1332,3402545990,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Middletown Township,Middletown,Township,NJ-04+NJ-06,JCP&L,43.53,-74.09245,40.38464
+1333,3402546560,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Millstone Township,Millstone,Township,NJ-03,JCP&L,37.18,-74.43011,40.21231
+1334,3402547130,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Monmouth Beach Borough,Monmouth Beach,Borough,NJ-06,JCP&L,1.97,-73.98192,40.33277
+1335,3402549890,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Neptune Township,Neptune,Township,NJ-06,JCP&L,8.8,-74.05527,40.21257
+1336,3402549920,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Neptune City Borough,Neptune City,Borough,NJ-06,JCP&L,0.89,-74.03341,40.2005
+1337,3402554270,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Ocean Township,Ocean,Township,NJ-04,JCP&L,10.98,-74.0392,40.252
+1338,3402554570,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Oceanport Borough,Oceanport,Borough,NJ-06,JCP&L,4.09,-74.02167,40.31442
+1339,3402562430,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Red Bank Borough,Red Bank,Borough,NJ-06,JCP&L,2.16,-74.06722,40.34642
+1340,3402564410,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Roosevelt Borough,Roosevelt,Borough,NJ-03,JCP&L,1.94,-74.47295,40.22113
+1341,3402565130,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Rumson Borough,Rumson,Borough,NJ-06,JCP&L,7.09,-74.00705,40.36124
+1342,3402566240,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Sea Bright Borough,Sea Bright,Borough,NJ-06,JCP&L,1.22,-73.97417,40.37038
+1343,3402566330,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Sea Girt Borough,Sea Girt,Borough,NJ-04,JCP&L,1.12,-74.03564,40.13075
+1344,3402567350,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Shrewsbury Borough,Shrewsbury Borough,Borough,NJ-04,JCP&L,2.17,-74.0602,40.32491
+1345,3402567365,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Shrewsbury Township,Shrewsbury Township,Township,NJ-04,JCP&L,0.09,-74.07148,40.31327
+1346,3402537560,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Lake Como Borough,Lake Como,Borough,NJ-04,JCP&L,0.25,-74.0261,40.17051
+1347,3402570110,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Spring Lake Borough,Spring Lake,Borough,NJ-04,JCP&L,1.47,-74.02726,40.15381
+1348,3402570140,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Spring Lake Heights Borough,Spring Lake Heights,Borough,NJ-04,JCP&L,1.3,-74.04295,40.15227
+1349,3402573020,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Tinton Falls Borough,Tinton Falls,Borough,NJ-04,JCP&L,15.6,-74.09483,40.27064
+1350,3402574540,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Union Beach Borough,Union Beach,Borough,NJ-06,JCP&L,1.87,-74.17003,40.44544
+1351,3402574900,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Upper Freehold Township,Upper Freehold,Township,NJ-03,JCP&L,47.36,-74.52833,40.15522
+1352,3402576460,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,Wall Township,Wall,Township,NJ-04,JCP&L,31.7,-74.09488,40.1706
+1353,3402579310,MONMOUTH,34025,shore_exurban_r,Shore / exurban R,West Long Branch Borough,West Long Branch,Borough,NJ-06,JCP&L,2.89,-74.01858,40.28836
+1401,3402706610,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Boonton Town,Boonton Town,Town,NJ-11,JCP&L,2.48,-74.40501,40.9048
+1402,3402706640,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Boonton Township,Boonton Township,Township,NJ-11,JCP&L,8.49,-74.42526,40.93116
+1403,3402709040,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Butler Borough,Butler,Borough,NJ-11,Municipal,2.06,-74.34706,40.999
+1404,3402712100,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Chatham Borough,Chatham Borough,Borough,NJ-11,JCP&L,2.39,-74.38377,40.74051
+1405,3402712130,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Chatham Township,Chatham Township,Township,NJ-11,JCP&L,9.34,-74.42896,40.72727
+1406,3402712580,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Chester Borough,Chester Borough,Borough,NJ-07,JCP&L,1.59,-74.69217,40.78739
+1407,3402712610,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Chester Township,Chester Township,Township,NJ-07,JCP&L,29.21,-74.68456,40.77989
+1408,3402717650,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Denville Township,Denville,Township,NJ-11,JCP&L,12.73,-74.48926,40.88894
+1409,3402718070,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Dover Town,Dover,Town,NJ-11,JCP&L,2.72,-74.55966,40.88592
+1410,3402719210,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,East Hanover Township,East Hanover,Township,NJ-11,JCP&L,8.09,-74.36386,40.81918
+1411,3402723910,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Florham Park Borough,Florham Park,Borough,NJ-11,JCP&L,7.5600000000000005,-74.3955,40.77721
+1412,3402729550,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Hanover Township,Hanover,Township,NJ-11,JCP&L,10.74,-74.42868,40.8197
+1413,3402729700,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Harding Township,Harding,Township,NJ-11,JCP&L,20.56,-74.49992,40.74085
+1414,3402734980,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Jefferson Township,Jefferson,Township,NJ-11,JCP&L,42.78,-74.55311,41.00036
+1415,3402737110,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Kinnelon Borough,Kinnelon,Borough,NJ-11,Municipal,19.23,-74.38619,40.98471
+1416,3402740290,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Lincoln Park Borough,Lincoln Park,Borough,NJ-11,JCP&L,6.91,-74.30349,40.92389
+1417,3402742510,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Madison Borough,Madison,Borough,NJ-11,Municipal,4.22,-74.41719,40.75828
+1418,3402745330,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Mendham Borough,Mendham Borough,Borough,NJ-07,JCP&L,5.97,-74.60025,40.7687
+1419,3402745360,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Mendham Township,Mendham Township,Township,NJ-07+NJ-11,JCP&L,18.01,-74.64752,40.7439
+1420,3402746860,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Mine Hill Township,Mine Hill,Township,NJ-07,JCP&L,2.99,-74.59995,40.87827
+1421,3402747670,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Montville Township,Montville,Township,NJ-11,JCP&L,19.11,-74.3594,40.91345
+1422,3402748090,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Morris Township,Morris,Township,NJ-11,JCP&L,15.8,-74.49168,40.79604
+1423,3402748210,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Morris Plains Borough,Morris Plains,Borough,NJ-11,JCP&L,2.58,-74.47849,40.83571
+1424,3402748300,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Morristown Town,Morristown,Town,NJ-11,JCP&L,3.0,-74.47717,40.79658
+1425,3402748480,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Mountain Lakes Borough,Mountain Lakes,Borough,NJ-11,JCP&L,2.9,-74.44065,40.8907
+1426,3402748690,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Mount Arlington Borough,Mount Arlington,Borough,NJ-07,JCP&L,2.8000000000000003,-74.63905,40.919
+1427,3402749080,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Mount Olive Township,Mount Olive,Township,NJ-07,JCP&L,31.23,-74.74257,40.86622
+1428,3402750130,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Netcong Borough,Netcong,Borough,NJ-07,JCP&L,0.9500000000000001,-74.702,40.89846
+1429,3402756460,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Parsippany-Troy Hills Township,Parsippany-Troy Hills,Township,NJ-11,JCP&L,25.34,-74.42371,40.86014
+1430,3402741362,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Long Hill Township,Long Hill,Township,NJ-07,JCP&L,12.05,-74.48783,40.68375
+1431,3402758110,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Pequannock Township,Pequannock,Township,NJ-11,JCP&L,7.1000000000000005,-74.30407,40.96269
+1432,3402761890,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Randolph Township,Randolph,Township,NJ-11,JCP&L,21.150000000000002,-74.58186,40.84347
+1433,3402763300,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Riverdale Borough,Riverdale,Borough,NJ-11,JCP&L,2.06,-74.31237,40.9921
+1434,3402764050,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Rockaway Borough,Rockaway Borough,Borough,NJ-11,JCP&L,2.12,-74.51556,40.89692
+1435,3402764080,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Rockaway Township,Rockaway Township,Township,NJ-11,JCP&L,45.89,-74.49868,40.96035
+1436,3402764980,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Roxbury Township,Roxbury,Township,NJ-07,JCP&L,21.94,-74.65222,40.88213
+1437,3402775890,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Victory Gardens Borough,Victory Gardens,Borough,NJ-11,JCP&L,0.14,-74.54344,40.8761
+1438,3402777240,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Washington Township,Washington,Township,NJ-07,JCP&L,44.88,-74.79181,40.78772
+1439,3402780390,MORRIS,34027,affluent_suburbs,Affluent educated suburbs,Wharton Borough,Wharton,Borough,NJ-07,JCP&L,2.12,-74.58076,40.8998
+1501,3402903050,OCEAN,34029,shore_exurban_r,Shore / exurban R,Barnegat Township,Barnegat,Township,NJ-02,JCP&L,40.27,-74.21251,39.72505
+1502,3402903130,OCEAN,34029,shore_exurban_r,Shore / exurban R,Barnegat Light Borough,Barnegat Light,Borough,NJ-02,ACE,1.26,-74.10814,39.75271
+1503,3402903520,OCEAN,34029,shore_exurban_r,Shore / exurban R,Bay Head Borough,Bay Head,Borough,NJ-04,JCP&L,0.74,-74.0475,40.07062
+1504,3402903940,OCEAN,34029,shore_exurban_r,Shore / exurban R,Beach Haven Borough,Beach Haven,Borough,NJ-02,ACE,2.33,-74.24253,39.56
+1505,3402904180,OCEAN,34029,shore_exurban_r,Shore / exurban R,Beachwood Borough,Beachwood,Borough,NJ-04,JCP&L,2.77,-74.20225,39.92864
+1506,3402905305,OCEAN,34029,shore_exurban_r,Shore / exurban R,Berkeley Township,Berkeley,Township,NJ-02+NJ-04,JCP&L,54.14,-74.22327,39.92432
+1507,3402907420,OCEAN,34029,shore_exurban_r,Shore / exurban R,Brick Township,Brick,Township,NJ-04,JCP&L,32.410000000000004,-74.11744,40.06582
+1508,3402973125,OCEAN,34029,shore_exurban_r,Shore / exurban R,Toms River Township,Toms River,Township,NJ-04,JCP&L,52.7,-74.18063,39.99562
+1509,3402918670,OCEAN,34029,shore_exurban_r,Shore / exurban R,Eagleswood Township,Eagleswood,Township,NJ-02,ACE,18.94,-74.29919,39.65614
+1510,3402930390,OCEAN,34029,shore_exurban_r,Shore / exurban R,Harvey Cedars Borough,Harvey Cedars,Borough,NJ-02,ACE,1.32,-74.13928,39.69967
+1511,3402934530,OCEAN,34029,shore_exurban_r,Shore / exurban R,Island Heights Borough,Island Heights,Borough,NJ-04,JCP&L,0.9,-74.14568,39.94414
+1512,3402934680,OCEAN,34029,shore_exurban_r,Shore / exurban R,Jackson Township,Jackson,Township,NJ-04,JCP&L,100.63,-74.35784,40.09792
+1513,3402937380,OCEAN,34029,shore_exurban_r,Shore / exurban R,Lacey Township,Lacey,Township,NJ-02+NJ-04,JCP&L,99.67,-74.28801,39.86023
+1514,3402937770,OCEAN,34029,shore_exurban_r,Shore / exurban R,Lakehurst Borough,Lakehurst,Borough,NJ-04,JCP&L,0.98,-74.32007,40.01331
+1515,3402938550,OCEAN,34029,shore_exurban_r,Shore / exurban R,Lakewood Township,Lakewood,Township,NJ-04,JCP&L,25.09,-74.20311,40.07637
+1516,3402939390,OCEAN,34029,shore_exurban_r,Shore / exurban R,Lavallette Borough,Lavallette,Borough,NJ-04,JCP&L,1.03,-74.07177,39.96911
+1517,3402940560,OCEAN,34029,shore_exurban_r,Shore / exurban R,Little Egg Harbor Township,Little Egg Harbor,Township,NJ-02,ACE,73.97,-74.36345,39.63566
+1518,3402941250,OCEAN,34029,shore_exurban_r,Shore / exurban R,Long Beach Township,Long Beach,Township,NJ-02,ACE,23.54,-74.21213,39.60049
+1519,3402943140,OCEAN,34029,shore_exurban_r,Shore / exurban R,Manchester Township,Manchester,Township,NJ-04,JCP&L,82.43,-74.37326,39.96555
+1520,3402943380,OCEAN,34029,shore_exurban_r,Shore / exurban R,Mantoloking Borough,Mantoloking,Borough,NJ-04,JCP&L,0.63,-74.04986,40.04355
+1521,3402954300,OCEAN,34029,shore_exurban_r,Shore / exurban R,Ocean Township,Ocean,Township,NJ-02,ACE,31.63,-74.26008,39.79397
+1522,3402954450,OCEAN,34029,shore_exurban_r,Shore / exurban R,Ocean Gate Borough,Ocean Gate,Borough,NJ-04,JCP&L,0.54,-74.13518,39.9262
+1523,3402958590,OCEAN,34029,shore_exurban_r,Shore / exurban R,Pine Beach Borough,Pine Beach,Borough,NJ-04,JCP&L,0.65,-74.17,39.93576
+1524,3402959790,OCEAN,34029,shore_exurban_r,Shore / exurban R,Plumsted Township,Plumsted,Township,NJ-04,JCP&L,39.5,-74.48518,40.04688
+1525,3402959880,OCEAN,34029,shore_exurban_r,Shore / exurban R,Point Pleasant Borough,Point Pleasant,Borough,NJ-04,JCP&L,4.2,-74.07032,40.07709
+1526,3402959910,OCEAN,34029,shore_exurban_r,Shore / exurban R,Point Pleasant Beach Borough,Point Pleasant Beach,Borough,NJ-04,JCP&L,1.87,-74.04443,40.09121
+1527,3402966450,OCEAN,34029,shore_exurban_r,Shore / exurban R,Seaside Heights Borough,Seaside Heights,Borough,NJ-04,JCP&L,0.74,-74.0749,39.94302
+1528,3402966480,OCEAN,34029,shore_exurban_r,Shore / exurban R,Seaside Park Borough,Seaside Park,Borough,NJ-02+NJ-04,JCP&L,1.08,-74.07764,39.92609
+1529,3402967110,OCEAN,34029,shore_exurban_r,Shore / exurban R,Ship Bottom Borough,Ship Bottom,Borough,NJ-02,ACE,0.98,-74.18072,39.64679
+1530,3402969510,OCEAN,34029,shore_exurban_r,Shore / exurban R,South Toms River Borough,South Toms River,Borough,NJ-04,JCP&L,1.23,-74.20917,39.94153
+1531,3402970320,OCEAN,34029,shore_exurban_r,Shore / exurban R,Stafford Township,Stafford,Township,NJ-02,ACE,54.67,-74.28161,39.71118
+1532,3402971640,OCEAN,34029,shore_exurban_r,Shore / exurban R,Surf City Borough,Surf City,Borough,NJ-02,ACE,1.29,-74.16891,39.66153
+1533,3402974210,OCEAN,34029,shore_exurban_r,Shore / exurban R,Tuckerton Borough,Tuckerton,Borough,NJ-02,ACE,3.68,-74.33124,39.59791
+1601,3403106340,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Bloomingdale Borough,Bloomingdale,Borough,NJ-05,Municipal,9.24,-74.33182,41.03011
+1602,3403113690,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Clifton City,Clifton City,City,NJ-09,PSE&G,11.43,-74.15756,40.86304
+1603,3403129070,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Haledon Borough,Haledon,Borough,NJ-09,PSE&G,1.21,-74.18865,40.93633
+1604,3403130570,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Hawthorne Borough,Hawthorne,Borough,NJ-09,PSE&G,3.36,-74.15809,40.9578
+1605,3403140620,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Little Falls Township,Little Falls,Township,NJ-11,PSE&G,2.87,-74.21812,40.87627
+1606,3403153040,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,North Haledon Borough,North Haledon,Borough,NJ-09,PSE&G,3.52,-74.18446,40.96279
+1607,3403156550,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Passaic City,Passaic City,City,NJ-09,PSE&G,3.23,-74.12826,40.85745
+1608,3403157000,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Paterson City,Paterson City,City,NJ-09,PSE&G,8.69,-74.16244,40.91463
+1609,3403160090,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Pompton Lakes Borough,Pompton Lakes,Borough,NJ-09,JCP&L,3.12,-74.28597,41.00243
+1610,3403161170,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Prospect Park Borough,Prospect Park,Borough,NJ-09,PSE&G,0.46,-74.17359,40.93802
+1611,3403163150,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Ringwood Borough,Ringwood,Borough,NJ-05,RECO,28.48,-74.27478,41.10651
+1612,3403173140,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Totowa Borough,Totowa,Borough,NJ-11,PSE&G,4.07,-74.22142,40.90389
+1613,3403176730,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Wanaque Borough,Wanaque,Borough,NJ-05,JCP&L,9.32,-74.28996,41.04399
+1614,3403177840,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Wayne Township,Wayne,Township,NJ-09+NJ-11,PSE&G,25.16,-74.24534,40.9482
+1615,3403179460,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,West Milford Township,West Milford,Township,NJ-05,RECO,81.01,-74.39134,41.10609
+1616,3403182423,PASSAIC,34031,diverse_hubs,Diverse / immigrant hubs,Woodland Park Borough,Woodland Park,Borough,NJ-11,PSE&G,3.0700000000000003,-74.19447,40.8905
+1701,3403300880,SALEM,34033,south_swing,South Jersey swing / rural,Alloway Township,Alloway,Township,NJ-02,ACE,33.910000000000004,-75.31915,39.56124
+1702,3403310610,SALEM,34033,south_swing,South Jersey swing / rural,Carneys Point Township,Carneys Point,Township,NJ-02,ACE,17.71,-75.4469,39.69708
+1703,3403321240,SALEM,34033,south_swing,South Jersey swing / rural,Elmer Borough,Elmer,Borough,NJ-02,ACE,0.91,-75.17388,39.59185
+1704,3403321330,SALEM,34033,south_swing,South Jersey swing / rural,Elsinboro Township,Elsinboro,Township,NJ-02,ACE,13.15,-75.49554,39.54172
+1705,3403341640,SALEM,34033,south_swing,South Jersey swing / rural,Lower Alloways Creek Township,Lower Alloways Creek,Township,NJ-02,ACE,47.93,-75.42846,39.48274
+1706,3403343200,SALEM,34033,south_swing,South Jersey swing / rural,Mannington Township,Mannington,Township,NJ-02,ACE,37.85,-75.41388,39.61824
+1707,3403354810,SALEM,34033,south_swing,South Jersey swing / rural,Oldmans Township,Oldmans,Township,NJ-02,ACE,20.02,-75.41146,39.73689
+1708,3403357750,SALEM,34033,south_swing,South Jersey swing / rural,Penns Grove Borough,Penns Grove,Borough,NJ-02,ACE,0.89,-75.46902,39.72771
+1709,3403357870,SALEM,34033,south_swing,South Jersey swing / rural,Pennsville Township,Pennsville,Township,NJ-02,ACE,24.84,-75.51194,39.62825
+1710,3403358530,SALEM,34033,south_swing,South Jersey swing / rural,Pilesgrove Township,Pilesgrove,Township,NJ-02,ACE,35.14,-75.29629,39.60128
+1711,3403359130,SALEM,34033,south_swing,South Jersey swing / rural,Pittsgrove Township,Pittsgrove,Township,NJ-02,ACE,45.74,-75.12916,39.54051
+1712,3403361470,SALEM,34033,south_swing,South Jersey swing / rural,Quinton Township,Quinton,Township,NJ-02,ACE,24.25,-75.37124,39.52032
+1713,3403365490,SALEM,34033,south_swing,South Jersey swing / rural,Salem City,Salem City,City,NJ-02,ACE,2.75,-75.46955,39.56611
+1714,3403375110,SALEM,34033,south_swing,South Jersey swing / rural,Upper Pittsgrove Township,Upper Pittsgrove,Township,NJ-02,ACE,40.38,-75.21018,39.61162
+1715,3403382720,SALEM,34033,south_swing,South Jersey swing / rural,WoodsTown Borough,WoodsTown,Borough,NJ-02,ACE,1.61,-75.32518,39.65033
+1801,3403504450,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Bedminster Township,Bedminster,Township,NJ-07,JCP&L,26.36,-74.68237,40.66931
+1802,3403505560,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Bernards Township,Bernards,Township,NJ-07,JCP&L,24.330000000000002,-74.56776,40.67614
+1803,3403505590,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Bernardsville Borough,Bernardsville,Borough,NJ-07,JCP&L,12.91,-74.59183,40.72685
+1804,3403506790,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Bound Brook Borough,Bound Brook,Borough,NJ-12,PSE&G,1.69,-74.53834,40.56765
+1805,3403507180,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Branchburg Township,Branchburg,Township,NJ-07,JCP&L,20.26,-74.71404,40.56297
+1806,3403507720,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Bridgewater Township,Bridgewater,Township,NJ-07+NJ-12,PSE&G,32.34,-74.60766,40.59345
+1807,3403522890,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Far Hills Borough,Far Hills,Borough,NJ-07,JCP&L,4.92,-74.62582,40.69062
+1808,3403524900,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Franklin Township,Franklin,Township,NJ-12,PSE&G,46.87,-74.55163,40.47579
+1809,3403527510,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Green Brook Township,Green Brook,Township,NJ-07,PSE&G,4.4,-74.48256,40.6038
+1810,3403531890,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Hillsborough Township,Hillsborough,Township,NJ-07+NJ-12,PSE&G,55.120000000000005,-74.67414,40.49862
+1811,3403543620,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Manville Borough,Manville,Borough,NJ-12,PSE&G,2.44,-74.58922,40.54206
+1812,3403546590,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Millstone Borough,Millstone,Borough,NJ-12,PSE&G,0.6900000000000001,-74.59221,40.50023
+1813,3403547580,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Montgomery Township,Montgomery,Township,NJ-12,PSE&G,32.480000000000004,-74.67896,40.42602
+1814,3403553280,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,North Plainfield Borough,North Plainfield,Borough,NJ-12,PSE&G,2.82,-74.43854,40.62093
+1815,3403557300,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Peapack-Gladstone Borough,Peapack-Gladstone,Borough,NJ-07,JCP&L,5.7700000000000005,-74.65614,40.71682
+1816,3403561980,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Raritan Borough,Raritan,Borough,NJ-07,PSE&G,2.02,-74.64322,40.5731
+1817,3403564320,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Rocky Hill Borough,Rocky Hill,Borough,NJ-12,PSE&G,0.62,-74.64041,40.40015
+1818,3403568460,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Somerville Borough,Somerville,Borough,NJ-07,PSE&G,2.34,-74.60924,40.56956
+1819,3403568730,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,South Bound Brook Borough,South Bound Brook,Borough,NJ-12,PSE&G,0.73,-74.52804,40.55351
+1820,3403576940,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Warren Township,Warren,Township,NJ-07,JCP&L,19.64,-74.51466,40.63235
+1821,3403577600,SOMERSET,34035,affluent_suburbs,Affluent educated suburbs,Watchung Borough,Watchung,Borough,NJ-07,PSE&G,6.04,-74.43906,40.64319
+1901,3403701330,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Andover Borough,Andover Borough,Borough,NJ-07,JCP&L,1.36,-74.74286,40.98597
+1902,3403701360,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Andover Township,Andover Township,Township,NJ-05,JCP&L,20.75,-74.72827,41.02437
+1903,3403707300,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Branchville Borough,Branchville,Borough,NJ-05,JCP&L,0.59,-74.74942,41.14709
+1904,3403709160,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Byram Township,Byram,Township,NJ-07,JCP&L,22.71,-74.71834,40.95685
+1905,3403724810,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Frankford Township,Frankford,Township,NJ-05,JCP&L,35.29,-74.73823,41.16123
+1906,3403724930,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Franklin Borough,Franklin,Borough,NJ-05,JCP&L,4.42,-74.58855,41.11011
+1907,3403725140,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Fredon Township,Fredon,Township,NJ-07,JCP&L,17.91,-74.81518,41.02934
+1908,3403727420,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Green Township,Green,Township,NJ-07,JCP&L,16.29,-74.79773,40.97412
+1909,3403729220,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Hamburg Borough,Hamburg,Borough,NJ-05,JCP&L,1.16,-74.57341,41.1485
+1910,3403729490,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Hampton Township,Hampton,Township,NJ-05,JCP&L,25.47,-74.78233,41.10024
+1911,3403729850,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Hardyston Township,Hardyston,Township,NJ-05,JCP&L,32.63,-74.55983,41.12055
+1912,3403732910,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Hopatcong Borough,Hopatcong,Borough,NJ-07,JCP&L,12.41,-74.65924,40.95405
+1913,3403737440,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Lafayette Township,Lafayette,Township,NJ-05,JCP&L,17.97,-74.67565,41.11469
+1914,3403747430,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Montague Township,Montague,Township,NJ-05,JCP&L,46.64,-74.72906,41.29464
+1915,3403751930,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Newton Town,Newton,Town,NJ-05,JCP&L,3.38,-74.75268,41.05344
+1916,3403754660,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Ogdensburg Borough,Ogdensburg,Borough,NJ-07,JCP&L,2.24,-74.59719,41.07688
+1917,3403765700,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Sandyston Township,Sandyston,Township,NJ-05,JCP&L,42.07,-74.80725,41.21662
+1918,3403769690,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Sparta Township,Sparta,Township,NJ-07,JCP&L,38.78,-74.6266,41.04864
+1919,3403770380,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Stanhope Borough,Stanhope,Borough,NJ-07,JCP&L,2.09,-74.70271,40.91409
+1920,3403770890,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Stillwater Township,Stillwater,Township,NJ-07,JCP&L,28.240000000000002,-74.87024,41.07293
+1921,3403771670,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Sussex Borough,Sussex,Borough,NJ-05,JCP&L,0.62,-74.60781,41.20961
+1922,3403775740,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Vernon Township,Vernon,Township,NJ-05,JCP&L,69.95,-74.4859,41.19739
+1923,3403776640,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Walpack Township,Walpack,Township,NJ-07,JCP&L,24.93,-74.90965,41.12496
+1924,3403776790,SUSSEX,34037,shore_exurban_r,Shore / exurban R,Wantage Township,Wantage,Township,NJ-05,JCP&L,67.46000000000001,-74.62561,41.24277
+2001,3403905320,UNION,34039,urban_core,Urban core,Berkeley Heights Township,Berkeley Heights,Township,NJ-07,JCP&L,6.25,-74.42448,40.67637
+2002,3403913150,UNION,34039,urban_core,Urban core,Clark Township,Clark,Township,NJ-07,PSE&G,4.45,-74.31339,40.62031
+2003,3403915640,UNION,34039,urban_core,Urban core,Cranford Township,Cranford,Township,NJ-10,PSE&G,4.87,-74.30356,40.65648
+2004,3403921000,UNION,34039,urban_core,Urban core,Elizabeth City,Elizabeth City,City,NJ-08,PSE&G,13.91,-74.19384,40.66656
+2005,3403922860,UNION,34039,urban_core,Urban core,Fanwood Borough,Fanwood,Borough,NJ-07,PSE&G,1.33,-74.38578,40.64179
+2006,3403925800,UNION,34039,urban_core,Urban core,Garwood Borough,Garwood,Borough,NJ-10,PSE&G,0.64,-74.32306,40.65131
+2007,3403931980,UNION,34039,urban_core,Urban core,Hillside Township,Hillside,Township,NJ-10,PSE&G,2.7800000000000002,-74.22853,40.69612
+2008,3403936690,UNION,34039,urban_core,Urban core,Kenilworth Borough,Kenilworth,Borough,NJ-10,PSE&G,2.15,-74.28885,40.67821
+2009,3403940350,UNION,34039,urban_core,Urban core,Linden City,Linden City,City,NJ-07+NJ-10,PSE&G,11.06,-74.23896,40.62554
+2010,3403948510,UNION,34039,urban_core,Urban core,Mountainside Borough,Mountainside,Borough,NJ-07,PSE&G,4.03,-74.36007,40.68108
+2011,3403951810,UNION,34039,urban_core,Urban core,New Providence Borough,New Providence,Borough,NJ-07,JCP&L,3.7,-74.4035,40.69957
+2012,3403959190,UNION,34039,urban_core,Urban core,Plainfield City,Plainfield City,City,NJ-12,PSE&G,5.96,-74.41569,40.6154
+2013,3403961530,UNION,34039,urban_core,Urban core,Rahway City,Rahway City,City,NJ-07,PSE&G,4.04,-74.28079,40.6077
+2014,3403964620,UNION,34039,urban_core,Urban core,Roselle Borough,Roselle,Borough,NJ-10,PSE&G,2.64,-74.25994,40.6527
+2015,3403964650,UNION,34039,urban_core,Urban core,Roselle Park Borough,Roselle Park,Borough,NJ-10,PSE&G,1.22,-74.26654,40.66533
+2016,3403966060,UNION,34039,urban_core,Urban core,Scotch Plains Township,Scotch Plains,Township,NJ-07,PSE&G,9.05,-74.3738,40.63315
+2017,3403970020,UNION,34039,urban_core,Urban core,Springfield Township,Springfield,Township,NJ-07,JCP&L,5.16,-74.32538,40.69943
+2018,3403971430,UNION,34039,urban_core,Urban core,Summit City,Summit City,City,NJ-07,JCP&L,6.04,-74.36475,40.71537
+2019,3403974480,UNION,34039,urban_core,Urban core,Union Township,Union,Township,NJ-10,PSE&G,9.08,-74.26967,40.69536
+2020,3403979040,UNION,34039,urban_core,Urban core,Westfield Town,Westfield,Town,NJ-07,PSE&G,6.74,-74.34322,40.6516
+2021,3403981650,UNION,34039,urban_core,Urban core,Winfield Township,Winfield,Township,NJ-07,PSE&G,0.17,-74.28995,40.63482
+2101,3404100670,WARREN,34041,shore_exurban_r,Shore / exurban R,Allamuchy Township,Allamuchy,Township,NJ-07,JCP&L,20.27,-74.83006,40.9189
+2102,3404101030,WARREN,34041,shore_exurban_r,Shore / exurban R,Alpha Borough,Alpha,Borough,NJ-07,JCP&L,1.71,-75.15706,40.6598
+2103,3404104990,WARREN,34041,shore_exurban_r,Shore / exurban R,Belvidere Town,Belvidere,Town,NJ-07,JCP&L,1.48,-75.07253,40.82946
+2104,3404106160,WARREN,34041,shore_exurban_r,Shore / exurban R,Blairstown Township,Blairstown,Township,NJ-07,JCP&L,30.76,-74.99837,40.98128
+2105,3404124960,WARREN,34041,shore_exurban_r,Shore / exurban R,Franklin Township,Franklin,Township,NJ-07,JCP&L,23.51,-75.04948,40.71401
+2106,3404125320,WARREN,34041,shore_exurban_r,Shore / exurban R,Frelinghuysen Township,Frelinghuysen,Township,NJ-07,JCP&L,23.86,-74.89327,40.9631
+2107,3404128260,WARREN,34041,shore_exurban_r,Shore / exurban R,Greenwich Township,Greenwich,Township,NJ-07,JCP&L,10.59,-75.11209,40.6791
+2108,3404128710,WARREN,34041,shore_exurban_r,Shore / exurban R,Hackettstown Town,Hackettstown,Town,NJ-07,JCP&L,3.7,-74.82573,40.85396
+2109,3404129820,WARREN,34041,shore_exurban_r,Shore / exurban R,Hardwick Township,Hardwick,Township,NJ-07,JCP&L,38.980000000000004,-75.11017,40.97938
+2110,3404130090,WARREN,34041,shore_exurban_r,Shore / exurban R,Harmony Township,Harmony,Township,NJ-07,JCP&L,24.080000000000002,-75.12393,40.75245
+2111,3404133060,WARREN,34041,shore_exurban_r,Shore / exurban R,Hope Township,Hope,Township,NJ-07,JCP&L,18.29,-74.98034,40.90538
+2112,3404133930,WARREN,34041,shore_exurban_r,Shore / exurban R,Independence Township,Independence,Township,NJ-07,JCP&L,19.97,-74.87866,40.88007
+2113,3404137320,WARREN,34041,shore_exurban_r,Shore / exurban R,Knowlton Township,Knowlton,Township,NJ-07,JCP&L,25.41,-75.06113,40.93116
+2114,3404140110,WARREN,34041,shore_exurban_r,Shore / exurban R,Liberty Township,Liberty,Township,NJ-07,JCP&L,11.92,-74.95106,40.86647
+2115,3404141490,WARREN,34041,shore_exurban_r,Shore / exurban R,Lopatcong Township,Lopatcong,Township,NJ-07,JCP&L,7.37,-75.15465,40.70902
+2116,3404143320,WARREN,34041,shore_exurban_r,Shore / exurban R,Mansfield Township,Mansfield,Township,NJ-07,JCP&L,29.68,-74.91085,40.81022
+2117,3404155530,WARREN,34041,shore_exurban_r,Shore / exurban R,Oxford Township,Oxford,Township,NJ-07,JCP&L,6.05,-74.99489,40.8089
+2119,3404158350,WARREN,34041,shore_exurban_r,Shore / exurban R,Phillipsburg Town,Phillipsburg,Town,NJ-07,JCP&L,3.33,-75.18163,40.6895
+2120,3404159820,WARREN,34041,shore_exurban_r,Shore / exurban R,Pohatcong Township,Pohatcong,Township,NJ-07,JCP&L,13.71,-75.16136,40.6427
+2121,3404177270,WARREN,34041,shore_exurban_r,Shore / exurban R,Washington Borough,Washington Borough,Borough,NJ-07,JCP&L,1.96,-74.98245,40.75868
+2122,3404177300,WARREN,34041,shore_exurban_r,Shore / exurban R,Washington Township,Washington Township,Township,NJ-07,JCP&L,18.04,-74.98498,40.75456
+2123,3404180570,WARREN,34041,shore_exurban_r,Shore / exurban R,White Township,White,Township,NJ-07,JCP&L,27.8,-75.0405,40.82127

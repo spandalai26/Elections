@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inside New Jersey’s 564 Towns — Demographics, Taxes, Utilities &amp; Swings (2020–2026)</title>
+  <meta name="description" content="Interactive 564-municipality analysis connecting New Jersey's 2020–2026 certified town-level election swings to Census ACS demographics, commuter patterns, property taxes, electric utility territories, and four statewide ticket-splitting pockets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f1ec;
+      --ink: #1a1c1e;
+      --ink-muted: #555b62;
+      --border: #e2dfd7;
+      --dem: #1d5fa7;
+      --dem-soft: #e7f0fa;
+      --rep: #b8322a;
+      --rep-soft: #fbeae8;
+      --teal: #0f766e;
+      --teal-soft: #e6f6f4;
+      --split: #5b2c91;
+      --split-soft: #f2ecfa;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
+      --shadow: 0 2px 12px rgba(20, 24, 31, 0.06);
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Shared Series Navigation */
+    nav.series-nav {
+      background: #14171c;
+      color: #e6e8ec;
+      border-bottom: 1px solid #262b33;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .series-nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+    }
+
+    .series-brand {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .series-brand span {
+      color: #6ee7b7;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      margin-left: 5px;
+    }
+
+    .series-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .series-link {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .series-link:hover {
+      background: rgba(255, 255, 255, 0.09);
+      color: #ffffff;
+    }
+
+    .series-link.active {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .prose {
+      max-width: 760px;
+    }
+
+    /* Hero */
+    header.hero {
+      padding: 56px 0 36px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #effaf5 0%, var(--bg) 100%);
+    }
+
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.1rem, 4.6vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .dek {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.12rem, 2vw, 1.34rem);
+      line-height: 1.5;
+      color: var(--ink-muted);
+      margin: 0 0 24px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-bar strong { color: var(--ink); }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 28px 0 6px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.48rem;
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .kpi-value.dem { color: var(--dem); }
+    .kpi-value.rep { color: var(--rep); }
+    .kpi-value.teal { color: var(--teal); }
+    .kpi-value.split { color: var(--split); }
+    .kpi-value.amber { color: var(--amber); }
+    .kpi-value.emerald { color: var(--emerald); }
+
+    .kpi-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .kpi-sub {
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* Sections */
+    section.story-section {
+      padding: 46px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section.story-section:last-of-type { border-bottom: none; }
+
+    .section-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    h3 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.22rem;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+
+    p { margin: 0 0 16px; }
+
+    .pill-dem, .pill-rep, .pill-teal, .pill-split, .pill-amber, .pill-emerald {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82em;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .pill-dem { background: var(--dem-soft); color: var(--dem); }
+    .pill-rep { background: var(--rep-soft); color: var(--rep); }
+    .pill-teal { background: var(--teal-soft); color: var(--teal); }
+    .pill-split { background: var(--split-soft); color: var(--split); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber); }
+    .pill-emerald { background: var(--emerald-soft); color: var(--emerald); }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85em;
+      background: var(--surface-alt);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    .callout {
+      background: var(--emerald-soft);
+      border-left: 4px solid var(--emerald);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 18px 0 24px;
+      font-size: 0.93rem;
+    }
+
+    .callout.amber {
+      background: var(--amber-soft);
+      border-left-color: var(--amber);
+    }
+
+    .callout.split {
+      background: var(--split-soft);
+      border-left-color: var(--split);
+    }
+
+    /* Visualization Cards */
+    .viz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      margin: 22px 0;
+      box-shadow: var(--shadow);
+    }
+
+    .viz-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px 20px;
+      margin-bottom: 16px;
+    }
+
+    .viz-title {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      margin: 0 0 3px;
+    }
+
+    .viz-sub {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .btn {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .btn:hover { background: #e8e5dc; }
+    .btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn.btn-emerald.active { background: var(--emerald); border-color: var(--emerald); }
+    .btn.btn-dem.active { background: var(--dem); border-color: var(--dem); }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .input-box, .select-box {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.84rem;
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .input-box { min-width: 290px; flex: 1 1 290px; max-width: 400px; }
+
+    /* Map Grid */
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .map-frame {
+      height: 540px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      background: #eef3f7;
+    }
+
+    .detail-panel {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .dp-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .dp-title {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 2px 0 0;
+    }
+
+    .dp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .dp-stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 9px 10px;
+    }
+
+    .dp-stat-lbl {
+      font-size: 0.71rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .dp-stat-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.98rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      margin-top: 10px;
+    }
+
+    .legend-swatch {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      vertical-align: -2px;
+      margin-right: 4px;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+    }
+
+    /* Two-column Grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .cluster-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    .cluster-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--emerald);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .cluster-dir {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+
+    .cluster-headline {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .cluster-summary {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .mini-town-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 0;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+    }
+
+    .mini-town-row .mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      user-select: none;
+    }
+
+    th.sortable { cursor: pointer; }
+    th.sortable:hover { color: var(--ink); background: #eae7de; }
+    th.num, td.num { text-align: right; font-family: 'JetBrains Mono', monospace; }
+    tbody tr:hover { background: #f8f7f2; }
+
+    .svg-wrap { width: 100%; overflow-x: auto; }
+    svg text { font-family: 'Inter', sans-serif; }
+    svg text.mono { font-family: 'JetBrains Mono', monospace; }
+
+    .model-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding: 10px 14px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 0.82rem;
+      margin-bottom: 14px;
+    }
+
+    .model-meta-strip strong { font-family: 'JetBrains Mono', monospace; }
+
+    .floating-tip {
+      position: fixed;
+      pointer-events: none;
+      background: rgba(20, 23, 28, 0.96);
+      color: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 7px;
+      font-size: 0.79rem;
+      line-height: 1.45;
+      max-width: 280px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      transition: opacity 0.1s ease;
+      z-index: 2000;
+    }
+
+    .notes-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      font-size: 0.87rem;
+      color: var(--ink-muted);
+    }
+
+    .notes-box ul { margin: 10px 0 0; padding-left: 20px; }
+    .notes-box li { margin-bottom: 8px; }
+
+    footer.story-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      margin-top: 24px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-nav a { color: var(--emerald); font-weight: 600; text-decoration: none; }
+    .footer-nav a:hover { text-decoration: underline; }
+
+    .pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 920px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .map-grid { grid-template-columns: 1fr; }
+      .map-frame { height: 420px; }
+      .two-col, .cluster-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .viz-card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip" class="floating-tip"></div>
+
+  <nav class="series-nav" aria-label="NJ 2026 Election Analysis Stories">
+    <div class="series-nav-inner">
+      <a class="series-brand" href="../">New Jersey Election Atlas <span>2017&ndash;2026</span></a>
+      <div class="series-links">
+        <a class="series-link" href="../">Overview</a>
+        <a class="series-link" href="./index.html">1. Two Blue Waves</a>
+        <a class="series-link" href="./lakewood-split.html">2. The Lakewood Split</a>
+        <a class="series-link" href="./house-map.html">3. House Map &amp; Bergen</a>
+        <a class="series-link" href="./turnout-and-registration.html">4. Turnout &amp; Registration</a>
+        <a class="series-link active" href="./564-towns.html" aria-current="page">5. Inside 564 Towns</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="prose">
+        <div class="kicker">Story 05 &middot; Municipal-Level Statistical Analysis</div>
+        <h1>Inside New Jersey&rsquo;s 564 Towns</h1>
+        <p class="dek">
+          With only 21 counties, county averages blur very different neighbors together&mdash;Perth Amboy and Edison in Middlesex, Lakewood and Brick in Ocean, Newark and Millburn in Essex. Zooming all the way into all 564 certified municipalities reveals what actually drove New Jersey&rsquo;s two-stage blue wave: demographics explained 81% of 2025, then almost vanished in 2026.
+        </p>
+        <div class="meta-bar">
+          <span><strong>Coverage:</strong> All 564 NJ Municipalities (100% Certified 2020&ndash;2026)</span>
+          <span><strong>Joins:</strong> Census ACS 2024 &middot; NJ Division of Taxation &middot; NJDEP Electric Territories</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value dem">252 &rarr; 392</div>
+          <div class="kpi-label">Democratic-Won Towns</div>
+          <div class="kpi-sub">Democrats flipped <strong>139</strong> towns from Red to Blue (2024&rarr;2026); <strong>559 of 564</strong> (99.1%) swung Democratic.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value emerald">81% &rarr; 24%</div>
+          <div class="kpi-label">Variance Explained (R&sup2;)</div>
+          <div class="kpi-sub">Demographics &amp; local proxies explained <strong>81%</strong> of Act I (2025), but only <strong>24%</strong> of Act II (2026 contested House).</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value teal">+32.4 vs. +3.3</div>
+          <div class="kpi-label">2025 Hispanic Snapback</div>
+          <div class="kpi-sub">Towns 50%+ Hispanic snapped back <strong>+32.4 pts</strong> in 2025 vs. <strong>+3.3 pts</strong> in &lt;10% Hispanic towns&mdash;then 2026 lifted everyone.</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value split">4 Split Pockets</div>
+          <div class="kpi-label">Statewide Ticket-Splitting</div>
+          <div class="kpi-sub">Lakewood (<strong>+84.1</strong>), Millburn (<strong>+21.5</strong>), Teaneck (<strong>&minus;26.6</strong>), and Deal / W. Long Branch (<strong>&minus;62.8 / &minus;29.1</strong>).</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SECTION 1: 564-TOWN INTERACTIVE MAP -->
+    <section class="story-section" id="sec-map">
+      <div class="section-num">Part 01 &middot; The Statewide Municipal Map</div>
+      <h2>Every Town in New Jersey, Mapped Across Six Years</h2>
+      <div class="prose">
+        <p>
+          In 2024, Kamala Harris carried <strong>252</strong> of New Jersey&rsquo;s 564 municipalities while Donald Trump carried 312. One year later, Mikie Sherrill expanded that map to <strong>301</strong> towns&mdash;mostly by snapping urban and diverse working-class cities back from Trump&rsquo;s 2024 gains. In 2026, Cory Booker won <strong>392</strong> of 564 towns (nearly 70% of the state&rsquo;s municipalities), sweeping deep into Hunterdon, Monmouth, Somerset, Gloucester, and Burlington suburbs.
+        </p>
+        <p>
+          Use the layer switcher below to compare the <strong>2026 Senate map</strong> against <strong>Act I (2024&rarr;2025)</strong>, the <strong>Act II clean House wave (2025&rarr;2026)</strong>, <strong>Booker vs. Booker (2020&rarr;2026)</strong>, <strong>Senate&minus;House ticket splits</strong>, <strong>2025 effective property-tax rates</strong>, and <strong>electric utility territories</strong>. Click any municipality to inspect its complete profile.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title" id="map-title">2026 Certified U.S. Senate Margin Across All 564 Towns</div>
+            <p class="viz-sub" id="map-sub">Click any municipality to lock its detail card, or search by town name to zoom directly there.</p>
+          </div>
+          <div class="btn-group" id="map-layer-btns">
+            <button class="btn btn-emerald active" data-layer="s26">2026 Senate</button>
+            <button class="btn btn-emerald" data-layer="sw1">Act I (24&rarr;25)</button>
+            <button class="btn btn-emerald" data-layer="sw2h">Act II House (25&rarr;26)</button>
+            <button class="btn btn-emerald" data-layer="sw20">Booker (20&rarr;26)</button>
+            <button class="btn btn-emerald" data-layer="gap">Sen &minus; House Split</button>
+            <button class="btn btn-emerald" data-layer="etr">2025 Tax Rate</button>
+            <button class="btn btn-emerald" data-layer="u">Electric Utility</button>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <input type="search" id="map-search" class="input-box" list="town-datalist" placeholder="Jump to any of 564 towns (e.g. Edison, Lakewood)..." />
+          <datalist id="town-datalist"></datalist>
+          <select id="map-county-zoom" class="select-box" aria-label="Zoom to county">
+            <option value="">All 21 Counties (Reset View)</option>
+          </select>
+        </div>
+
+        <div class="map-grid">
+          <div>
+            <div id="muni-map" class="map-frame"></div>
+            <div class="legend-bar" id="map-legend"></div>
+          </div>
+          <div class="detail-panel" id="town-detail-panel">
+            <div class="dp-eyebrow">Selected Municipality</div>
+            <div class="dp-title">Loading 564 towns&hellip;</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 564-TOWN RUBBER-BAND & SCATTER -->
+    <section class="story-section" id="sec-scatter">
+      <div class="section-num">Part 02 &middot; The 564-Town Rubber-Band Test</div>
+      <h2>Act I Was a Rubber Band. Act II Was a Brand-New Tide.</h2>
+      <div class="prose">
+        <p>
+          At the county level (Story 01), New Jersey&rsquo;s 2024&rarr;2025 rebound looked like a stretched rubber band snapping back. With <strong>564 municipalities</strong> instead of 21 counties, that pattern becomes unmistakable&mdash;and the contrast between 2025 and 2026 gets even sharper.
+        </p>
+        <p>
+          In <strong>Act I (2024&rarr;2025)</strong>, the towns that swung hardest to Trump in 2024 snapped back hardest for Sherrill (vote-weighted <code>r = &minus;0.775</code>, slope <code>&minus;1.13</code>): <strong>Union City</strong> (<code>&minus;27.1</code> &rarr; <code>+52.1</code>), <strong>Perth Amboy</strong> (<code>&minus;35.0</code> &rarr; <code>+47.2</code>), <strong>West New York</strong> (<code>&minus;25.5</code> &rarr; <code>+43.6</code>), and <strong>Paterson</strong> (<code>&minus;33.6</code> &rarr; <code>+42.8</code>).
+        </p>
+        <p>
+          Now switch the scatter plot to <strong>Act II Contested House vs. Act I</strong>: the correlation across 551 contested municipalities drops to <strong><code>r = +0.002</code></strong>&mdash;literally zero. Where a town moved in 2025 told you almost nothing about how far it moved in 2026, because 2026 was a broad statewide midterm tide lifting suburban, exurban, and Shore towns right alongside diverse cities.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title" id="scatter-title">Act I (2024&rarr;2025) vs. 2020&rarr;2024 Trump Shift (All 564 Towns)</div>
+            <p class="viz-sub" id="scatter-sub">Each circle is a municipality sized by 2026 votes and colored by county archetype. Hover any point for exact numbers.</p>
+          </div>
+          <div class="btn-group" id="scatter-btns">
+            <button class="btn btn-emerald active" data-mode="rubber1">Act I vs. 20&rarr;24 (r = &minus;0.78)</button>
+            <button class="btn btn-emerald" data-mode="act2_vs_act1">Act II House vs. Act I (r = 0.00)</button>
+            <button class="btn btn-emerald" data-mode="hisp_act1">Act I vs. % Hispanic (r = +0.82)</button>
+            <button class="btn btn-emerald" data-mode="tax_act2">Act II House vs. Tax Rate (r = &minus;0.02)</button>
+          </div>
+        </div>
+        <div class="svg-wrap" id="scatter-svg-wrap"></div>
+        <div class="legend-bar" id="scatter-legend"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: STATISTICAL MODELING & DEMOGRAPHIC / POCKETBOOK DRIVERS -->
+    <section class="story-section" id="sec-models">
+      <div class="section-num">Part 03 &middot; Multivariate Models &amp; Pocketbook Tests</div>
+      <h2>Demographics, Commuters, Property Taxes &amp; Electric Bills</h2>
+      <div class="prose">
+        <p>
+          To untangle overlapping forces&mdash;especially collinearity between college education, household income, and commuting&mdash;we fit <strong>vote-weighted least squares (WLS)</strong> regressions across New Jersey&rsquo;s municipalities with <strong>HC1 heteroskedasticity-robust standard errors</strong> and verified Variance Inflation Factors (all <code>VIF &lt; 4.8</code>). Following best practice for New Jersey, <code>% Hispanic</code> and <code>% Asian</code> are modeled separately rather than lumped into a single immigrant proxy.
+        </p>
+        <div class="callout">
+          <strong>Three headline takeaways from the 564-town models:</strong>
+          <br />1. <strong>Hispanic &amp; Asian towns drove Act I on different scales:</strong> Holding education, income, age, taxes, and utilities constant, a +1 SD increase in <code>% Hispanic</code> predicted <strong>+5.9 pts</strong> in 2025 (and &minus;5.0 pts in 2024), while +1 SD in <code>% Asian</code> predicted <strong>+3.0 pts</strong> (and &minus;2.3 pts in 2024). In 2026 House races, both dropped to statistical zero.
+          <br />2. <strong>Out-of-state commuters led the 2026 House wave:</strong> In 2026 contested House races, <code>% out-of-state commuters</code> (NYC and Philly metro suburbs) emerged as the strongest positive predictor (<strong>+2.3 pts per +1 SD</strong>, <code>t = +3.4</code>), while heavily Black urban centers&mdash;already at D+80 to D+92&mdash;had less numerical room to swing further.
+          <br />3. <strong>Property tax rates didn&rsquo;t predict swings, while utility territories flipped between 2025 and 2026:</strong> Effective property-tax rates had <strong>no statistically significant effect</strong> once demographics were controlled in either 2025 (<code>t = +1.5</code>) or 2026 House (<code>t = &minus;0.1</code>). Electric utility territories diverged sharply in 2025&mdash;when energy bills dominated the governor&rsquo;s race, with JCP&amp;L (&minus;2.4 pts), ACE (&minus;2.3 pts), and RECO (&minus;3.8 pts) lagging PSE&amp;G even after demographic controls&mdash;before disappearing in 2026 House (JCP&amp;L +0.4 ns, ACE &minus;1.3 ns).
+        </div>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Vote-Weighted Regression Coefficients (+1 SD Effect in Margin Points)</div>
+            <p class="viz-sub">Horizontal bars show how many margin points a +1 SD increase in each predictor adds, holding all other predictors constant (whiskers = 95% HC1 robust CI; solid = p &lt; 0.05).</p>
+          </div>
+          <div class="btn-group" id="model-btns">
+            <button class="btn btn-dem active" data-model="stage1_24_25">Act I: 24&rarr;25 Gov</button>
+            <button class="btn btn-dem" data-model="stage2_hse_25_26">Act II: 25&rarr;26 House</button>
+            <button class="btn btn-dem" data-model="trump_20_24">20&rarr;24 Trump Shift</button>
+            <button class="btn btn-dem" data-model="stage2_sen_25_26">Act II: 25&rarr;26 Senate</button>
+            <button class="btn btn-dem" data-model="booker_20_26">Booker: 20&rarr;26</button>
+            <button class="btn btn-dem" data-model="stage2_hse_turnout">Act II + Turnout/VBM</button>
+          </div>
+        </div>
+        <div class="model-meta-strip" id="model-meta"></div>
+        <div class="svg-wrap" id="forest-svg-wrap"></div>
+      </div>
+
+      <div class="two-col">
+        <div class="viz-card" style="margin:0;">
+          <div class="viz-header">
+            <div>
+              <div class="viz-title" id="bucket-title">Swings by Town Hispanic Share</div>
+              <p class="viz-sub">Vote-weighted average swings across all 564 towns.</p>
+            </div>
+            <div class="btn-group" id="bucket-btns">
+              <button class="btn btn-emerald active" data-bucket="hispanic">% Hispanic</button>
+              <button class="btn btn-emerald" data-bucket="asian">% Asian</button>
+              <button class="btn btn-emerald" data-bucket="college">% College</button>
+              <button class="btn btn-emerald" data-bucket="tax_rate">Tax Rate</button>
+              <button class="btn btn-emerald" data-bucket="utilities">Electric Utility</button>
+            </div>
+          </div>
+          <div class="svg-wrap" id="bucket-svg-wrap"></div>
+        </div>
+
+        <div class="viz-card" style="margin:0;">
+          <div class="viz-header">
+            <div>
+              <div class="viz-title">Inside One County: Middlesex&rsquo;s Three Worlds</div>
+              <p class="viz-sub">Countywide averages hide dramatically different trajectories inside Middlesex.</p>
+            </div>
+          </div>
+          <div class="table-wrap" id="middlesex-table-wrap"></div>
+          <p style="font-size:0.81rem;color:var(--ink-muted);margin:10px 0 0;">
+            <strong>Why separate Hispanic &amp; Asian towns:</strong> Perth Amboy (83.6% Hispanic) plunged &minus;35.0 in 2024 and exploded +47.2 in 2025, then added +5.4 in 2026. Edison (52.7% Asian, 58.4% college) swung less wildly in 2024 (&minus;14.5) and 2025 (+24.1), but delivered a huge <strong>+17.8-pt</strong> Booker-vs.-Booker gain over 2020.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FOUR STATEWIDE TICKET-SPLITTING CLUSTERS -->
+    <section class="story-section" id="sec-splits">
+      <div class="section-num">Part 04 &middot; Statewide Ticket-Splitting Discovery</div>
+      <h2>Not Two Splitters, But Four Distinct Pockets Across New Jersey</h2>
+      <div class="prose">
+        <p>
+          Stories 02 and 03 uncovered the famous mirror-image splits in <strong>Ocean County&rsquo;s Lakewood Vaad corridor</strong> (Booker far ahead of NJ-04 Democrats) and <strong>Bergen County&rsquo;s NJ-05</strong> (Josh Gottheimer far ahead of Booker in Teaneck). Extending the certified Senate-minus-House lens to <strong>all 551 contested municipalities</strong> reveals two more sharp, localized ticket-splitting clusters that were completely invisible at the county level:
+        </p>
+        <p>
+          In <strong>Monmouth&rsquo;s NJ-06 Shore corridor</strong>, longtime Rep. Frank Pallone outran Cory Booker by <strong>62.8 points in Deal</strong> (<code>R+62.8</code> Senate vs. <code>Even</code> House), <strong>35.6 points in Allenhurst</strong>, <strong>29.1 points in West Long Branch</strong>, and <strong>20.0 points in Long Branch</strong>. And in <strong>Essex County&rsquo;s affluent NJ-11 suburbs</strong>, moderate suburbanites split in the opposite direction&mdash;backing Booker over progressive House nominee Analilia Mejia by <strong>+21.5 points in Millburn</strong>, <strong>+17.8 points in Livingston</strong>, and <strong>+13.5 points in North Caldwell</strong>.
+        </p>
+      </div>
+
+      <div class="cluster-grid" id="split-clusters-grid"></div>
+
+      <div class="two-col">
+        <div class="viz-card" style="margin:0;">
+          <div class="viz-title" style="margin-bottom:10px;">Top 10 Towns: Booker Ran Ahead of House Dem</div>
+          <div class="table-wrap" id="top-booker-table"></div>
+        </div>
+        <div class="viz-card" style="margin:0;">
+          <div class="viz-title" style="margin-bottom:10px;">Top 10 Towns: House Dem Ran Ahead of Booker</div>
+          <div class="table-wrap" id="top-house-table"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FULL 564-TOWN EXPLORER -->
+    <section class="story-section" id="sec-explorer">
+      <div class="section-num">Part 05 &middot; Full 564-Town Data Explorer</div>
+      <h2>Search, Filter &amp; Sort Every Municipality in New Jersey</h2>
+      <div class="prose">
+        <p>
+          Explore every certified town-level result across New Jersey&rsquo;s 564 municipalities&mdash;complete with 2024 President, 2025 Governor, 2026 Senate, 2026 House, swings, demographics, 2025 effective property-tax rates, average residential tax bills, electric utility territory, and 2026 turnout. Click any column header to sort.
+        </p>
+      </div>
+
+      <div class="viz-card">
+        <div class="controls-row">
+          <input type="search" id="tbl-search" class="input-box" placeholder="Filter by town or county..." />
+          <select id="tbl-county" class="select-box" aria-label="Filter by county">
+            <option value="">All 21 Counties</option>
+          </select>
+          <select id="tbl-utility" class="select-box" aria-label="Filter by utility">
+            <option value="">All Electric Utilities</option>
+            <option value="PSE&G">PSE&amp;G</option>
+            <option value="JCP&L">JCP&amp;L</option>
+            <option value="ACE">ACE</option>
+            <option value="RECO">RECO</option>
+            <option value="Municipal">Municipal</option>
+          </select>
+          <select id="tbl-arch" class="select-box" aria-label="Filter by county archetype">
+            <option value="">All 6 Archetypes</option>
+          </select>
+          <span id="tbl-count" style="font-size:0.82rem;color:var(--ink-muted);margin-left:auto;"></span>
+        </div>
+
+        <div class="table-wrap">
+          <table id="towns-table">
+            <thead>
+              <tr>
+                <th class="sortable" data-sort="n">Town</th>
+                <th class="sortable" data-sort="co">County</th>
+                <th class="sortable num" data-sort="v26">2026 Votes</th>
+                <th class="sortable num" data-sort="p24">24 Pres</th>
+                <th class="sortable num" data-sort="g25">25 Gov</th>
+                <th class="sortable num" data-sort="s26">26 Sen</th>
+                <th class="sortable num" data-sort="sw1">Act I (24&rarr;25)</th>
+                <th class="sortable num" data-sort="sw2h">Act II Hse</th>
+                <th class="sortable num" data-sort="gap">Sen&minus;Hse</th>
+                <th class="sortable num" data-sort="hisp">% Hisp</th>
+                <th class="sortable num" data-sort="asn">% Asian</th>
+                <th class="sortable num" data-sort="col">% BA+</th>
+                <th class="sortable num" data-sort="etr">Tax Rate</th>
+                <th class="sortable" data-sort="u">Utility</th>
+              </tr>
+            </thead>
+            <tbody id="towns-tbody"></tbody>
+          </table>
+          <div class="pagination-bar">
+            <span id="page-info"></span>
+            <div class="btn-group">
+              <button class="btn" id="prev-page">&larr; Prev</button>
+              <button class="btn" id="next-page">Next &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notes-box">
+        <h3>Notes, Sources, Modeling Conventions &amp; Verified NJ DOS PDF Errata</h3>
+        <ul>
+          <li><strong>Certified Election Returns (All 564 Municipalities):</strong> Parsed from 159 certified NJ Division of Elections municipal PDFs covering 2020 President, 2020 U.S. Senate, 2024 President, 2025 Governor, 2025 Ballots Cast, 2026 U.S. Senate, 2026 Ballots Cast, and 2026 U.S. House (NJ-01 through NJ-12). Every county and congressional district reconciles 100.0% to certified statewide totals (including non-municipal Federal Overseas rows).</li>
+          <li><strong>Verified NJ DOS Municipal PDF Errata Corrected:</strong> Cross-contest turnout audits across all 564 towns caught four row-label transpositions in the published NJ DOS municipal PDFs, each verified against adjacent county/ballots-cast reports: (1) <code>2025 Camden Governor</code> shifted the three Haddon municipalities by one row (verified against 2025 Camden Ballots Cast: Haddon Twp 8,155, Haddonfield 6,535, Haddon Heights 4,199); (2) <code>2025 Burlington Ballots Cast</code> swapped Medford (12,780) and Medford Lakes (2,258); (3) <code>2026 NJ-06 House</code> transposed Neptune Township (11,134) and Neptune City (1,808); and (4) <code>2026 NJ-02 House</code> mislabeled Seaside Park&rsquo;s 343-vote NJ-02 precinct as Seaside Heights (verified against Ocean County Clerk Clarity ENR).</li>
+          <li><strong>Crosswalk &amp; Municipal Consolidation:</strong> Built from NJGIN Layer 8 shoreline-clipped boundaries (565 polygons) joined 1:1 by 10-digit Census county-subdivision GEOID to ACS 2024 5-Year Estimates (564 municipalities). Pine Valley Borough (<code>0429</code>), which merged into Pine Hill Borough (<code>0428</code>) on January 1, 2022, is dissolved into Pine Hill for consistent 2020&ndash;2026 comparison.</li>
+          <li><strong>Demographics, Taxes &amp; Utilities:</strong> Demographics and commuting shares come from U.S. Census Bureau ACS 2024 5-Year Estimates (tables B01002, B01003, B03002, B05002, B08007, B08301, B08303, B15003, B19013, B25003, B25077). 2025 Effective Property Tax Rates and Average Residential Property Tax Bills come from the NJ Division of Taxation. Electric utility territories come from spatial point-in-polygon joins against the NJDEP / NJBPU Electric Utilities Territory Map (Layer 10).</li>
+          <li><strong>Regression Specification:</strong> All multivariate models use vote-weighted least squares (WLS, weighted by 2026 Senate or contested House votes cast) with HC1 heteroskedasticity-robust standard errors. Three micro-municipalities lacking ACS median household income estimates (Teterboro, Tavistock, Walpack; 28 combined 2026 votes) are excluded from regressions (<code>n = 561</code> statewide; <code>n = 548</code> contested House excluding NJ-08 towns). All core predictors satisfy <code>VIF &lt; 4.8</code>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="story-footer">
+    <div class="container">
+      <div class="footer-nav">
+        <a href="./turnout-and-registration.html">&larr; Story 4: Turnout &amp; Registration</a>
+        <a href="../">Back to New Jersey Election Atlas Overview</a>
+        <a href="./index.html">Story 1: Two Blue Waves &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const tipEl = document.getElementById('tooltip');
+    function showTip(e, html) {
+      tipEl.innerHTML = html;
+      tipEl.style.opacity = '1';
+      moveTip(e);
+    }
+    function moveTip(e) {
+      const pad = 14;
+      let x = e.clientX + pad;
+      let y = e.clientY + pad;
+      const rect = tipEl.getBoundingClientRect();
+      if (x + rect.width > window.innerWidth - 10) x = e.clientX - rect.width - pad;
+      if (y + rect.height > window.innerHeight - 10) y = e.clientY - rect.height - pad;
+      tipEl.style.left = x + 'px';
+      tipEl.style.top = y + 'px';
+    }
+    function hideTip() { tipEl.style.opacity = '0'; }
+
+    function fmtMargin(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      if (Math.abs(v) < 0.05) return 'Even';
+      return (v > 0 ? 'D+' : 'R+') + Math.abs(v).toFixed(1);
+    }
+    function fmtPts(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      const s = v > 0 ? '+' : (v < 0 ? '−' : '');
+      return s + Math.abs(v).toFixed(1);
+    }
+    function fmtMoney(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '—';
+      return '$' + Math.round(v).toLocaleString();
+    }
+
+    function marginColor(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '#d4d4d8';
+      if (v >= 50) return '#08306b';
+      if (v >= 30) return '#1d5fa7';
+      if (v >= 15) return '#4292c6';
+      if (v >= 5) return '#9ecae1';
+      if (v >= 0) return '#d6e6f4';
+      if (v >= -5) return '#fbd5cf';
+      if (v >= -15) return '#f1948a';
+      if (v >= -30) return '#d9483b';
+      return '#8e1b14';
+    }
+
+    function swingColor(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '#d4d4d8';
+      if (v >= 30) return '#064e3b';
+      if (v >= 20) return '#047857';
+      if (v >= 12) return '#10b981';
+      if (v >= 6) return '#6ee7b7';
+      if (v >= 0) return '#d1fae5';
+      if (v >= -6) return '#fed7aa';
+      if (v >= -15) return '#f97316';
+      return '#b91c1c';
+    }
+
+    function splitColor(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '#d4d4d8';
+      if (v >= 15) return '#4c1d95';
+      if (v >= 5) return '#7c3aed';
+      if (v >= 2) return '#c4b5fd';
+      if (v > -2) return '#f3f4f6';
+      if (v > -5) return '#99f6e4';
+      if (v > -15) return '#0d9488';
+      return '#115e59';
+    }
+
+    function taxColor(v) {
+      if (v === null || v === undefined || Number.isNaN(v)) return '#d4d4d8';
+      if (v >= 2.8) return '#7c2d12';
+      if (v >= 2.4) return '#c2410c';
+      if (v >= 2.0) return '#ea580c';
+      if (v >= 1.6) return '#fdba74';
+      return '#fef3c7';
+    }
+
+    const UTIL_COLORS = {
+      'PSE&G': '#1d5fa7',
+      'JCP&L': '#d97706',
+      'ACE': '#0f766e',
+      'RECO': '#7c3aed',
+      'Municipal': '#64748b',
+      'Sussex Rural Co-op': '#92400e',
+    };
+
+    const LAYER_META = {
+      s26: {
+        title: '2026 Certified U.S. Senate Margin Across All 564 Towns',
+        sub: 'Blue = Cory Booker led (392 towns); Red = Justin Murphy led (172 towns).',
+        colorFn: (p) => marginColor(p.s26),
+        legend: [
+          ['#08306b', 'D+50+'], ['#1d5fa7', 'D+30 to 50'], ['#4292c6', 'D+15 to 30'],
+          ['#9ecae1', 'D+0 to 15'], ['#f1948a', 'R+0 to 15'], ['#d9483b', 'R+15 to 30'], ['#8e1b14', 'R+30+']
+        ]
+      },
+      sw1: {
+        title: 'Act I Swing: 2024 President → 2025 Governor',
+        sub: 'Green = Democratic snapback (strongest in Hispanic and diverse urban hubs); Orange/Red = Republican shift.',
+        colorFn: (p) => swingColor(p.sw1),
+        legend: [
+          ['#064e3b', '+30+ pts D'], ['#047857', '+20 to +30'], ['#10b981', '+12 to +20'],
+          ['#6ee7b7', '+6 to +12'], ['#d1fae5', '0 to +6'], ['#fed7aa', '0 to −6 R'], ['#f97316', '−6+ R']
+        ]
+      },
+      sw2h: {
+        title: 'Act II Clean Partisan Wave: 2025 Governor → 2026 Contested U.S. House',
+        sub: 'Removes Senate-only personal splits (like Lakewood); gray = uncontested NJ-08 towns.',
+        colorFn: (p) => swingColor(p.sw2h),
+        legend: [
+          ['#064e3b', '+30+ pts D'], ['#047857', '+20 to +30'], ['#10b981', '+12 to +20'],
+          ['#6ee7b7', '+6 to +12'], ['#d1fae5', '0 to +6'], ['#fed7aa', 'R shift'], ['#d4d4d8', 'NJ-08 (no R)']
+        ]
+      },
+      sw20: {
+        title: 'Booker vs. Booker: 2020 U.S. Senate → 2026 U.S. Senate',
+        sub: 'Same office, same Democratic incumbent—showing where Democrats genuinely broke new ground beyond 2020.',
+        colorFn: (p) => swingColor(p.sw20),
+        legend: [
+          ['#064e3b', '+30+ pts'], ['#047857', '+20 to +30'], ['#10b981', '+12 to +20'],
+          ['#6ee7b7', '+6 to +12'], ['#d1fae5', '0 to +6'], ['#fed7aa', '0 to −6'], ['#f97316', '−6+']
+        ]
+      },
+      gap: {
+        title: '2026 Ticket-Splitting: U.S. Senate Margin Minus U.S. House Margin',
+        sub: 'Purple = Booker ran ahead of House Dem (Lakewood, Millburn); Teal = House Dem ran ahead of Booker (Teaneck, Deal/W. Long Branch).',
+        colorFn: (p) => splitColor(p.gap),
+        legend: [
+          ['#4c1d95', 'Booker +15+'], ['#7c3aed', 'Booker +5 to 15'], ['#c4b5fd', '+2 to +5'],
+          ['#f3f4f6', 'Within ±2 pts'], ['#99f6e4', '−2 to −5'], ['#0d9488', 'House +5 to 15'], ['#115e59', 'House +15+']
+        ]
+      },
+      etr: {
+        title: '2025 Effective Property Tax Rate (NJ Division of Taxation)',
+        sub: 'Equalized effective rate ($ per $100 of full market value) across all 564 municipalities.',
+        colorFn: (p) => taxColor(p.etr),
+        legend: [
+          ['#fef3c7', '< 1.60%'], ['#fdba74', '1.60–2.00%'], ['#ea580c', '2.00–2.40%'],
+          ['#c2410c', '2.40–2.80%'], ['#7c2d12', '2.80%+']
+        ]
+      },
+      u: {
+        title: 'New Jersey Electric Utility Service Territories (NJDEP / NJBPU)',
+        sub: 'Primary electric utility mapped via spatial join of municipal interior centroids to NJDEP Layer 10.',
+        colorFn: (p) => UTIL_COLORS[p.u] || '#94a3b8',
+        legend: [
+          ['#1d5fa7', 'PSE&G (211 towns)'], ['#d97706', 'JCP&L (210)'], ['#0f766e', 'ACE (114)'],
+          ['#7c3aed', 'RECO (20)'], ['#64748b', 'Municipal (9)']
+        ]
+      }
+    };
+
+    let DATA = null;
+    let GEO = null;
+    let TOWN_BY_CODE = {};
+    let currentLayer = 's26';
+    let selectedCode = '1205'; // Default spotlight: Edison (Middlesex)
+    let map = null;
+    let geoLayer = null;
+    let featureLayersByCode = {};
+
+    function renderDetailPanel(code) {
+      const t = TOWN_BY_CODE[code];
+      if (!t) return;
+      selectedCode = code;
+      const panel = document.getElementById('town-detail-panel');
+      const s26Cls = t.s26 >= 0 ? 'pill-dem' : 'pill-rep';
+      const sw1Cls = t.sw1 >= 0 ? 'pill-emerald' : 'pill-rep';
+      const gapStr = t.gap === null ? 'NJ-08 (no R)' : fmtPts(t.gap) + ' pts';
+      panel.innerHTML = `
+        <div>
+          <div class="dp-eyebrow">${t.co} County &middot; ${t.cd} &middot; ${t.al}</div>
+          <div class="dp-title">${t.n}</div>
+        </div>
+        <div class="dp-grid">
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">2026 Senate</div>
+            <div class="dp-stat-val"><span class="${s26Cls}">${fmtMargin(t.s26)}</span></div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">2026 House</div>
+            <div class="dp-stat-val">${t.h26 === null ? 'NJ-08 (uncont.)' : fmtMargin(t.h26)}</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">24 Pres &rarr; 25 Gov</div>
+            <div class="dp-stat-val">${fmtMargin(t.p24)} &rarr; ${fmtMargin(t.g25)}</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">Act I / Act II Hse</div>
+            <div class="dp-stat-val"><span class="${sw1Cls}">${fmtPts(t.sw1)}</span> / ${fmtPts(t.sw2h)}</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">Booker 20&rarr;26</div>
+            <div class="dp-stat-val">${fmtPts(t.sw20)} pts</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">Sen &minus; House Split</div>
+            <div class="dp-stat-val">${gapStr}</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">Demographics</div>
+            <div class="dp-stat-val" style="font-size:0.8rem;">Hisp ${t.hisp}% &middot; Asn ${t.asn}% &middot; BA+ ${t.col}%</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">Income / Commute</div>
+            <div class="dp-stat-val" style="font-size:0.8rem;">${fmtMoney(t.inc)} &middot; ${t.comm ?? '—'}% OOS</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">2025 Property Tax</div>
+            <div class="dp-stat-val" style="font-size:0.8rem;">${t.etr.toFixed(2)}% &middot; ${fmtMoney(t.tax)}</div>
+          </div>
+          <div class="dp-stat">
+            <div class="dp-stat-lbl">Utility &amp; Turnout</div>
+            <div class="dp-stat-val" style="font-size:0.8rem;">${t.u} &middot; ${t.t26}% (${t.vbm}% VBM)</div>
+          </div>
+        </div>
+        <div style="font-size:0.78rem;color:var(--ink-muted);margin-top:auto;">
+          <strong>2026 Senate votes:</strong> ${t.v26.toLocaleString()} &middot; <strong>ACS 2024 pop:</strong> ${t.pop.toLocaleString()} &middot; <strong>NJ Mun Code:</strong> <code>${t.c}</code>
+        </div>
+      `;
+    }
+
+    function initMap() {
+      map = L.map('muni-map', { zoomSnap: 0.25, preferCanvas: true }).setView([40.14, -74.66], 8);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors | Boundaries: NJGIN',
+        maxZoom: 14,
+        minZoom: 7,
+        opacity: 0.42
+      }).addTo(map);
+
+      function styleFn(feat) {
+        const p = feat.properties;
+        const isSel = p.c === selectedCode;
+        return {
+          fillColor: LAYER_META[currentLayer].colorFn(p),
+          fillOpacity: 0.85,
+          color: isSel ? '#111827' : '#ffffff',
+          weight: isSel ? 2.4 : 0.45,
+          opacity: isSel ? 1 : 0.75
+        };
+      }
+
+      geoLayer = L.geoJSON(GEO, {
+        style: styleFn,
+        onEachFeature: (feat, layer) => {
+          const p = feat.properties;
+          featureLayersByCode[p.c] = layer;
+          layer.on({
+            mouseover: (e) => {
+              layer.setStyle({ weight: 1.8, color: '#111827' });
+              const metaVal = currentLayer === 's26' ? `2026 Sen: <strong>${fmtMargin(p.s26)}</strong>`
+                : currentLayer === 'sw1' ? `Act I (24&rarr;25): <strong>${fmtPts(p.sw1)} pts</strong>`
+                : currentLayer === 'sw2h' ? `Act II House: <strong>${fmtPts(p.sw2h)} pts</strong>`
+                : currentLayer === 'sw20' ? `Booker 20&rarr;26: <strong>${fmtPts(p.sw20)} pts</strong>`
+                : currentLayer === 'gap' ? `Sen &minus; House: <strong>${p.gap === null ? 'NJ-08' : fmtPts(p.gap) + ' pts'}</strong>`
+                : currentLayer === 'etr' ? `2025 Eff. Tax Rate: <strong>${p.etr.toFixed(2)}%</strong> (${fmtMoney(p.tax)})`
+                : `Electric Utility: <strong>${p.u}</strong>`;
+              showTip(e.originalEvent, `<strong>${p.n}</strong> (${p.co})<br>${metaVal}<br>Hisp ${p.hisp}% &middot; Asn ${p.asn}% &middot; BA+ ${p.col}%`);
+            },
+            mousemove: (e) => moveTip(e.originalEvent),
+            mouseout: () => {
+              geoLayer.resetStyle(layer);
+              hideTip();
+            },
+            click: () => {
+              const prev = featureLayersByCode[selectedCode];
+              renderDetailPanel(p.c);
+              if (prev) geoLayer.resetStyle(prev);
+              geoLayer.resetStyle(layer);
+            }
+          });
+        }
+      }).addTo(map);
+
+      updateMapLegend();
+      if (!TOWN_BY_CODE[selectedCode]) selectedCode = DATA.towns[0].c;
+      renderDetailPanel(selectedCode);
+
+      // Populate search datalist and county dropdown
+      const dl = document.getElementById('town-datalist');
+      const counties = [...new Set(DATA.towns.map((t) => t.co))].sort();
+      DATA.towns.slice().sort((a, b) => a.n.localeCompare(b.n)).forEach((t) => {
+        const opt = document.createElement('option');
+        opt.value = `${t.n} (${t.co})`;
+        dl.appendChild(opt);
+      });
+      const selCounty = document.getElementById('map-county-zoom');
+      counties.forEach((co) => {
+        const opt = document.createElement('option');
+        opt.value = co;
+        opt.textContent = co + ' County';
+        selCounty.appendChild(opt);
+      });
+
+      document.getElementById('map-search').addEventListener('change', (e) => {
+        const val = e.target.value.trim().toLowerCase();
+        if (!val) return;
+        const hit = DATA.towns.find((t) => `${t.n} (${t.co})`.toLowerCase() === val || t.n.toLowerCase() === val);
+        if (hit && featureLayersByCode[hit.c]) {
+          const prev = featureLayersByCode[selectedCode];
+          renderDetailPanel(hit.c);
+          if (prev) geoLayer.resetStyle(prev);
+          geoLayer.resetStyle(featureLayersByCode[hit.c]);
+          map.fitBounds(featureLayersByCode[hit.c].getBounds(), { maxZoom: 12, padding: [30, 30] });
+        }
+      });
+
+      selCounty.addEventListener('change', (e) => {
+        const co = e.target.value;
+        if (!co) {
+          map.setView([40.14, -74.66], 8);
+          return;
+        }
+        const layers = DATA.towns.filter((t) => t.co === co).map((t) => featureLayersByCode[t.c]).filter(Boolean);
+        if (layers.length) {
+          const group = L.featureGroup(layers);
+          map.fitBounds(group.getBounds(), { padding: [20, 20] });
+        }
+      });
+
+      document.querySelectorAll('#map-layer-btns .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#map-layer-btns .btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentLayer = btn.dataset.layer;
+          geoLayer.setStyle(styleFn);
+          updateMapLegend();
+        });
+      });
+    }
+
+    function updateMapLegend() {
+      const meta = LAYER_META[currentLayer];
+      document.getElementById('map-title').textContent = meta.title;
+      document.getElementById('map-sub').textContent = meta.sub;
+      document.getElementById('map-legend').innerHTML = meta.legend
+        .map(([col, lbl]) => `<span><span class="legend-swatch" style="background:${col};"></span>${lbl}</span>`)
+        .join('');
+    }
+
+    // ------------------------------------------------------------
+    // SECTION 2: 564-Town Scatter Plot
+    // ------------------------------------------------------------
+    const SCATTER_MODES = {
+      rubber1: {
+        title: 'Act I (2024→2025) vs. 2020→2024 Trump Shift (All 564 Towns)',
+        sub: 'Vote-weighted r = −0.775 (R² = 0.60): towns that moved hardest to Trump in 2024 snapped back hardest for Sherrill in 2025.',
+        xKey: 'sw24', yKey: 'sw1',
+        xLabel: '2020 → 2024 President Swing (pts, negative = toward Trump)',
+        yLabel: '2024 → 2025 Governor Swing (pts, positive = toward Sherrill)',
+        corrKey: 'stage1_vs_2024',
+        callouts: ['Union City', 'Perth Amboy City', 'Paterson City', 'Edison', 'Lakewood', 'Toms River']
+      },
+      act2_vs_act1: {
+        title: 'Act II Clean House Wave (2025→2026) vs. Act I Snapback (2024→2025)',
+        sub: 'Vote-weighted r = +0.002 across 551 contested towns: zero correlation proves 2026 was a completely distinct wave.',
+        xKey: 'sw1', yKey: 'sw2h',
+        xLabel: 'Act I: 2024 → 2025 Governor Swing (pts)',
+        yLabel: 'Act II: 2025 → 2026 Contested House Swing (pts)',
+        corrKey: 'stage1_vs_stage2_hse',
+        callouts: ['Union City', 'Perth Amboy City', 'Paterson City', 'Teaneck', 'Tenafly', 'Edison']
+      },
+      hisp_act1: {
+        title: 'Act I (2024→2025) Snapback vs. Town Hispanic Share (ACS 2024)',
+        sub: 'Vote-weighted r = +0.820 (R² = 0.67): Hispanic population share alone tracks two-thirds of the 2025 municipal swing.',
+        xKey: 'hisp', yKey: 'sw1',
+        xLabel: 'Hispanic or Latino Share of Population (%)',
+        yLabel: 'Act I: 2024 → 2025 Governor Swing (pts)',
+        corrKey: 'hisp_vs_stage1',
+        callouts: ['Union City', 'Perth Amboy City', 'Paterson City', 'Elizabeth City', 'Edison', 'Lakewood']
+      },
+      tax_act2: {
+        title: 'Act II Contested House Wave (2025→2026) vs. 2025 Effective Property Tax Rate',
+        sub: 'Vote-weighted r = −0.018: New Jersey’s highest-taxed and lowest-taxed towns swung at virtually identical rates.',
+        xKey: 'etr', yKey: 'sw2h',
+        xLabel: '2025 Equalized Effective Property Tax Rate (%)',
+        yLabel: 'Act II: 2025 → 2026 Contested House Swing (pts)',
+        corrKey: 'etr_vs_stage2_hse',
+        callouts: ['Teaneck', 'Lakewood', 'Edison', 'Millburn', 'Cherry Hill', 'Toms River']
+      }
+    };
+
+    function renderScatter(modeKey) {
+      const cfg = SCATTER_MODES[modeKey];
+      document.getElementById('scatter-title').textContent = cfg.title;
+      document.getElementById('scatter-sub').textContent = cfg.sub;
+      const corr = DATA.meta.correlations[cfg.corrKey];
+
+      const pts = DATA.towns.filter((t) => t.v26 >= 50 && t[cfg.xKey] !== null && t[cfg.yKey] !== null);
+      const W = 940, H = 430;
+      const pad = { t: 26, r: 28, b: 54, l: 64 };
+      const iw = W - pad.l - pad.r;
+      const ih = H - pad.t - pad.b;
+
+      const xs = pts.map((p) => p[cfg.xKey]);
+      const ys = pts.map((p) => p[cfg.yKey]);
+      let xMin = Math.min(...xs), xMax = Math.max(...xs);
+      let yMin = Math.min(...ys), yMax = Math.max(...ys);
+      const xPad = (xMax - xMin) * 0.06;
+      const yPad = (yMax - yMin) * 0.08;
+      xMin -= xPad; xMax += xPad; yMin -= yPad; yMax += yPad;
+
+      const sx = (v) => pad.l + ((v - xMin) / (xMax - xMin)) * iw;
+      const sy = (v) => pad.t + ih - ((v - yMin) / (yMax - yMin)) * ih;
+
+      let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-height:450px;display:block;">`;
+      // Grid lines
+      for (let i = 0; i <= 5; i++) {
+        const yv = yMin + (i / 5) * (yMax - yMin);
+        const py = sy(yv);
+        svg += `<line x1="${pad.l}" y1="${py}" x2="${W - pad.r}" y2="${py}" stroke="#eceae3" stroke-width="1"/>`;
+        svg += `<text x="${pad.l - 8}" y="${py + 4}" text-anchor="end" font-size="11" fill="#64748b" class="mono">${yv.toFixed(0)}</text>`;
+      }
+      for (let i = 0; i <= 5; i++) {
+        const xv = xMin + (i / 5) * (xMax - xMin);
+        const px = sx(xv);
+        svg += `<line x1="${px}" y1="${pad.t}" x2="${px}" y2="${pad.t + ih}" stroke="#eceae3" stroke-width="1"/>`;
+        svg += `<text x="${px}" y="${pad.t + ih + 18}" text-anchor="middle" font-size="11" fill="#64748b" class="mono">${cfg.xKey === 'etr' ? xv.toFixed(1) + '%' : xv.toFixed(0)}</text>`;
+      }
+      // Zero reference lines
+      if (xMin < 0 && xMax > 0) {
+        svg += `<line x1="${sx(0)}" y1="${pad.t}" x2="${sx(0)}" y2="${pad.t + ih}" stroke="#94a3b8" stroke-dasharray="4,4" stroke-width="1"/>`;
+      }
+      if (yMin < 0 && yMax > 0) {
+        svg += `<line x1="${pad.l}" y1="${sy(0)}" x2="${W - pad.r}" y2="${sy(0)}" stroke="#94a3b8" stroke-dasharray="4,4" stroke-width="1"/>`;
+      }
+
+      // Weighted regression trendline
+      if (corr) {
+        const x1 = xMin + xPad * 0.5, x2 = xMax - xPad * 0.5;
+        const y1 = corr.slope * x1 + corr.intercept;
+        const y2 = corr.slope * x2 + corr.intercept;
+        svg += `<line x1="${sx(x1)}" y1="${sy(y1)}" x2="${sx(x2)}" y2="${sy(y2)}" stroke="#14171c" stroke-width="2" stroke-dasharray="6,4" opacity="0.75"/>`;
+        svg += `<rect x="${W - pad.r - 200}" y="${pad.t + 6}" width="194" height="28" rx="5" fill="#ffffff" fill-opacity="0.92" stroke="#e2dfd7"/>`;
+        svg += `<text x="${W - pad.r - 103}" y="${pad.t + 24}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1a1c1e" class="mono">weighted r = ${corr.r >= 0 ? '+' : ''}${corr.r.toFixed(3)} (n=${corr.n})</text>`;
+      }
+
+      // Dots (largest in back)
+      pts.forEach((p, idx) => {
+        const r = Math.max(2.6, Math.min(13, Math.sqrt(p.v26) * 0.055));
+        svg += `<circle class="sc-dot" data-idx="${idx}" cx="${sx(p[cfg.xKey]).toFixed(1)}" cy="${sy(p[cfg.yKey]).toFixed(1)}" r="${r.toFixed(1)}" fill="${p.ac}" fill-opacity="0.68" stroke="#ffffff" stroke-width="0.7" style="cursor:pointer;"/>`;
+      });
+
+      // Callout labels (offset cleanly to avoid overlaps)
+      cfg.callouts.forEach((name, idx) => {
+        const p = pts.find((t) => t.n === name);
+        if (!p) return;
+        const cx = sx(p[cfg.xKey]), cy = sy(p[cfg.yKey]);
+        const anchor = (name === 'Paterson City' && modeKey === 'act2_vs_act1') ? 'end' : (cx > W - 160 ? 'end' : 'start');
+        const dx = anchor === 'end' ? -10 : 8;
+        const dy = (name === 'Perth Amboy City' && modeKey === 'act2_vs_act1') ? 18
+          : (name === 'Paterson City' && modeKey === 'act2_vs_act1') ? -12
+          : (idx % 2 === 1 && cy < pad.t + 36 ? 15 : -7);
+        svg += `<text x="${(cx + dx).toFixed(1)}" y="${(cy + dy).toFixed(1)}" text-anchor="${anchor}" font-size="11" font-weight="700" fill="#111827" stroke="#ffffff" stroke-width="3" paint-order="stroke">${p.n.replace(' City', '')}</text>`;
+      });
+
+      // Axis labels
+      svg += `<text x="${pad.l + iw / 2}" y="${H - 8}" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">${cfg.xLabel}</text>`;
+      svg += `<text x="18" y="${pad.t + ih / 2}" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" transform="rotate(-90 18 ${pad.t + ih / 2})">${cfg.yLabel}</text>`;
+      svg += '</svg>';
+
+      const wrap = document.getElementById('scatter-svg-wrap');
+      wrap.innerHTML = svg;
+
+      wrap.querySelectorAll('.sc-dot').forEach((el) => {
+        const p = pts[Number(el.dataset.idx)];
+        el.addEventListener('mouseenter', (e) => {
+          el.setAttribute('stroke', '#111827');
+          el.setAttribute('stroke-width', '2');
+          showTip(e, `<strong>${p.n}</strong> (${p.co})<br>2026 Votes: ${p.v26.toLocaleString()}<br>20&rarr;24: ${fmtPts(p.sw24)} &middot; Act I: ${fmtPts(p.sw1)} &middot; Act II Hse: ${fmtPts(p.sw2h)}<br>Hisp ${p.hisp}% &middot; Asn ${p.asn}% &middot; BA+ ${p.col}% &middot; Tax ${p.etr}%`);
+        });
+        el.addEventListener('mousemove', moveTip);
+        el.addEventListener('mouseleave', () => {
+          el.setAttribute('stroke', '#ffffff');
+          el.setAttribute('stroke-width', '0.7');
+          hideTip();
+        });
+      });
+
+      const archSeen = new Map();
+      DATA.towns.forEach((t) => { if (!archSeen.has(t.al)) archSeen.set(t.al, t.ac); });
+      document.getElementById('scatter-legend').innerHTML = [...archSeen.entries()]
+        .map(([lbl, col]) => `<span><span class="legend-swatch" style="background:${col};border-radius:50%;"></span>${lbl}</span>`)
+        .join('') + `<span style="margin-left:auto;">Circle area &prop; 2026 Senate votes cast</span>`;
+    }
+
+    // ------------------------------------------------------------
+    // SECTION 3: Regression Forest Plot & Demographic/Utility Buckets
+    // ------------------------------------------------------------
+    function renderForest(modelKey) {
+      const mod = DATA.models[modelKey];
+      document.getElementById('model-meta').innerHTML = `
+        <span>Model: <strong>${mod.label}</strong></span>
+        <span>Towns: <strong>n = ${mod.n}</strong></span>
+        <span>Weighted R&sup2;: <strong>${(mod.r2 * 100).toFixed(1)}%</strong> (adj. ${(mod.adj_r2 * 100).toFixed(1)}%)</span>
+        <span>SEs: <strong>HC1 Robust</strong></span>
+      `;
+
+      const terms = mod.terms.slice();
+      const rowH = 30;
+      const pad = { t: 24, r: 95, b: 36, l: 225 };
+      const W = 920;
+      const H = pad.t + pad.b + terms.length * rowH;
+      const iw = W - pad.l - pad.r;
+
+      // Compute 95% CI in +1 SD units (scale SE by pts_per_sd / coef)
+      const items = terms.map((t) => {
+        const scale = Math.abs(t.coef) > 1e-9 ? Math.abs(t.pts_per_sd / t.coef) : 0;
+        const seSd = t.se_hc1 * scale;
+        return { ...t, lo: t.pts_per_sd - 1.96 * seSd, hi: t.pts_per_sd + 1.96 * seSd };
+      });
+      const maxAbs = Math.max(6, ...items.map((x) => Math.max(Math.abs(x.lo), Math.abs(x.hi)))) * 1.08;
+      const sx = (v) => pad.l + ((v + maxAbs) / (2 * maxAbs)) * iw;
+      const zeroX = sx(0);
+
+      let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;">`;
+      // Vertical grid
+      const step = maxAbs > 10 ? 4 : 2;
+      for (let v = -Math.floor(maxAbs / step) * step; v <= Math.floor(maxAbs / step) * step; v += step) {
+        const px = sx(v);
+        svg += `<line x1="${px}" y1="${pad.t}" x2="${px}" y2="${H - pad.b}" stroke="${v === 0 ? '#475569' : '#eceae3'}" stroke-width="${v === 0 ? 1.5 : 1}"/>`;
+        svg += `<text x="${px}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#64748b" class="mono">${v > 0 ? '+' + v : v} pts</text>`;
+      }
+
+      items.forEach((it, i) => {
+        const cy = pad.t + i * rowH + rowH / 2;
+        const barCol = it.pts_per_sd >= 0 ? '#1d5fa7' : '#b8322a';
+        const op = it.sig ? 0.92 : 0.35;
+        if (i % 2 === 1) {
+          svg += `<rect x="0" y="${pad.t + i * rowH}" width="${W}" height="${rowH}" fill="#faf9f6"/>`;
+        }
+        svg += `<text x="${pad.l - 12}" y="${cy + 4}" text-anchor="end" font-size="12" font-weight="${it.sig ? 600 : 400}" fill="${it.sig ? '#1a1c1e' : '#64748b'}">${it.label}</text>`;
+        const bx = Math.min(zeroX, sx(it.pts_per_sd));
+        const bw = Math.abs(sx(it.pts_per_sd) - zeroX);
+        svg += `<rect x="${bx.toFixed(1)}" y="${(cy - 7).toFixed(1)}" width="${bw.toFixed(1)}" height="14" rx="3" fill="${barCol}" fill-opacity="${op}"/>`;
+        svg += `<line x1="${sx(it.lo).toFixed(1)}" y1="${cy}" x2="${sx(it.hi).toFixed(1)}" y2="${cy}" stroke="#14171c" stroke-width="1.6" opacity="${it.sig ? 0.85 : 0.45}"/>`;
+        svg += `<circle cx="${sx(it.pts_per_sd).toFixed(1)}" cy="${cy}" r="3.2" fill="#14171c" opacity="${it.sig ? 0.95 : 0.45}"/>`;
+        const valLbl = `${fmtPts(it.pts_per_sd)} ${it.sig ? (it.p_value < 0.001 ? '***' : it.p_value < 0.01 ? '**' : '*') : '(ns)'}`;
+        svg += `<text x="${W - pad.r + 8}" y="${cy + 4}" font-size="11" font-weight="${it.sig ? 600 : 400}" fill="${it.sig ? barCol : '#94a3b8'}" class="mono">${valLbl}</text>`;
+      });
+
+      svg += '</svg>';
+      document.getElementById('forest-svg-wrap').innerHTML = svg;
+    }
+
+    const BUCKET_TITLES = {
+      hispanic: 'Swings by Town Hispanic Share (ACS 2024)',
+      asian: 'Swings by Town Asian Share (ACS 2024)',
+      college: 'Swings by College-Degree Share (BA+)',
+      tax_rate: 'Swings by 2025 Effective Property Tax Rate Quartile',
+      utilities: 'Swings by Electric Utility Service Territory'
+    };
+
+    function renderBuckets(key) {
+      document.getElementById('bucket-title').textContent = BUCKET_TITLES[key];
+      const rows = DATA.buckets[key];
+      const W = 500, rowH = 66, pad = { t: 28, r: 20, b: 14, l: 132 };
+      const H = pad.t + pad.b + rows.length * rowH;
+      const iw = W - pad.l - pad.r;
+      const minV = -32, maxV = 38;
+      const sx = (v) => pad.l + ((v - minV) / (maxV - minV)) * iw;
+      const zX = sx(0);
+
+      let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;">`;
+      // Legend row at top
+      svg += `<rect x="${pad.l}" y="6" width="10" height="10" rx="2" fill="#b8322a"/><text x="${pad.l + 14}" y="15" font-size="10.5" fill="#475569">20→24 Pres</text>`;
+      svg += `<rect x="${pad.l + 92}" y="6" width="10" height="10" rx="2" fill="#0f766e"/><text x="${pad.l + 106}" y="15" font-size="10.5" fill="#475569">Act I (24→25)</text>`;
+      svg += `<rect x="${pad.l + 196}" y="6" width="10" height="10" rx="2" fill="#1d5fa7"/><text x="${pad.l + 210}" y="15" font-size="10.5" fill="#475569">Act II House (25→26)</text>`;
+      svg += `<line x1="${zX}" y1="${pad.t}" x2="${zX}" y2="${H - pad.b}" stroke="#64748b" stroke-width="1.2"/>`;
+
+      rows.forEach((r, i) => {
+        const y0 = pad.t + i * rowH;
+        svg += `<text x="${pad.l - 10}" y="${y0 + 24}" text-anchor="end" font-size="11.5" font-weight="700" fill="#1a1c1e">${r.label}</text>`;
+        svg += `<text x="${pad.l - 10}" y="${y0 + 40}" text-anchor="end" font-size="10" fill="#64748b" class="mono">${r.n_towns} towns (${r.share_votes_pct}%)</text>`;
+        const bars = [
+          { val: r.sw20_24, col: '#b8322a', dy: 8 },
+          { val: r.sw24_25, col: '#0f766e', dy: 24 },
+          { val: r.sw25_26_hse, col: '#1d5fa7', dy: 40 }
+        ];
+        bars.forEach((b) => {
+          if (b.val === null) return;
+          const x1 = Math.min(zX, sx(b.val));
+          const w = Math.abs(sx(b.val) - zX);
+          svg += `<rect x="${x1.toFixed(1)}" y="${y0 + b.dy}" width="${w.toFixed(1)}" height="11" rx="2" fill="${b.col}" fill-opacity="0.88"/>`;
+          const tx = b.val >= 0 ? x1 + w + 4 : x1 - 4;
+          const anc = b.val >= 0 ? 'start' : 'end';
+          svg += `<text x="${tx.toFixed(1)}" y="${y0 + b.dy + 9.5}" text-anchor="${anc}" font-size="9.5" font-weight="600" fill="${b.col}" class="mono">${fmtPts(b.val)}</text>`;
+        });
+      });
+      svg += '</svg>';
+      document.getElementById('bucket-svg-wrap').innerHTML = svg;
+    }
+
+    function renderMiddlesex() {
+      const rows = DATA.middlesex_spotlight;
+      let html = `<table><thead><tr>
+        <th>Town</th><th class="num">% Hisp</th><th class="num">% Asian</th>
+        <th class="num">20&rarr;24</th><th class="num">Act I</th><th class="num">Act II</th><th class="num">Bkr 20&rarr;26</th>
+      </tr></thead><tbody>`;
+      rows.forEach((r) => {
+        html += `<tr>
+          <td><strong>${r.town.replace(' City', '')}</strong></td>
+          <td class="num">${r.hisp.toFixed(1)}%</td>
+          <td class="num">${r.asn.toFixed(1)}%</td>
+          <td class="num" style="color:var(--rep);">${fmtPts(r.sw20_24)}</td>
+          <td class="num" style="color:var(--teal);font-weight:600;">${fmtPts(r.sw24_25)}</td>
+          <td class="num" style="color:var(--dem);">${fmtPts(r.sw25_26)}</td>
+          <td class="num" style="font-weight:600;">${fmtPts(r.sw20_26)}</td>
+        </tr>`;
+      });
+      html += '</tbody></table>';
+      document.getElementById('middlesex-table-wrap').innerHTML = html;
+    }
+
+    // ------------------------------------------------------------
+    // SECTION 4: Four Ticket-Splitting Clusters & Top 10 Tables
+    // ------------------------------------------------------------
+    function renderSplits() {
+      const grid = document.getElementById('split-clusters-grid');
+      grid.innerHTML = DATA.split_clusters.map((cl) => `
+        <div class="cluster-card" style="border-top-color:${cl.color};">
+          <div class="cluster-dir" style="color:${cl.color};">${cl.direction}</div>
+          <h3>${cl.title}</h3>
+          <div class="cluster-headline" style="color:${cl.color};">${cl.headline}</div>
+          <p class="cluster-summary">${cl.summary}</p>
+          ${cl.towns.map((t) => `
+            <div class="mini-town-row">
+              <span><strong>${t.town}</strong> <span style="color:var(--ink-muted);">(${t.votes.toLocaleString()} votes)</span></span>
+              <span class="mono" style="color:${cl.color};">Sen ${fmtMargin(t.sen26)} vs. Hse ${fmtMargin(t.hse26)} (${fmtPts(t.gap)})</span>
+            </div>
+          `).join('')}
+        </div>
+      `).join('');
+
+      function buildSplitTable(rows, col) {
+        return `<table><thead><tr>
+          <th>Town</th><th>County</th><th>CD</th><th class="num">Sen 26</th><th class="num">Hse 26</th><th class="num">Split</th>
+        </tr></thead><tbody>` + rows.map((r) => `
+          <tr>
+            <td><strong>${r.town}</strong></td>
+            <td>${r.county}</td>
+            <td><code>${r.cd}</code></td>
+            <td class="num">${fmtMargin(r.sen26)}</td>
+            <td class="num">${fmtMargin(r.hse26)}</td>
+            <td class="num" style="color:${col};font-weight:700;">${fmtPts(r.gap)}</td>
+          </tr>
+        `).join('') + '</tbody></table>';
+      }
+
+      document.getElementById('top-booker-table').innerHTML = buildSplitTable(DATA.top_pro_booker, '#5b2c91');
+      document.getElementById('top-house-table').innerHTML = buildSplitTable(DATA.top_pro_house, '#0f766e');
+    }
+
+    // ------------------------------------------------------------
+    // SECTION 5: Full 564-Town Searchable & Sortable Table
+    // ------------------------------------------------------------
+    let tblSortKey = 'v26';
+    let tblSortDir = -1;
+    let tblPage = 0;
+    const PAGE_SIZE = 25;
+
+    function initExplorer() {
+      const cSel = document.getElementById('tbl-county');
+      [...new Set(DATA.towns.map((t) => t.co))].sort().forEach((co) => {
+        const o = document.createElement('option');
+        o.value = co; o.textContent = co;
+        cSel.appendChild(o);
+      });
+      const aSel = document.getElementById('tbl-arch');
+      [...new Set(DATA.towns.map((t) => t.al))].sort().forEach((al) => {
+        const o = document.createElement('option');
+        o.value = al; o.textContent = al;
+        aSel.appendChild(o);
+      });
+
+      ['tbl-search', 'tbl-county', 'tbl-utility', 'tbl-arch'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', () => { tblPage = 0; renderExplorer(); });
+        document.getElementById(id).addEventListener('change', () => { tblPage = 0; renderExplorer(); });
+      });
+
+      document.querySelectorAll('#towns-table th.sortable').forEach((th) => {
+        th.addEventListener('click', () => {
+          const k = th.dataset.sort;
+          if (tblSortKey === k) tblSortDir *= -1;
+          else { tblSortKey = k; tblSortDir = (k === 'n' || k === 'co' || k === 'u') ? 1 : -1; }
+          tblPage = 0;
+          renderExplorer();
+        });
+      });
+
+      document.getElementById('prev-page').addEventListener('click', () => {
+        if (tblPage > 0) { tblPage--; renderExplorer(); }
+      });
+      document.getElementById('next-page').addEventListener('click', () => {
+        tblPage++; renderExplorer();
+      });
+
+      renderExplorer();
+    }
+
+    function renderExplorer() {
+      const q = document.getElementById('tbl-search').value.trim().toLowerCase();
+      const co = document.getElementById('tbl-county').value;
+      const ut = document.getElementById('tbl-utility').value;
+      const al = document.getElementById('tbl-arch').value;
+
+      let rows = DATA.towns.filter((t) => {
+        if (co && t.co !== co) return false;
+        if (ut && t.u !== ut) return false;
+        if (al && t.al !== al) return false;
+        if (q && !(t.n.toLowerCase().includes(q) || t.co.toLowerCase().includes(q))) return false;
+        return true;
+      });
+
+      rows.sort((a, b) => {
+        const av = a[tblSortKey], bv = b[tblSortKey];
+        if (av === null && bv === null) return 0;
+        if (av === null) return 1;
+        if (bv === null) return -1;
+        if (typeof av === 'string') return av.localeCompare(bv) * tblSortDir;
+        return (av - bv) * tblSortDir;
+      });
+
+      const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+      if (tblPage >= totalPages) tblPage = totalPages - 1;
+      const slice = rows.slice(tblPage * PAGE_SIZE, (tblPage + 1) * PAGE_SIZE);
+
+      document.getElementById('tbl-count').textContent = `Showing ${rows.length} of ${DATA.towns.length} municipalities`;
+      document.getElementById('page-info').textContent = `Page ${tblPage + 1} of ${totalPages}`;
+      document.getElementById('prev-page').disabled = tblPage === 0;
+      document.getElementById('next-page').disabled = tblPage >= totalPages - 1;
+
+      document.getElementById('towns-tbody').innerHTML = slice.map((t) => `
+        <tr>
+          <td><strong>${t.n}</strong></td>
+          <td>${t.co}</td>
+          <td class="num">${t.v26.toLocaleString()}</td>
+          <td class="num" style="color:${t.p24 >= 0 ? 'var(--dem)' : 'var(--rep)'};">${fmtMargin(t.p24)}</td>
+          <td class="num" style="color:${t.g25 >= 0 ? 'var(--dem)' : 'var(--rep)'};">${fmtMargin(t.g25)}</td>
+          <td class="num" style="color:${t.s26 >= 0 ? 'var(--dem)' : 'var(--rep)'};font-weight:600;">${fmtMargin(t.s26)}</td>
+          <td class="num" style="color:${t.sw1 >= 0 ? 'var(--emerald)' : 'var(--rep)'};">${fmtPts(t.sw1)}</td>
+          <td class="num">${fmtPts(t.sw2h)}</td>
+          <td class="num">${t.gap === null ? '—' : fmtPts(t.gap)}</td>
+          <td class="num">${t.hisp.toFixed(1)}%</td>
+          <td class="num">${t.asn.toFixed(1)}%</td>
+          <td class="num">${t.col.toFixed(1)}%</td>
+          <td class="num">${t.etr.toFixed(2)}%</td>
+          <td>${t.u}</td>
+        </tr>
+      `).join('');
+    }
+
+    // Boot
+    Promise.all([
+      fetch('./data/municipal_story_data.json').then((r) => r.json()),
+      fetch('./data/nj_munis.geojson').then((r) => r.json())
+    ]).then(([storyData, geoData]) => {
+      DATA = storyData;
+      GEO = geoData;
+      DATA.towns.forEach((t) => { TOWN_BY_CODE[t.c] = t; });
+
+      initMap();
+      renderScatter('rubber1');
+      renderForest('stage1_24_25');
+      renderBuckets('hispanic');
+      renderMiddlesex();
+      renderSplits();
+      initExplorer();
+
+      document.querySelectorAll('#scatter-btns .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#scatter-btns .btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderScatter(btn.dataset.mode);
+        });
+      });
+
+      document.querySelectorAll('#model-btns .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#model-btns .btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderForest(btn.dataset.model);
+        });
+      });
+
+      document.querySelectorAll('#bucket-btns .btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#bucket-btns .btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderBuckets(btn.dataset.bucket);
+        });
+      });
+    }).catch((err) => {
+      console.error('Failed to load Story 05 data:', err);
+      document.getElementById('town-detail-panel').innerHTML = `<div style="color:var(--rep);">Error loading Story 05 data bundle. Serve over HTTP (e.g. <code>python -m http.server</code>).</div>`;
+    });
+  </script>
+</body>
+</html>
