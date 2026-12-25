@@ -662,14 +662,14 @@
   <header class="hero">
     <div class="container">
       <div class="prose">
-        <div class="kicker">Story 05 &middot; Municipal-Level Statistical Analysis</div>
+        <div class="kicker">Story 05 &middot; Town-by-Town Deep Dive</div>
         <h1>Inside New Jersey&rsquo;s 564 Towns</h1>
         <p class="dek">
-          With only 21 counties, county averages blur very different neighbors together&mdash;Perth Amboy and Edison in Middlesex, Lakewood and Brick in Ocean, Newark and Millburn in Essex. Zooming all the way into all 564 certified municipalities reveals what actually drove New Jersey&rsquo;s two-stage blue wave: demographics explained 81% of 2025, then almost vanished in 2026.
+          With only 21 counties, county averages blur very different neighbors together&mdash;Perth Amboy and Edison in Middlesex, Lakewood and Brick in Ocean, Newark and Millburn in Essex. Looking at every single one of New Jersey&rsquo;s 564 towns shows how two very different elections unfolded back to back: who lives in a town drove almost everything in 2025, then gave way to a broad, everywhere wave in 2026.
         </p>
         <div class="meta-bar">
           <span><strong>Coverage:</strong> All 564 NJ Municipalities (100% Certified 2020&ndash;2026)</span>
-          <span><strong>Joins:</strong> Census ACS 2024 &middot; NJ Division of Taxation &middot; NJDEP Electric Territories</span>
+          <span><strong>Paired With:</strong> U.S. Census Demographics &middot; NJ Property Taxes &middot; Electric Utility Territories</span>
         </div>
       </div>
 
@@ -681,8 +681,8 @@
         </div>
         <div class="kpi-card">
           <div class="kpi-value emerald">81% &rarr; 24%</div>
-          <div class="kpi-label">Variance Explained (R&sup2;)</div>
-          <div class="kpi-sub">Demographics &amp; local proxies explained <strong>81%</strong> of Act I (2025), but only <strong>24%</strong> of Act II (2026 contested House).</div>
+          <div class="kpi-label">Driven by Town Demographics</div>
+          <div class="kpi-sub">Demographics and local traits accounted for <strong>81%</strong> of how towns swung in 2025, but just <strong>24%</strong> in 2026&rsquo;s House races.</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-value teal">+32.4 vs. +3.3</div>
@@ -759,24 +759,24 @@
           At the county level (Story 01), New Jersey&rsquo;s 2024&rarr;2025 rebound looked like a stretched rubber band snapping back. With <strong>564 municipalities</strong> instead of 21 counties, that pattern becomes unmistakable&mdash;and the contrast between 2025 and 2026 gets even sharper.
         </p>
         <p>
-          In <strong>Act I (2024&rarr;2025)</strong>, the towns that swung hardest to Trump in 2024 snapped back hardest for Sherrill (vote-weighted <code>r = &minus;0.775</code>, slope <code>&minus;1.13</code>): <strong>Union City</strong> (<code>&minus;27.1</code> &rarr; <code>+52.1</code>), <strong>Perth Amboy</strong> (<code>&minus;35.0</code> &rarr; <code>+47.2</code>), <strong>West New York</strong> (<code>&minus;25.5</code> &rarr; <code>+43.6</code>), and <strong>Paterson</strong> (<code>&minus;33.6</code> &rarr; <code>+42.8</code>).
+          In <strong>Act I (2024&rarr;2025)</strong>, the towns that swung hardest to Trump in 2024 snapped right back for Sherrill in 2025&mdash;often erasing every point of Trump&rsquo;s gain and then some: <strong>Union City</strong> (<code>&minus;27.1</code> &rarr; <code>+52.1</code>), <strong>Perth Amboy</strong> (<code>&minus;35.0</code> &rarr; <code>+47.2</code>), <strong>West New York</strong> (<code>&minus;25.5</code> &rarr; <code>+43.6</code>), and <strong>Paterson</strong> (<code>&minus;33.6</code> &rarr; <code>+42.8</code>).
         </p>
         <p>
-          Now switch the scatter plot to <strong>Act II Contested House vs. Act I</strong>: the correlation across 551 contested municipalities drops to <strong><code>r = +0.002</code></strong>&mdash;literally zero. Where a town moved in 2025 told you almost nothing about how far it moved in 2026, because 2026 was a broad statewide midterm tide lifting suburban, exurban, and Shore towns right alongside diverse cities.
+          Now switch the chart to <strong>2026 House Wave vs. 2025 Rebound</strong>: the slanted rubber-band line turns dead flat. How far a town bounced back in 2025 told you almost nothing about how far it swung in 2026, because 2026 was a broad statewide midterm tide lifting suburban, exurban, and Shore towns right alongside diverse cities.
         </p>
       </div>
 
       <div class="viz-card">
         <div class="viz-header">
           <div>
-            <div class="viz-title" id="scatter-title">Act I (2024&rarr;2025) vs. 2020&rarr;2024 Trump Shift (All 564 Towns)</div>
-            <p class="viz-sub" id="scatter-sub">Each circle is a municipality sized by 2026 votes and colored by county archetype. Hover any point for exact numbers.</p>
+            <div class="viz-title" id="scatter-title">2025 Rebound vs. 2024 Trump Shift (All 564 Towns)</div>
+            <p class="viz-sub" id="scatter-sub">Each circle is a town sized by 2026 votes and colored by region type. Hover any dot for exact numbers.</p>
           </div>
           <div class="btn-group" id="scatter-btns">
-            <button class="btn btn-emerald active" data-mode="rubber1">Act I vs. 20&rarr;24 (r = &minus;0.78)</button>
-            <button class="btn btn-emerald" data-mode="act2_vs_act1">Act II House vs. Act I (r = 0.00)</button>
-            <button class="btn btn-emerald" data-mode="hisp_act1">Act I vs. % Hispanic (r = +0.82)</button>
-            <button class="btn btn-emerald" data-mode="tax_act2">Act II House vs. Tax Rate (r = &minus;0.02)</button>
+            <button class="btn btn-emerald active" data-mode="rubber1">2025 Rebound vs. 2024 Shift</button>
+            <button class="btn btn-emerald" data-mode="act2_vs_act1">2026 House vs. 2025 Rebound</button>
+            <button class="btn btn-emerald" data-mode="hisp_act1">2025 Rebound vs. % Hispanic</button>
+            <button class="btn btn-emerald" data-mode="tax_act2">2026 House vs. Property Tax Rate</button>
           </div>
         </div>
         <div class="svg-wrap" id="scatter-svg-wrap"></div>
@@ -784,47 +784,28 @@
       </div>
     </section>
 
-    <!-- SECTION 3: STATISTICAL MODELING & DEMOGRAPHIC / POCKETBOOK DRIVERS -->
+    <!-- SECTION 3: DEMOGRAPHIC, COMMUTER & POCKETBOOK DRIVERS -->
     <section class="story-section" id="sec-models">
-      <div class="section-num">Part 03 &middot; Multivariate Models &amp; Pocketbook Tests</div>
+      <div class="section-num">Part 03 &middot; What Actually Moved the Needle</div>
       <h2>Demographics, Commuters, Property Taxes &amp; Electric Bills</h2>
       <div class="prose">
         <p>
-          To untangle overlapping forces&mdash;especially collinearity between college education, household income, and commuting&mdash;we fit <strong>vote-weighted least squares (WLS)</strong> regressions across New Jersey&rsquo;s municipalities with <strong>HC1 heteroskedasticity-robust standard errors</strong> and verified Variance Inflation Factors (all <code>VIF &lt; 4.8</code>). Following best practice for New Jersey, <code>% Hispanic</code> and <code>% Asian</code> are modeled separately rather than lumped into a single immigrant proxy.
+          In New Jersey, who lives in a town and what people pay to live there are tightly tangled together&mdash;affluent commuter suburbs also tend to have more college graduates and steeper property-tax bills. To see which forces actually mattered on their own, we first grouped all 564 towns by their demographics, tax rates, and electric utility, and then compared every town side by side while holding all other town traits steady.
         </p>
         <div class="callout">
-          <strong>Three headline takeaways from the 564-town models:</strong>
-          <br />1. <strong>Hispanic &amp; Asian towns drove Act I on different scales:</strong> Holding education, income, age, taxes, and utilities constant, a +1 SD increase in <code>% Hispanic</code> predicted <strong>+5.9 pts</strong> in 2025 (and &minus;5.0 pts in 2024), while +1 SD in <code>% Asian</code> predicted <strong>+3.0 pts</strong> (and &minus;2.3 pts in 2024). In 2026 House races, both dropped to statistical zero.
-          <br />2. <strong>Out-of-state commuters led the 2026 House wave:</strong> In 2026 contested House races, <code>% out-of-state commuters</code> (NYC and Philly metro suburbs) emerged as the strongest positive predictor (<strong>+2.3 pts per +1 SD</strong>, <code>t = +3.4</code>), while heavily Black urban centers&mdash;already at D+80 to D+92&mdash;had less numerical room to swing further.
-          <br />3. <strong>Property tax rates didn&rsquo;t predict swings, while utility territories flipped between 2025 and 2026:</strong> Effective property-tax rates had <strong>no statistically significant effect</strong> once demographics were controlled in either 2025 (<code>t = +1.5</code>) or 2026 House (<code>t = &minus;0.1</code>). Electric utility territories diverged sharply in 2025&mdash;when energy bills dominated the governor&rsquo;s race, with JCP&amp;L (&minus;2.4 pts), ACE (&minus;2.3 pts), and RECO (&minus;3.8 pts) lagging PSE&amp;G even after demographic controls&mdash;before disappearing in 2026 House (JCP&amp;L +0.4 ns, ACE &minus;1.3 ns).
+          <strong>Three headline takeaways from comparing all 564 towns:</strong>
+          <br />1. <strong>Hispanic and Asian communities drove 2025 on different scales:</strong> Even among towns with similar incomes, education, taxes, and utilities, heavily Hispanic towns swung roughly <strong>+6 extra points</strong> toward Democrats in 2025 (reversing a <strong>&minus;5 point</strong> shift to Trump in 2024), while heavily Asian towns swung <strong>+3 extra points</strong> (after moving <strong>&minus;2.3 points</strong> toward Trump in 2024). By 2026&rsquo;s House races, both gaps disappeared.
+          <br />2. <strong>Out-of-state commuters led the 2026 House wave:</strong> In 2026&rsquo;s contested House races, towns packed with NYC and Philadelphia commuters jumped <strong>+2.3 points</strong> further than otherwise similar towns. Meanwhile, heavily Black urban centers&mdash;already voting D+80 to D+92&mdash;simply had less room left on the scoreboard to climb.
+          <br />3. <strong>Property taxes didn&rsquo;t predict swings, while electric bills mattered in 2025&mdash;then faded in 2026:</strong> High-tax and low-tax towns swung at nearly the same pace once you account for who lives there. Electric utility territories were a different story: in 2025, when utility rate hikes dominated the governor&rsquo;s race, towns served by <strong>JCP&amp;L</strong> (<strong>&minus;2.4 pts</strong>), <strong>ACE</strong> (<strong>&minus;2.3 pts</strong>), and <strong>RECO</strong> (<strong>&minus;3.8 pts</strong>) lagged otherwise similar <strong>PSE&amp;G</strong> towns. By 2026&rsquo;s House races, that utility gap had largely vanished.
         </div>
       </div>
 
-      <div class="viz-card">
-        <div class="viz-header">
-          <div>
-            <div class="viz-title">Vote-Weighted Regression Coefficients (+1 SD Effect in Margin Points)</div>
-            <p class="viz-sub">Horizontal bars show how many margin points a +1 SD increase in each predictor adds, holding all other predictors constant (whiskers = 95% HC1 robust CI; solid = p &lt; 0.05).</p>
-          </div>
-          <div class="btn-group" id="model-btns">
-            <button class="btn btn-dem active" data-model="stage1_24_25">Act I: 24&rarr;25 Gov</button>
-            <button class="btn btn-dem" data-model="stage2_hse_25_26">Act II: 25&rarr;26 House</button>
-            <button class="btn btn-dem" data-model="trump_20_24">20&rarr;24 Trump Shift</button>
-            <button class="btn btn-dem" data-model="stage2_sen_25_26">Act II: 25&rarr;26 Senate</button>
-            <button class="btn btn-dem" data-model="booker_20_26">Booker: 20&rarr;26</button>
-            <button class="btn btn-dem" data-model="stage2_hse_turnout">Act II + Turnout/VBM</button>
-          </div>
-        </div>
-        <div class="model-meta-strip" id="model-meta"></div>
-        <div class="svg-wrap" id="forest-svg-wrap"></div>
-      </div>
-
-      <div class="two-col">
+      <div class="two-col" style="margin:22px 0;">
         <div class="viz-card" style="margin:0;">
           <div class="viz-header">
             <div>
               <div class="viz-title" id="bucket-title">Swings by Town Hispanic Share</div>
-              <p class="viz-sub">Vote-weighted average swings across all 564 towns.</p>
+              <p class="viz-sub">Average swings across all 564 towns (larger towns weighted by votes cast).</p>
             </div>
             <div class="btn-group" id="bucket-btns">
               <button class="btn btn-emerald active" data-bucket="hispanic">% Hispanic</button>
@@ -849,6 +830,25 @@
             <strong>Why separate Hispanic &amp; Asian towns:</strong> Perth Amboy (83.6% Hispanic) plunged &minus;35.0 in 2024 and exploded +47.2 in 2025, then added +5.4 in 2026. Edison (52.7% Asian, 58.4% college) swung less wildly in 2024 (&minus;14.5) and 2025 (+24.1), but delivered a huge <strong>+17.8-pt</strong> Booker-vs.-Booker gain over 2020.
           </p>
         </div>
+      </div>
+
+      <div class="viz-card">
+        <div class="viz-header">
+          <div>
+            <div class="viz-title">Holding Everything Else Equal: Which Town Traits Mattered Most?</div>
+            <p class="viz-sub">Each bar shows how many extra Democratic (blue) or Republican (red) points a typical step up in that trait added, after accounting for every other trait at once. Solid bars mark clear patterns; faded bars could just be chance.</p>
+          </div>
+          <div class="btn-group" id="model-btns">
+            <button class="btn btn-dem active" data-model="stage1_24_25">Act I: 24&rarr;25 Gov</button>
+            <button class="btn btn-dem" data-model="stage2_hse_25_26">Act II: 25&rarr;26 House</button>
+            <button class="btn btn-dem" data-model="trump_20_24">20&rarr;24 Trump Shift</button>
+            <button class="btn btn-dem" data-model="stage2_sen_25_26">Act II: 25&rarr;26 Senate</button>
+            <button class="btn btn-dem" data-model="booker_20_26">Booker: 20&rarr;26</button>
+            <button class="btn btn-dem" data-model="stage2_hse_turnout">Act II + Turnout &amp; Mail-In</button>
+          </div>
+        </div>
+        <div class="model-meta-strip" id="model-meta"></div>
+        <div class="svg-wrap" id="forest-svg-wrap"></div>
       </div>
     </section>
 
@@ -942,13 +942,13 @@
       </div>
 
       <div class="notes-box">
-        <h3>Notes, Sources, Modeling Conventions &amp; Verified NJ DOS PDF Errata</h3>
+        <h3>Notes, Sources &amp; Technical Details</h3>
         <ul>
           <li><strong>Certified Election Returns (All 564 Municipalities):</strong> Parsed from 159 certified NJ Division of Elections municipal PDFs covering 2020 President, 2020 U.S. Senate, 2024 President, 2025 Governor, 2025 Ballots Cast, 2026 U.S. Senate, 2026 Ballots Cast, and 2026 U.S. House (NJ-01 through NJ-12). Every county and congressional district reconciles 100.0% to certified statewide totals (including non-municipal Federal Overseas rows).</li>
           <li><strong>Verified NJ DOS Municipal PDF Errata Corrected:</strong> Cross-contest turnout audits across all 564 towns caught four row-label transpositions in the published NJ DOS municipal PDFs, each verified against adjacent county/ballots-cast reports: (1) <code>2025 Camden Governor</code> shifted the three Haddon municipalities by one row (verified against 2025 Camden Ballots Cast: Haddon Twp 8,155, Haddonfield 6,535, Haddon Heights 4,199); (2) <code>2025 Burlington Ballots Cast</code> swapped Medford (12,780) and Medford Lakes (2,258); (3) <code>2026 NJ-06 House</code> transposed Neptune Township (11,134) and Neptune City (1,808); and (4) <code>2026 NJ-02 House</code> mislabeled Seaside Park&rsquo;s 343-vote NJ-02 precinct as Seaside Heights (verified against Ocean County Clerk Clarity ENR).</li>
           <li><strong>Crosswalk &amp; Municipal Consolidation:</strong> Built from NJGIN Layer 8 shoreline-clipped boundaries (565 polygons) joined 1:1 by 10-digit Census county-subdivision GEOID to ACS 2024 5-Year Estimates (564 municipalities). Pine Valley Borough (<code>0429</code>), which merged into Pine Hill Borough (<code>0428</code>) on January 1, 2022, is dissolved into Pine Hill for consistent 2020&ndash;2026 comparison.</li>
-          <li><strong>Demographics, Taxes &amp; Utilities:</strong> Demographics and commuting shares come from U.S. Census Bureau ACS 2024 5-Year Estimates (tables B01002, B01003, B03002, B05002, B08007, B08301, B08303, B15003, B19013, B25003, B25077). 2025 Effective Property Tax Rates and Average Residential Property Tax Bills come from the NJ Division of Taxation. Electric utility territories come from spatial point-in-polygon joins against the NJDEP / NJBPU Electric Utilities Territory Map (Layer 10).</li>
-          <li><strong>Regression Specification:</strong> All multivariate models use vote-weighted least squares (WLS, weighted by 2026 Senate or contested House votes cast) with HC1 heteroskedasticity-robust standard errors. Three micro-municipalities lacking ACS median household income estimates (Teterboro, Tavistock, Walpack; 28 combined 2026 votes) are excluded from regressions (<code>n = 561</code> statewide; <code>n = 548</code> contested House excluding NJ-08 towns). All core predictors satisfy <code>VIF &lt; 4.8</code>.</li>
+          <li><strong>Demographics, Taxes &amp; Utilities:</strong> Demographics and commuting shares come from U.S. Census Bureau ACS 2024 5-Year Estimates. 2025 Effective Property Tax Rates and Average Residential Property Tax Bills come from the NJ Division of Taxation. Electric utility territories come from spatial joins against the NJDEP / NJBPU Electric Utilities Territory Map (Layer 10).</li>
+          <li><strong>For data readers (statistical details):</strong> The "Holding Everything Else Equal" chart uses vote-weighted least squares (WLS) across <code>n = 561</code> municipalities (excluding Teterboro, Tavistock, and Walpack, which lack ACS income estimates; <code>n = 548</code> for contested House) with HC1 robust standard errors, standardized +1 SD effect sizes, and verified collinearity checks (all <code>VIF &lt; 4.8</code>). Key weighted correlations: Act I vs. 2020&rarr;2024 <code>r = &minus;0.775</code>; Act II House vs. Act I <code>r = +0.002</code>; Act I vs. % Hispanic <code>r = +0.820</code>; Act II House vs. Tax Rate <code>r = &minus;0.018</code>. Model fit (<code>R&sup2;</code>): 2020&rarr;2024 <code>0.767</code>, Act I <code>0.810</code>, Act II Senate <code>0.554</code>, Act II House <code>0.240</code>, Booker 2020&rarr;2026 <code>0.477</code>.</li>
         </ul>
       </div>
     </section>
@@ -1313,17 +1313,19 @@
     // ------------------------------------------------------------
     const SCATTER_MODES = {
       rubber1: {
-        title: 'Act I (2024→2025) vs. 2020→2024 Trump Shift (All 564 Towns)',
-        sub: 'Vote-weighted r = −0.775 (R² = 0.60): towns that moved hardest to Trump in 2024 snapped back hardest for Sherrill in 2025.',
+        title: '2025 Rebound vs. 2024 Trump Shift (All 564 Towns)',
+        sub: 'Towns that swung hardest to Trump in 2024 snapped right back for Sherrill in 2025—a tight downward diagonal.',
+        badge: 'Strong rubber band (564 towns)',
         xKey: 'sw24', yKey: 'sw1',
-        xLabel: '2020 → 2024 President Swing (pts, negative = toward Trump)',
-        yLabel: '2024 → 2025 Governor Swing (pts, positive = toward Sherrill)',
+        xLabel: '2020 → 2024 President Swing (pts, left = toward Trump)',
+        yLabel: '2024 → 2025 Governor Swing (pts, up = toward Sherrill)',
         corrKey: 'stage1_vs_2024',
         callouts: ['Union City', 'Perth Amboy City', 'Paterson City', 'Edison', 'Lakewood', 'Toms River']
       },
       act2_vs_act1: {
-        title: 'Act II Clean House Wave (2025→2026) vs. Act I Snapback (2024→2025)',
-        sub: 'Vote-weighted r = +0.002 across 551 contested towns: zero correlation proves 2026 was a completely distinct wave.',
+        title: '2026 House Wave vs. 2025 Rebound (551 Contested Towns)',
+        sub: 'A dead-flat line: how far a town bounced back in 2025 had virtually no connection to how far it swung in 2026.',
+        badge: 'Virtually no link (551 towns)',
         xKey: 'sw1', yKey: 'sw2h',
         xLabel: 'Act I: 2024 → 2025 Governor Swing (pts)',
         yLabel: 'Act II: 2025 → 2026 Contested House Swing (pts)',
@@ -1331,8 +1333,9 @@
         callouts: ['Union City', 'Perth Amboy City', 'Paterson City', 'Teaneck', 'Tenafly', 'Edison']
       },
       hisp_act1: {
-        title: 'Act I (2024→2025) Snapback vs. Town Hispanic Share (ACS 2024)',
-        sub: 'Vote-weighted r = +0.820 (R² = 0.67): Hispanic population share alone tracks two-thirds of the 2025 municipal swing.',
+        title: '2025 Rebound vs. Town Hispanic Share (All 564 Towns)',
+        sub: 'Hispanic population share alone tracks two-thirds of how New Jersey’s 564 towns swung in 2025.',
+        badge: 'Strong match (564 towns)',
         xKey: 'hisp', yKey: 'sw1',
         xLabel: 'Hispanic or Latino Share of Population (%)',
         yLabel: 'Act I: 2024 → 2025 Governor Swing (pts)',
@@ -1340,8 +1343,9 @@
         callouts: ['Union City', 'Perth Amboy City', 'Paterson City', 'Elizabeth City', 'Edison', 'Lakewood']
       },
       tax_act2: {
-        title: 'Act II Contested House Wave (2025→2026) vs. 2025 Effective Property Tax Rate',
-        sub: 'Vote-weighted r = −0.018: New Jersey’s highest-taxed and lowest-taxed towns swung at virtually identical rates.',
+        title: '2026 House Wave vs. 2025 Property Tax Rate (551 Contested Towns)',
+        sub: 'Virtually flat: New Jersey’s highest-taxed and lowest-taxed towns swung at almost identical rates.',
+        badge: 'Flat trend (551 towns)',
         xKey: 'etr', yKey: 'sw2h',
         xLabel: '2025 Equalized Effective Property Tax Rate (%)',
         yLabel: 'Act II: 2025 → 2026 Contested House Swing (pts)',
@@ -1395,14 +1399,14 @@
         svg += `<line x1="${pad.l}" y1="${sy(0)}" x2="${W - pad.r}" y2="${sy(0)}" stroke="#94a3b8" stroke-dasharray="4,4" stroke-width="1"/>`;
       }
 
-      // Weighted regression trendline
+      // Trendline
       if (corr) {
         const x1 = xMin + xPad * 0.5, x2 = xMax - xPad * 0.5;
         const y1 = corr.slope * x1 + corr.intercept;
         const y2 = corr.slope * x2 + corr.intercept;
         svg += `<line x1="${sx(x1)}" y1="${sy(y1)}" x2="${sx(x2)}" y2="${sy(y2)}" stroke="#14171c" stroke-width="2" stroke-dasharray="6,4" opacity="0.75"/>`;
-        svg += `<rect x="${W - pad.r - 200}" y="${pad.t + 6}" width="194" height="28" rx="5" fill="#ffffff" fill-opacity="0.92" stroke="#e2dfd7"/>`;
-        svg += `<text x="${W - pad.r - 103}" y="${pad.t + 24}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1a1c1e" class="mono">weighted r = ${corr.r >= 0 ? '+' : ''}${corr.r.toFixed(3)} (n=${corr.n})</text>`;
+        svg += `<rect x="${W - pad.r - 216}" y="${pad.t + 6}" width="210" height="28" rx="5" fill="#ffffff" fill-opacity="0.94" stroke="#e2dfd7"/>`;
+        svg += `<text x="${W - pad.r - 111}" y="${pad.t + 24}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1a1c1e">${cfg.badge}</text>`;
       }
 
       // Dots (largest in back)
@@ -1460,20 +1464,18 @@
     function renderForest(modelKey) {
       const mod = DATA.models[modelKey];
       document.getElementById('model-meta').innerHTML = `
-        <span>Model: <strong>${mod.label}</strong></span>
-        <span>Towns: <strong>n = ${mod.n}</strong></span>
-        <span>Weighted R&sup2;: <strong>${(mod.r2 * 100).toFixed(1)}%</strong> (adj. ${(mod.adj_r2 * 100).toFixed(1)}%)</span>
-        <span>SEs: <strong>HC1 Robust</strong></span>
+        <span>Election: <strong>${mod.label}</strong></span>
+        <span>Towns compared: <strong>${mod.n}</strong></span>
+        <span>Share of swing explained by these town traits: <strong>${Math.round(mod.r2 * 100)}%</strong></span>
       `;
 
       const terms = mod.terms.slice();
       const rowH = 30;
-      const pad = { t: 24, r: 95, b: 36, l: 225 };
+      const pad = { t: 24, r: 120, b: 36, l: 225 };
       const W = 920;
       const H = pad.t + pad.b + terms.length * rowH;
       const iw = W - pad.l - pad.r;
 
-      // Compute 95% CI in +1 SD units (scale SE by pts_per_sd / coef)
       const items = terms.map((t) => {
         const scale = Math.abs(t.coef) > 1e-9 ? Math.abs(t.pts_per_sd / t.coef) : 0;
         const seSd = t.se_hc1 * scale;
@@ -1484,7 +1486,6 @@
       const zeroX = sx(0);
 
       let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;">`;
-      // Vertical grid
       const step = maxAbs > 10 ? 4 : 2;
       for (let v = -Math.floor(maxAbs / step) * step; v <= Math.floor(maxAbs / step) * step; v += step) {
         const px = sx(v);
@@ -1495,7 +1496,7 @@
       items.forEach((it, i) => {
         const cy = pad.t + i * rowH + rowH / 2;
         const barCol = it.pts_per_sd >= 0 ? '#1d5fa7' : '#b8322a';
-        const op = it.sig ? 0.92 : 0.35;
+        const op = it.sig ? 0.92 : 0.28;
         if (i % 2 === 1) {
           svg += `<rect x="0" y="${pad.t + i * rowH}" width="${W}" height="${rowH}" fill="#faf9f6"/>`;
         }
@@ -1503,10 +1504,10 @@
         const bx = Math.min(zeroX, sx(it.pts_per_sd));
         const bw = Math.abs(sx(it.pts_per_sd) - zeroX);
         svg += `<rect x="${bx.toFixed(1)}" y="${(cy - 7).toFixed(1)}" width="${bw.toFixed(1)}" height="14" rx="3" fill="${barCol}" fill-opacity="${op}"/>`;
-        svg += `<line x1="${sx(it.lo).toFixed(1)}" y1="${cy}" x2="${sx(it.hi).toFixed(1)}" y2="${cy}" stroke="#14171c" stroke-width="1.6" opacity="${it.sig ? 0.85 : 0.45}"/>`;
-        svg += `<circle cx="${sx(it.pts_per_sd).toFixed(1)}" cy="${cy}" r="3.2" fill="#14171c" opacity="${it.sig ? 0.95 : 0.45}"/>`;
-        const valLbl = `${fmtPts(it.pts_per_sd)} ${it.sig ? (it.p_value < 0.001 ? '***' : it.p_value < 0.01 ? '**' : '*') : '(ns)'}`;
-        svg += `<text x="${W - pad.r + 8}" y="${cy + 4}" font-size="11" font-weight="${it.sig ? 600 : 400}" fill="${it.sig ? barCol : '#94a3b8'}" class="mono">${valLbl}</text>`;
+        svg += `<line x1="${sx(it.lo).toFixed(1)}" y1="${cy}" x2="${sx(it.hi).toFixed(1)}" y2="${cy}" stroke="#14171c" stroke-width="1.3" opacity="${it.sig ? 0.55 : 0.25}"/>`;
+        svg += `<circle cx="${sx(it.pts_per_sd).toFixed(1)}" cy="${cy}" r="3" fill="#14171c" opacity="${it.sig ? 0.9 : 0.35}"/>`;
+        const valLbl = it.sig ? `${fmtPts(it.pts_per_sd)} pts` : 'no clear effect';
+        svg += `<text x="${W - pad.r + 8}" y="${cy + 4}" font-size="11" font-weight="${it.sig ? 600 : 400}" fill="${it.sig ? barCol : '#94a3b8'}" class="${it.sig ? 'mono' : ''}">${valLbl}</text>`;
       });
 
       svg += '</svg>';
