@@ -1,4 +1,4 @@
-﻿"""Unit and integration tests for Mode A (run_florida.py and flcf/fl_files.py)."""
+"""Unit and integration tests for Mode A (run_florida.py and flcf/fl_files.py)."""
 import argparse
 import json
 import sys
