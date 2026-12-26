@@ -9,6 +9,7 @@
   --bg:#f4f6f8; --panel:#ffffff; --fg:#1a1f27; --muted:#5a6373; --rule:#d9dee6;
   --dem:#2457c9; --rep:#c3352b; --mid:#eef0f3; --old:#0d7d86; --new:#b8730b; --line:#1a1f27;
   --band:rgba(13,125,134,.08); --cross:rgba(36,87,201,.07);
+  --rep-tint:rgba(195,53,43,.14); --dem-tint:rgba(36,87,201,.14); --comp:#d59b2d;
   --f-display:"Archivo","Arial Narrow",Arial,sans-serif;
   --f-body:"Literata",Georgia,"Times New Roman",serif;
   --f-data:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -16,14 +17,16 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#12161c; --panel:#1a2029; --fg:#e7ebf1; --muted:#9aa4b3; --rule:#2c3542;
   --dem:#6f9bff; --rep:#ff7468; --mid:#2a313c; --old:#3fc3cc; --new:#f0a83a; --line:#f2f4f7;
-  --band:rgba(63,195,204,.10); --cross:rgba(111,155,255,.10); color-scheme:dark}}
+  --band:rgba(63,195,204,.10); --cross:rgba(111,155,255,.10);
+  --rep-tint:rgba(255,116,104,.18); --dem-tint:rgba(111,155,255,.18); --comp:#e3b34c; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#12161c; --panel:#1a2029; --fg:#e7ebf1; --muted:#9aa4b3; --rule:#2c3542;
   --dem:#6f9bff; --rep:#ff7468; --mid:#2a313c; --old:#3fc3cc; --new:#f0a83a; --line:#f2f4f7;
-  --band:rgba(63,195,204,.10); --cross:rgba(111,155,255,.10); color-scheme:dark}
+  --band:rgba(63,195,204,.10); --cross:rgba(111,155,255,.10);
+  --rep-tint:rgba(255,116,104,.18); --dem-tint:rgba(111,155,255,.18); --comp:#e3b34c; color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:17px;line-height:1.62}
-.wrap{max-width:920px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px;display:grid;gap:34px}
+.wrap{max-width:920px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px;display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
 .prose{max-width:68ch;display:grid;gap:14px}
 .prose p{margin:0}
 .eyebrow{font:500 12px/1.2 var(--f-data);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -63,7 +66,7 @@ h2{font:700 26px/1.15 var(--f-display);font-stretch:85%;margin:0;text-wrap:balan
 .controls{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
 .ctrl-left,.ctrl-right{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:6px;overflow:hidden;width:max-content;max-width:100%}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:6px;overflow:hidden;max-width:100%}
 .seg button{font:500 12.5px var(--f-data);background:var(--panel);color:var(--fg);border:0;padding:6px 11px;cursor:pointer}
 .seg button+button{border-left:1px solid var(--rule)}
 .seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
@@ -96,8 +99,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stat-card .k{font:500 11px/1.25 var(--f-data);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .stat-card .v{font:700 20px/1.15 var(--f-data)}
 .stat-card .s{font:400 11.5px/1.3 var(--f-data);color:var(--muted)}
+/* Stacked competitiveness bar & lens banner */
+.stack-list{display:grid;gap:10px}
+.stack-row{display:grid;grid-template-columns:132px 1fr;gap:12px;align-items:center}
+.stack-lbl{font:600 13px/1.2 var(--f-data)}
+.stack-bar{display:flex;height:30px;border-radius:4px;overflow:hidden;border:1px solid var(--rule);font:600 12.5px/30px var(--f-data)}
+.stack-bar span{display:block;text-align:center;color:#fff;white-space:nowrap;overflow:hidden;transition:width .25s}
+.stack-bar .seg-r{background:var(--rep)}
+.stack-bar .seg-c{background:var(--comp);color:#1a1f27}
+.stack-bar .seg-d{background:var(--dem)}
+.stack-legend{display:flex;flex-wrap:wrap;gap:14px;font:500 12px var(--f-data);color:var(--muted)}
+.stack-legend i{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.lens-banner{font:500 13px/1.45 var(--f-data);background:var(--panel);border:1px solid var(--new);border-left:4px solid var(--new);border-radius:5px;padding:10px 14px;color:var(--fg)}
+.subhead{font:700 15px/1.25 var(--f-display);font-stretch:90%;margin:4px 0 0;color:var(--fg)}
 /* Maps */
-.map-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.map-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;min-width:0}
 .maps{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .mapbox{display:grid;gap:6px;min-width:0}
 .mapbox .lab{font:600 13px/1.2 var(--f-data)}
@@ -156,9 +172,11 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
 @media (max-width:700px){
   .maps,.mc-banner,.sim-grid{grid-template-columns:1fr}
   .risk-cards{grid-template-columns:repeat(2,1fr)}
-  .seatrow{grid-template-columns:1fr}
+  .seatrow,.stack-row{grid-template-columns:1fr}
   .squares{grid-template-columns:repeat(14,1fr)}
   .sim-delta{text-align:left}
+  .chart svg{min-width:0}
+  .seg button{padding:5px 8px;font-size:11.5px}
 }
 @media (prefers-reduced-motion:no-preference){.sq,.dist{transition:fill .25s,opacity .2s}}
 </style>
@@ -188,26 +206,27 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
   <!-- Act 1: What happened? -->
   <section class="panel" aria-label="2026 seat outcomes">
     <h3>Seats from the same 2026 votes</h3>
-    <div class="seats" id="seats"><!-- STATIC:SEATS --><div class="seatrow"><span class="lab o">2022 map (old)</span><div class="squares"><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span></div><span class="tally"><span class="d">9 D</span> · <span class="r">19 R</span></span></div><div class="seatrow"><span class="lab n">2026 map (new)</span><div class="squares"><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span></div><span class="tally"><span class="d">8 D</span> · <span class="r">20 R</span></span></div><div class="seat-callout">Estimated redraw effect on 2026 House votes: <strong class="r">+1 Republican seat</strong> (9 D old vs. 8 D new)</div><!-- /STATIC:SEATS --></div>
+    <div class="seats" id="seats"><!-- STATIC:SEATS --><div class="seatrow"><span class="lab o">2022 map (old)</span><div class="squares"><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span></div><span class="tally"><span class="d">9 D</span> Â· <span class="r">19 R</span></span></div><div class="seatrow"><span class="lab n">2026 map (new)</span><div class="squares"><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq D"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span><span class="sq R"></span></div><span class="tally"><span class="d">8 D</span> Â· <span class="r">20 R</span></span></div><div class="seat-callout">Estimated redraw effect on 2026 House votes: <strong class="r">+1 Republican seat</strong> (9 D old vs. 8 D new)</div><!-- /STATIC:SEATS --></div>
     <p class="caption" id="seat-cap"><!-- STATIC:SEAT_CAP -->Statewide two-party Democratic House vote: 49.5%. Difference: 1 seat. Efficiency gap -21.1% old vs. -23.5% new (negative favors Republicans).<!-- /STATIC:SEAT_CAP --></p>
   </section>
 
   <section class="panel" aria-label="Seat outcomes across electoral environments">
     <h3>Same maps. Different electoral environments.</h3>
-    <p class="caption">Democratic seat outcomes under the uniform-swing model across three statewide vote environments (2026 House baseline).</p>
-    <div class="scen-list" id="scenarios"><!-- STATIC:SCENARIOS --><div class="scen-group"><div class="scen-head"><span>At 2024 House vote levels</span><span class="num">42.8% D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:28.6%"></span></div><span class="num">8 D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:14.3%"></span></div><span class="num">4 D</span></div><div class="scen-note">4-seat Republican advantage under the new map</div></div><div class="scen-group"><div class="scen-head"><span>At 2026 House vote levels</span><span class="num">49.5% D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:32.1%"></span></div><span class="num">9 D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:28.6%"></span></div><span class="num">8 D</span></div><div class="scen-note">1-seat Republican advantage under the new map</div></div><div class="scen-group"><div class="scen-head"><span>At 50.0% Democratic vote</span><span class="num">50.0% D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:42.9%"></span></div><span class="num">12 D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:42.9%"></span></div><span class="num">12 D</span></div><div class="scen-note">No seat advantage</div></div><!-- /STATIC:SCENARIOS --></div>
+    <p class="caption" id="scen-cap">Democratic seat outcomes under the uniform-swing model across three statewide vote environments (2026 House baseline).</p>
+    <div class="scen-list" id="scenarios"><!-- STATIC:SCENARIOS --><div class="scen-group"><div class="scen-head"><span>At 2024 House vote levels</span><span class="num">42.8% D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:28.6%"></span></div><span class="num">8 D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:14.3%"></span></div><span class="num">4 D</span></div><div class="scen-note">4-seat Republican advantage from the redraw (8 D old vs. 4 D new)</div></div><div class="scen-group"><div class="scen-head"><span>At 2026 House vote levels</span><span class="num">49.5% D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:32.1%"></span></div><span class="num">9 D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:28.6%"></span></div><span class="num">8 D</span></div><div class="scen-note">1-seat Republican advantage from the redraw (9 D old vs. 8 D new)</div></div><div class="scen-group"><div class="scen-head"><span>At 50.0% Democratic vote</span><span class="num">50.0% D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:42.9%"></span></div><span class="num">12 D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:42.9%"></span></div><span class="num">12 D</span></div><div class="scen-note">No additional Republican seats from the redraw (both maps yield 12 D / 16 R)</div></div><!-- /STATIC:SCENARIOS --></div>
+    <p class="caption"><strong>Important:</strong> Historical benchmarks change the statewide vote share while retaining the geographic voting patterns observed in 2026. They are electoral scenarios, not reconstructions of the historical elections.</p>
   </section>
 
   <!-- Sticky control bar -->
-  <div class="controls" role="toolbar" aria-label="Vote set and simulation state">
+  <div class="controls" role="toolbar" aria-label="Analytical lens and simulation state">
     <div class="ctrl-left">
-      <span class="eyebrow">Votes</span>
+      <span class="eyebrow">Lens</span>
       <div class="seg" id="vs">
         <button type="button" id="vs-house" data-v="house" aria-pressed="true">House</button>
-        <button type="button" id="vs-senate" data-v="senate" aria-pressed="false">Senate</button>
-        <button type="button" id="vs-governor" data-v="governor" aria-pressed="false">Governor</button>
+        <button type="button" id="vs-senate" data-v="senate" aria-pressed="false">Senate proxy</button>
+        <button type="button" id="vs-governor" data-v="governor" aria-pressed="false">Governor proxy</button>
       </div>
-      <span class="caption" id="vs-note">Actual House votes, candidate effects included</span>
+      <span class="caption" id="vs-note">Reconstruction of 2026 congressional election results (candidate effects included)</span>
     </div>
     <div class="ctrl-right">
       <span class="sim-badge" id="sim-badge">2026 actual</span>
@@ -215,12 +234,13 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
       <button type="button" class="btn" id="btn-theme" aria-label="Toggle color theme">Theme</button>
     </div>
   </div>
+  <div class="lens-banner" id="lens-banner" hidden role="status"></div>
 
   <!-- Act 2: Why didn't the redraw produce a larger gain? -->
   <section class="prose">
     <h2>Four seats in one electoral environment, one in another</h2>
-    <p>Calling any single Florida election a “normal year” is misleading—recent cycles have swung nearly ten points between the 2018 midterm and the 2022–2024 Republican surges. Rather than assuming a single baseline, the seat-vote curve below tests both maps across the full range of recent Florida electorates.</p>
-    <p>Across the Republican-leaning band from 40% to 46.5% Democratic—covering both the 2022 midterm and the 2024 presidential cycle—the new map delivers its designed four-seat Republican bonus (4 Democratic seats versus 8 on the old lines). In 2026’s 49.5% Democratic environment, that advantage shrinks to one seat. At 50.0%, both maps produce 12 Democratic seats.</p>
+    <p>Calling any single Florida election a “normal year” is misleading—recent cycles have swung roughly seven points in U.S. House voting between 2018 and 2024 (from 47.5% to 40.5% Democratic, rising to 49.5% in 2026) and nearly ten points in statewide Governor and Senate races (from 49.9% in 2018 to 40.2% in 2022). Rather than assuming a single baseline, the curves below test both maps across the full range of recent Florida electorates.</p>
+    <p>Across the Republican-leaning band from 40% to 46.5% Democratic—covering both the 2022 midterm and the 2024 presidential cycle—the new map delivers its designed four-seat Republican bonus (4 Democratic seats versus 8 on the old lines). In 2026’s 49.5% Democratic environment, that advantage shrinks to one seat. At 50.0%, both maps produce 12 Democratic and 16 Republican seats—meaning no additional Republican seats from the redraw.</p>
   </section>
 
   <section class="panel" aria-label="Interactive electoral simulator and seat-vote curve">
@@ -240,34 +260,49 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
         <div class="sim-delta" id="sim-delta"></div>
       </div>
       <div class="flips-line" id="sim-flips" aria-live="polite"></div>
+      <p class="caption" id="preset-note">Historical benchmarks apply past statewide vote shares to 2026’s geographic voting patterns—they are electoral scenarios, not reconstructions of past elections. 2018–2022 House benchmarks reflect tallied contested ballots; 2024 and 2026 include imputed votes for uncontested districts (FL-20 and FL-10).</p>
     </div>
 
     <div class="legend"><span><i style="background:var(--old)"></i>2022 map (old)</span><span><i style="background:var(--new)"></i>2026 map (new)</span></div>
     <div class="chart" id="curve"></div>
-    <div class="readout" id="curve-read" aria-live="polite">Drag the slider, pick a historical baseline, or tap the curve to test any statewide environment across the curve, margin strip, and both maps below.</div>
+    <h4 class="subhead">Net redistricting advantage across vote environments</h4>
+    <p class="caption">Additional Republican seats under the 2026 map relative to the 2022 map (<span class="num">old D − new D</span>). Values above zero favor Republicans; values below zero favor Democrats.</p>
+    <div class="chart" id="net-curve"></div>
+    <div class="readout" id="curve-read" aria-live="polite">Drag the slider, pick a historical baseline, or tap either curve to test any statewide environment across the curves, margin strip, and both maps below.</div>
   </section>
 
   <aside class="callout" aria-label="Downside risk and responsiveness">
     <h3>The downside trade-off on the right-hand side of the curve</h3>
-    <p>Look above 51.4% Democratic on the seat-vote curve: the orange line crosses <em>above</em> the teal line, and the new map begins producing <strong>more</strong> Democratic seats than the old map. To weaken four safe Democratic districts without creating new Republican voters, mapmakers had to thin out Republican-held districts elsewhere—doubling competitiveness and raising responsiveness from <span class="num">1.0</span> to <span class="num">1.8</span> seats per percentage point across the 45%–55% range. Under uniform swing, the statewide share Democrats need for a 15-seat majority actually drops from <span class="num">52.6%</span> (old) to <span class="num">51.6%</span> (new). The 2026 result does not establish a “dummymander,” but the model illustrates the structural risk of spreading a party’s voters too thinly if an adverse wave arrives.</p>
+    <p>Look above 51.4% Democratic on the seat-vote curve: the orange line crosses <em>above</em> the teal line, and the new map begins producing <strong>more</strong> Democratic seats than the old map. The model shows that Republican-held districts also became more competitive—increasing competitive seats within 10 points by 80% (from 10 to 18) and raising responsiveness from <span class="num">1.0</span> to <span class="num">1.8</span> seats per percentage point across the 45%–55% range—suggesting a trade-off between maximizing seats in favorable electoral environments and protecting them against adverse swings. Under uniform swing, the statewide share Democrats need for a 15-seat majority drops from <span class="num">52.6%</span> (old) to <span class="num">51.6%</span> (new). The 2026 result does not establish a “dummymander,” but the model illustrates the structural risk of spreading a party’s voters too thinly if an adverse wave arrives.</p>
   </aside>
 
   <!-- Act 3: What did the redraw actually change? -->
   <section class="prose">
     <h2>The redistribution of electoral risk</h2>
     <p>A redistricting plan can change the security of congressional seats without immediately changing who holds them. We can measure that shift as <strong>electoral exposure</strong>: how many seats a party stands to lose under a modest adverse swing in votes.</p>
-    <p>Under the old 2022 lines, Democrats held eight safe seats won by 10 points or more in 2026; only old FL-15 sat inside the danger zone. Under the new 2026 map, safe Democratic seats were cut in half to four, while all four targeted incumbents survived by margins under six points—from FL-9 at <span class="num d">D+0.5</span> to FL-14 at <span class="num d">D+5.5</span>. A three-point statewide shift back toward Republicans flips all four at once.</p>
+    <p>Strikingly, Florida’s redraw reduced safe seats for <strong>both parties</strong>. Safe Democratic seats (won by 10 points or more) were cut in half from 8 to 4, while safe Republican seats dropped 40% from 10 to 6—expanding the competitive middle (&lt;10 points) by 80%, from 10 districts to 18. All four targeted Democratic incumbents survived by margins under six points—from FL-9 at <span class="num d">D+0.5</span> to FL-14 at <span class="num d">D+5.5</span>—leaving Democrats exposed to losing all four in a three-point statewide shift back toward Republicans.</p>
+  </section>
+
+  <section class="panel" aria-label="Structural impact of the redraw">
+    <h3>What Florida’s redraw actually changed</h3>
+    <p class="caption" id="stack-cap">Safe seats declined for both parties while the competitive band (&lt;10 pts) expanded by 80%, turning a stable map into a high-responsiveness map.</p>
+    <div class="risk-cards" id="risk-cards"></div>
+    <div class="stack-list" id="stack-bar"><!-- STATIC:STACK_BAR --><div class="stack-row"><span class="stack-lbl">2022 map (old)</span><div class="stack-bar" role="img" aria-label="2022 map (old): 10 safe R, 10 competitive, 8 safe D"><span class="seg-r" style="width:35.71%">10</span><span class="seg-c" style="width:35.71%">10</span><span class="seg-d" style="width:28.57%">8</span></div></div><div class="stack-row"><span class="stack-lbl">2026 map (new)</span><div class="stack-bar" role="img" aria-label="2026 map (new): 6 safe R, 18 competitive, 4 safe D"><span class="seg-r" style="width:21.43%">6</span><span class="seg-c" style="width:64.29%">18</span><span class="seg-d" style="width:14.29%">4</span></div></div><!-- /STATIC:STACK_BAR --></div>
+    <div class="stack-legend">
+      <span><i style="background:var(--rep)"></i>Safe Republican (≥10 pts)</span>
+      <span><i style="background:var(--comp)"></i>Competitive (&lt;10 pts)</span>
+      <span><i style="background:var(--dem)"></i>Safe Democratic (≥10 pts)</span>
+    </div>
   </section>
 
   <section class="panel" aria-label="Narrow margins and electoral exposure">
     <h3>Four Democratic seats survived, but by narrow margins</h3>
     <p class="caption" id="narrow-cap">2026 U.S. House margins under the new map. All four targeted seats finished within six points of even.</p>
     <div class="narrow-list" id="narrow"><!-- STATIC:TARGETS_NARROW --><div class="narrow-row"><span class="num">FL-9</span><div class="track"><span class="fill dem" style="width:8.3%"></span></div><span class="num d">D+0.5</span></div><div class="narrow-row"><span class="num">FL-22</span><div class="track"><span class="fill dem" style="width:58.8%"></span></div><span class="num d">D+3.8</span></div><div class="narrow-row"><span class="num">FL-25</span><div class="track"><span class="fill dem" style="width:73.2%"></span></div><span class="num d">D+4.8</span></div><div class="narrow-row"><span class="num">FL-14</span><div class="track"><span class="fill dem" style="width:85.2%"></span></div><span class="num d">D+5.5</span></div><!-- /STATIC:TARGETS_NARROW --></div>
-    <div class="risk-cards" id="risk-cards"></div>
     <div class="tbl">
       <table id="risk-tbl">
         <thead><tr><th>Electoral risk metric</th><th>2022 map (old)</th><th>2026 map (new)</th></tr></thead>
-        <tbody><!-- STATIC:RISK_SUMMARY --><tr><td>Competitive seats (&lt;2 pts)</td><td>4</td><td>5</td></tr><tr><td>Competitive seats (&lt;5 pts)</td><td>6</td><td>11</td></tr><tr><td>Competitive seats (&lt;10 pts)</td><td>10</td><td>18</td></tr><tr><td>Safe Democratic seats (≥10 pts)</td><td>8</td><td>4</td></tr><tr><td>Safe Republican seats (≥10 pts)</td><td>10</td><td>6</td></tr><tr><td>D seats lost in a −3 pt vote-share shift</td><td>1</td><td>4</td></tr><tr><td>R seats lost in a +2 pt vote-share shift</td><td>4</td><td>6</td></tr><tr><td>Statewide D vote for 15-seat majority</td><td>52.6%</td><td>51.6%</td></tr><tr><td>Responsiveness (seats per 1-pt swing, 45–55% D)</td><td>1.0</td><td>1.8</td></tr><!-- /STATIC:RISK_SUMMARY --></tbody>
+        <tbody><!-- STATIC:RISK_SUMMARY --><tr><td>Competitive seats (&lt;2 pts)</td><td>4</td><td>5</td></tr><tr><td>Competitive seats (&lt;5 pts)</td><td>6</td><td>11</td></tr><tr><td>Competitive seats (&lt;10 pts)</td><td>10</td><td>18</td></tr><tr><td>Safe Democratic seats (â‰¥10 pts)</td><td>8</td><td>4</td></tr><tr><td>Safe Republican seats (â‰¥10 pts)</td><td>10</td><td>6</td></tr><tr><td>D seats lost in a âˆ’2 pt vote-share shift</td><td>1</td><td>2</td></tr><tr><td>D seats lost in a âˆ’3 pt vote-share shift</td><td>1</td><td>4</td></tr><tr><td>R seats lost in a +2 pt vote-share shift</td><td>4</td><td>6</td></tr><tr><td>Statewide D vote for 15-seat majority</td><td>52.6%</td><td>51.6%</td></tr><tr><td>Responsiveness (seats per 1-pt swing, 45â€“55% D)</td><td>1.0</td><td>1.8</td></tr><!-- /STATIC:RISK_SUMMARY --></tbody>
       </table>
     </div>
   </section>
@@ -305,7 +340,7 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
   <section class="prose">
     <h2>How safe seats became competitive</h2>
     <p>In Central Florida and Palm Beach County, mapmakers weakened FL-9, FL-14, and FL-22 by pairing urban Democratic cores with Republican-leaning territory from adjacent seats—for example, joining old FL-9’s Osceola/Orange base with rural Highlands, Okeechobee, and Indian River counties.</p>
-    <p><strong>New FL-25 tells a subtler, precinct-level story.</strong> Every old district that contributed territory to new FL-25—old FL-23 (<span class="num d">D+19.6</span>), FL-24 (<span class="num d">D+54.3</span>), FL-25 (<span class="num d">D+24.3</span>), and FL-22 (<span class="num d">D+23.1</span>)—was strongly Democratic overall. Yet 2024 precinct returns show that between <strong>20% and 50%</strong> of the votes inside those four parent districts sat in Republican-leaning precincts, concentrated along the Atlantic coast. By carving a narrow coastal ribbon across Broward (<span class="num d">D+2.8</span>), Palm Beach (<span class="num d">D+4.5</span>), and Miami-Dade (<span class="num d">D+8.1</span>), the redraw pulled out the most conservative pockets of four safe Democratic seats and assembled a <span class="num d">D+4.8</span> battleground.</p>
+    <p><strong>New FL-25 tells a subtler, precinct-level story.</strong> Every old district that contributed territory to new FL-25—old FL-23 (<span class="num d">D+19.6</span>), FL-24 (<span class="num d">D+54.3</span>), FL-25 (<span class="num d">D+24.3</span>), and FL-22 (<span class="num d">D+23.1</span>)—was strongly Democratic overall. Yet <strong>2024 presidential precinct returns</strong> (Harris vs. Trump) show that between <strong>20% and 50%</strong> of the votes inside those four parent districts sat in Republican-leaning precincts, concentrated along the Atlantic coast. The precinct-level variation within these four Democratic districts, together with the narrow 2026 margins in the newly assembled coastal district (Broward <span class="num d">D+2.8</span>, Palm Beach <span class="num d">D+4.5</span>, Miami-Dade <span class="num d">D+8.1</span>), is consistent with the selective redistribution of more Republican-leaning territory.</p>
   </section>
 
   <section class="panel" aria-label="District boundary flow diagram">
@@ -325,7 +360,7 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
 
   <section class="panel" aria-label="Targeted districts crosswalk table">
     <h3>Targeted districts and their parent territories</h3>
-    <div class="tbl"><table id="tgt"><thead><tr><th>New district</th><th>2026 result</th><th class="l" id="tgt-col-hdr">Drawn from (share of new district’s land area, old district’s 2026 margin)</th></tr></thead><tbody><!-- STATIC:TARGET_TABLE --><tr><td>FL-9</td><td class="d">D+0.5</td><td class="l">old 18 (61%, <span class="r">R+16.4</span>) · old 9 (28%, <span class="d">D+27.7</span>) · old 8 (11%, <span class="r">R+14.4</span>)</td></tr><tr><td>FL-14</td><td class="d">D+5.5</td><td class="l">old 16 (51%, <span class="r">R+6.3</span>) · old 14 (31%, <span class="d">D+26.6</span>) · old 15 (18%, <span class="d">D+1.7</span>)</td></tr><tr><td>FL-22</td><td class="d">D+3.8</td><td class="l">old 20 (34%, <span class="d">D+50.3</span>) · old 26 (33%, <span class="r">R+23.5</span>) · old 18 (22%, <span class="r">R+16.4</span>) · old 19 (6%, <span class="r">R+21.4</span>)</td></tr><tr><td>FL-25</td><td class="d">D+4.8</td><td class="l">old 23 (47%, <span class="d">D+19.6</span>) · old 24 (28%, <span class="d">D+54.3</span>) · old 25 (18%, <span class="d">D+24.3</span>) · old 22 (8%, <span class="d">D+23.1</span>)</td></tr><!-- /STATIC:TARGET_TABLE --></tbody></table></div>
+    <div class="tbl"><table id="tgt"><thead><tr><th>New district</th><th>2026 result</th><th class="l" id="tgt-col-hdr">Drawn from (share of new district’s land area, old district’s 2026 margin)</th></tr></thead><tbody><!-- STATIC:TARGET_TABLE --><tr><td>FL-9</td><td class="d">D+0.5</td><td class="l">old 18 (61%, <span class="r">R+16.4</span>) Â· old 9 (28%, <span class="d">D+27.7</span>) Â· old 8 (11%, <span class="r">R+14.4</span>)</td></tr><tr><td>FL-14</td><td class="d">D+5.5</td><td class="l">old 16 (51%, <span class="r">R+6.3</span>) Â· old 14 (31%, <span class="d">D+26.6</span>) Â· old 15 (18%, <span class="d">D+1.7</span>)</td></tr><tr><td>FL-22</td><td class="d">D+3.8</td><td class="l">old 20 (34%, <span class="d">D+50.3</span>) Â· old 26 (33%, <span class="r">R+23.5</span>) Â· old 18 (22%, <span class="r">R+16.4</span>) Â· old 19 (6%, <span class="r">R+21.4</span>)</td></tr><tr><td>FL-25</td><td class="d">D+4.8</td><td class="l">old 23 (47%, <span class="d">D+19.6</span>) Â· old 24 (28%, <span class="d">D+54.3</span>) Â· old 25 (18%, <span class="d">D+24.3</span>) Â· old 22 (8%, <span class="d">D+23.1</span>)</td></tr><!-- /STATIC:TARGET_TABLE --></tbody></table></div>
     <p class="caption" id="fl15"><!-- STATIC:FL15 -->Most likely source of the estimated Republican gain: <span class="o">old FL-15</span> (D+1.7 modeled) was split among new 15 (46% of its land area, R+8.6), new 14 (23% of its land area, D+5.5), new 18 (18% of its land area, R+3.7), new 12 (13% of its land area, R+6.9).<!-- /STATIC:FL15 --></p>
     <p class="caption" id="fl25-counties"></p>
   </section>
@@ -348,12 +383,12 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
     </div>
     <div class="mc-banner" id="mc-banner"></div>
     <div class="chart" id="hist"></div>
-    <p class="caption" id="hist-cap"><!-- STATIC:MC_CAP -->Across 2,000 simulations (medium within-county variation, σ = 0.10 logit), 84% show a Republican seat advantage from the redraw (mean +1.11 seats; old-map mean 9.11 D, 90% range 8–10 D vs. 8 D actual).<!-- /STATIC:MC_CAP --></p>
+    <p class="caption" id="hist-cap"><!-- STATIC:MC_CAP -->Across 2,000 simulations (medium within-county variation, Ïƒ = 0.10 logit), 84% show a Republican seat advantage from the redraw (mean +1.11 seats; old-map mean 9.11 D, 90% range 8â€“10 D vs. 8 D actual).<!-- /STATIC:MC_CAP --></p>
     <p class="caption"><em>Note:</em> These are conditional simulation results measuring within-county geographic swing uncertainty only—not independently calibrated probabilities of what would have occurred under different candidates or turnout.</p>
     <div class="tbl">
       <table id="mc-sens">
         <thead><tr><th>Within-county variation setting</th><th>Simulations D wins old FL-15</th><th>Simulations showing GOP redraw gain</th><th>Mean GOP seat gain</th></tr></thead>
-        <tbody><!-- STATIC:MC_SENS --><tr><td>Low (σ = 0.05)</td><td>89%</td><td>91%</td><td>+1.12</td></tr><tr><td>Medium (σ = 0.10)</td><td>74%</td><td>84%</td><td>+1.11</td></tr><tr><td>High (σ = 0.20)</td><td>63%</td><td>81%</td><td>+1.11</td></tr><!-- /STATIC:MC_SENS --></tbody>
+        <tbody><!-- STATIC:MC_SENS --><tr><td>Low (Ïƒ = 0.05)</td><td>89%</td><td>91%</td><td>+1.12</td></tr><tr><td>Medium (Ïƒ = 0.10)</td><td>74%</td><td>84%</td><td>+1.11</td></tr><tr><td>High (Ïƒ = 0.20)</td><td>63%</td><td>81%</td><td>+1.11</td></tr><!-- /STATIC:MC_SENS --></tbody>
       </table>
     </div>
     <div class="tbl">
@@ -364,30 +399,40 @@ footer a{color:var(--old);text-decoration:underline;text-underline-offset:2px}
     </div>
   </section>
 
+  <!-- Conclusion -->
+  <section class="prose">
+    <h2>The takeaway</h2>
+    <p>Judged solely by election-night headlines, Florida’s mid-decade redraw looked like a misfire: Democrats held all four targeted districts, and Republicans gained at most an estimated one seat from the new lines in 2026’s near-even electorate.</p>
+    <p>Viewed across the broader electoral landscape, however, the map reshaped Florida’s congressional risk profile. It cut safe seats for both parties, expanded the competitive tier by 80%, and left four Democratic incumbents defending margins slim enough to flip together in a modest Republican rebound—while also raising Republican exposure if statewide sentiment shifts further left.</p>
+    <p><strong>The election determined who won the seats. The redraw changed how securely they were held.</strong></p>
+  </section>
+
   <!-- Act 6: Method, Limits & Reproducibility -->
   <section class="prose">
     <h2>How we reran the election</h2>
     <ul class="tight">
       <li><strong>Old map (county swing on 2024 precincts).</strong> 2024 certified precinct results assign each precinct to its 2022-plan district via the House race on its ballot. Each county’s 2026 two-party result is imposed on its precincts with a uniform log-odds shift solved by bisection so county totals match exactly, and turnout is scaled to the 2026 county total.</li>
-      <li><strong>Anchoring &amp; FL-27 sensitivity.</strong> Districts 1–7 and 28 have identical boundaries on both maps, and FL-27 changed less than 1.5% of its land area. On House votes, those nine districts are pinned to their reported 2026 county-by-district returns and the rest of each shared county takes the exact remainder. <span id="fl27-note"><!-- STATIC:FL27_NOTE -->FL-27 sensitivity: anchoring FL-27 (R+0.4, 1,086-vote margin; &lt;1.5% area changed) yields 9 D on the old map (+1 GOP seat). Leaving FL-27 unanchored projects FL-27 at D+1.7 (10 D old, +2 GOP seats)—consistent with the 2024 backtest, where uniform Miami-Dade county swing overstated Democrats in FL-27 by +3.3 points.<!-- /STATIC:FL27_NOTE --></span></li>
-      <li><strong>Geographic consistency on Senate &amp; Governor.</strong> Because statewide races are reported only by county, unchanged districts (1–7, 27, 28) are held strictly identical across both maps using the old-map 2024-presidential precinct projection—preventing 2026 House incumbency splits (such as FL-4 and FL-27) from creating phantom flips between identical boundaries while keeping full Monte Carlo uncertainty on the old map. Changed districts on the new map still use county-shifted 2026 House pieces until 2026 precinct files allow a single block-level projection for both maps.</li>
-      <li><strong>Simulation design &amp; unmodeled uncertainty.</strong> Each of the 2,000 Monte Carlo draws adds independent Gaussian log-odds noise at the county-by-district cell level (<code>σ ∈ {0.05, 0.10, 0.20}</code>) and precinct-piece level (<code>σ / 2</code>), then re-solves every county shift so county totals remain exact. Simulations do <em>not</em> capture turnout shifts, candidate or incumbency effects, campaign spending, or systematic modeling bias.</li>
+      <li><strong>Anchoring &amp; FL-27 sensitivity.</strong> Districts 1–7 and 28 have identical boundaries on both maps, and FL-27 changed less than 1.5% of its land area. On House votes, those nine districts are pinned to their reported 2026 county-by-district returns and the rest of each shared county takes the exact remainder. <span id="fl27-note"><!-- STATIC:FL27_NOTE -->FL-27 sensitivity: anchoring FL-27 (R+0.4, 1,086-vote margin; &lt;1.5% area changed) yields 9 D on the old map (+1 GOP seat). Leaving FL-27 unanchored projects FL-27 at D+1.7 (10 D old, +2 GOP seats)â€”consistent with the 2024 backtest, where uniform Miami-Dade county swing overstated Democrats in FL-27 by +3.3 points.<!-- /STATIC:FL27_NOTE --></span></li>
+      <li><strong>Geographic consistency on Senate &amp; Governor proxies.</strong> Because statewide races are reported only by county, unchanged districts (1–7, 27, 28) are held strictly identical across both maps using the old-map 2024-presidential precinct projection—preventing 2026 House incumbency splits (such as FL-4 and FL-27) from creating phantom flips between identical boundaries while keeping full Monte Carlo uncertainty on the old map. Changed districts on the new map still use county-shifted 2026 House pieces until 2026 precinct files allow a single block-level projection for both maps.</li>
+      <li><strong>Simulation design &amp; noise parameter choice.</strong> Each of the 2,000 Monte Carlo draws adds independent Gaussian log-odds noise at the county-by-district cell level (<code>σ ∈ {0.05, 0.10, 0.20}</code>) and precinct-piece level (<code>σ / 2</code>), then re-solves every county shift so county totals remain exact. The medium setting (<code>σ = 0.10</code>) corresponds to roughly 2.5 vote-share points (5 winning-margin points) of district-level swing dispersion near 50/50—conservatively bracketing the 1.61-point winning-margin MAE (0.80 vote-share points) observed in our 2024 backtest—while <code>0.05</code> and <code>0.20</code> provide half- and double-strength sensitivity bounds. In Senate and Governor proxy views, simulations perturb old-map districts while holding new-map proxy estimates fixed. Simulations do <em>not</em> capture turnout shifts, candidate or incumbency effects, campaign spending, or systematic modeling bias.</li>
       <li><strong>2024 backtest.</strong> Predicting 2024 House results from 2024 presidential precincts under the same within-county assumption misses by <span class="num" id="bt-summary"><!-- STATIC:BACKTEST -->1.61 winning-margin points (0.80 vote-share points) on average across all 28 seats (worst 8.06 in safe FL-24; 1.43 margin points across the 4 competitive 2024 seats within 10 points; +0.59 in FL-15).<!-- /STATIC:BACKTEST --></span></li>
-      <li><strong>Uncontested seats &amp; statewide shares.</strong> Old FL-20 had no 2024 House race and new FL-10 had no 2026 House race. Both are imputed from presidential or Senate results in the same counties (shifted by the statewide House-minus-benchmark logit gap) and included in statewide two-party totals so both maps cover all 28 seats. Historical 2018, 2020, and 2022 Florida House benchmarks reflect contested ballots tallied by the Division of Elections.</li>
+      <li><strong>Uncontested seats &amp; statewide shares.</strong> Old FL-20 had no 2024 House race and new FL-10 had no 2026 House race. Both are imputed from presidential or Senate results in the same counties (shifted by the statewide House-minus-benchmark logit gap) and included in statewide two-party totals so both maps cover all 28 seats; new FL-10 is explicitly tagged <em>imputed (uncontested)</em> in interactive tooltips and map readouts. Historical 2018, 2020, and 2022 Florida House benchmarks reflect contested ballots tallied by the Division of Elections.</li>
       <li><strong>Efficiency gap.</strong> Defined as <code>(wasted R − wasted D) / total two-party votes</code>, where wasted votes equal all votes for a losing candidate plus winning votes above 50%. Negative values favor Republicans; imputed FL-20 / FL-10 votes are included so uncontested seats do not skew the denominator.</li>
       <li><strong>Targeted districts &amp; area caveats.</strong> FL-9, FL-14, FL-22, and FL-25 were identified as the four primary Republican targets across legislative redistricting hearings and nonpartisan partisan-lean evaluations of plan <code>EOGPCRP2026</code>. Overlap shares in this edition are measured by land area (EPSG:3086), which overstates sparsely populated rural territory relative to urban cores; once certified 2026 precinct results and block equivalency crosswalks are published, the pipeline will switch automatically to vote- and population-weighted intersections.</li>
       <li><strong>Fixed voter behavior.</strong> Under the 2022 lines, different candidates would have run and campaign resources would have flowed differently. This counterfactual holds 2026 voters fixed and changes only the district lines.</li>
     </ul>
-    <p class="note"><strong>Correction &amp; revision log.</strong> <em>Nov 4 → Nov 28, 2026:</em> An initial Nov 4 draft reported 11 Democratic seats on the old map before anchoring unchanged districts (uniform county swing had overstated Democrats by 0.9 pts in FL-7 and 2.5 pts in FL-27). Re-running on certified Nov 16 returns (post FL-27 machine recount) with unchanged districts anchored yields <span id="rev"><!-- STATIC:REV -->9 D on House votes<!-- /STATIC:REV --></span>. <em>Dec 26, 2026:</em> Enforced geographic invariance on unchanged districts in Senate/Governor proxy views (removing phantom flips on FL-4 and FL-27, revising Senate from 10 vs. 7 to 10 vs. 8), expanded Monte Carlo draws from 300 to 2,000, added FL-27 sensitivity and electoral-risk metrics, and pre-rendered static HTML tables.</p>
+    <p class="note"><strong>Correction &amp; revision log.</strong> <em>Nov 4 → Nov 28, 2026:</em> An initial Nov 4 draft reported 11 Democratic seats on the old map before anchoring unchanged districts (uniform county swing had overstated Democrats by 0.9 pts in FL-7 and 2.5 pts in FL-27). Re-running on certified Nov 16 returns (post FL-27 machine recount) with unchanged districts anchored yields <span id="rev"><!-- STATIC:REV -->9 D on House votes<!-- /STATIC:REV --></span>. <em>Dec 26, 2026:</em> Enforced geographic invariance on unchanged districts in Senate/Governor proxy views (removing phantom flips on FL-4 and FL-27, revising Senate from 10 vs. 7 to 10 vs. 8), expanded Monte Carlo draws from 300 to 2,000, added FL-27 sensitivity, the safe-vs.-competitive stacked bar, the net redistricting advantage curve, electoral-risk metrics, and pre-rendered static HTML tables.</p>
   </section>
 
   <footer>
     <div><strong>Author:</strong> Sathya Pandalai · <strong>Published:</strong> Nov 4, 2026 · <strong>Last updated:</strong> Dec 26, 2026 · <a href="../">← All U.S. Elections</a></div>
     <div><strong>Sources &amp; code:</strong>
-      <a href="https://dos.fl.gov/elections/data-statistics/elections-data/precinct-level-election-results/" target="_blank" rel="noopener">Florida Division of Elections Certified Results</a> ·
-      <a href="https://edr.state.fl.us/Content/population-demographics/data/redistricting/index.cfm" target="_blank" rel="noopener">FL EDR Congressional Plans (P000C0109 &amp; EOGPCRP2026)</a> ·
+      <a href="https://results.elections.myflorida.com/" target="_blank" rel="noopener">FL DOS Certified 2026 Results</a> ·
+      <a href="https://dos.fl.gov/elections/data-statistics/elections-data/precinct-level-election-results/" target="_blank" rel="noopener">FL DOS 2024 Precinct Archive</a> ·
+      <a href="https://edr.state.fl.us/Content/population-demographics/data/redistricting/index.cfm" target="_blank" rel="noopener">FL EDR Plans (P000C0109 &amp; EOGPCRP2026)</a> ·
+      <a href="https://www.flsenate.gov/Session/Redistricting" target="_blank" rel="noopener">FL Legislature Redistricting Records</a> ·
       <a href="https://github.com/spandalai26/Elections/tree/main/florida-2026" target="_blank" rel="noopener">GitHub Analysis Code</a> ·
-      <a href="https://github.com/spandalai26/Elections/blob/main/florida-2026/METHODOLOGY.md" target="_blank" rel="noopener">Methodology &amp; Pipeline Docs</a>
+      <a href="https://github.com/spandalai26/Elections/blob/main/florida-2026/METHODOLOGY.md" target="_blank" rel="noopener">Methodology Docs</a>
     </div>
     <div class="dl-bar" aria-label="Downloadable analysis outputs">
       <button type="button" class="btn" id="dl-districts">Download district results (CSV)</button>
@@ -457,6 +502,9 @@ function showTip(evt,html){
 function hideTip(){tip.classList.remove("show");}
 
 /* ---------- Act 1: 2026 actual seats & 3-scenario card ---------- */
+function lensName(){return vs==="house"?"House":vs==="senate"?"Senate proxy":"Governor proxy";}
+function baseLabel(){return vs==="house"?"2026 actual":"2026 baseline";}
+
 function renderSeats(){
   const s=DATA.sets[vs], box=document.getElementById("seats"); box.innerHTML="";
   [["2022 map (old)",s.old_2022,"o"],["2026 map (new)",s.new_2026,"n"]].forEach(([lab,p,cls])=>{
@@ -464,16 +512,32 @@ function renderSeats(){
     row.innerHTML=`<span class="lab ${cls}">${lab}</span><div class="squares">${Array.from({length:28},(_,i)=>`<span class="sq ${i<d?"D":"R"}"></span>`).join("")}</div><span class="tally"><span class="d">${d} D</span> · <span class="r">${28-d} R</span></span>`;
     box.appendChild(row);});
   const o=winsD(s.old_2022), n=winsD(s.new_2026), diff=o-n;
-  const note=diff>0?`<strong class="r">+${diff} Republican seat${diff===1?"":"s"}</strong>`:diff<0?`<strong class="d">+${-diff} Democratic seat${diff===-1?"":"s"}</strong>`:"<strong>No net seat difference</strong>";
-  box.insertAdjacentHTML("beforeend",`<div class="seat-callout">Estimated redraw effect on 2026 ${vs} votes: ${note} (${o} D old vs. ${n} D new)</div>`);
-  document.getElementById("seat-cap").textContent=`Statewide two-party Democratic vote: ${pct(s.new_2026.base)}. Difference: ${diff} seat${Math.abs(diff)===1?"":"s"}. Efficiency gap ${(s.old_2022.eg*100).toFixed(1)}% old vs. ${(s.new_2026.eg*100).toFixed(1)}% new (negative favors Republicans).`;
-  document.getElementById("vs-note").textContent=vs==="house"?"Actual House votes, candidate effects included":vs==="senate"?"Senate (Moody v. Nixon); unchanged districts held identical":"Governor (Donalds v. Jolly); unchanged districts held identical";
+  const note=diff>0?`<strong class="r">+${diff} Republican seat${diff===1?"":"s"}</strong>`:diff<0?`<strong class="d">+${-diff} Democratic seat${diff===-1?"":"s"}</strong>`:"<strong>No additional Republican seats from the redraw</strong>";
+  const lensPhrase=vs==="house"?"on 2026 House votes":`under the 2026 ${lensName()}`;
+  box.insertAdjacentHTML("beforeend",`<div class="seat-callout">Estimated redraw effect ${lensPhrase}: ${note} (${o} D old vs. ${n} D new)</div>`);
+  document.getElementById("seat-cap").textContent=`Statewide two-party Democratic ${vs==="house"?"House":vs} vote: ${pct(s.new_2026.base)}. Difference: ${diff} seat${Math.abs(diff)===1?"":"s"}. Efficiency gap ${(s.old_2022.eg*100).toFixed(1)}% old vs. ${(s.new_2026.eg*100).toFixed(1)}% new (negative favors Republicans).`;
+  document.getElementById("scen-cap").textContent=`Democratic seat outcomes under the uniform-swing model across three statewide vote environments (2026 ${lensName()} baseline).`;
+  document.getElementById("vs-note").textContent=vs==="house"?"Reconstruction of 2026 congressional election results (candidate effects included)":vs==="senate"?"Congressional geography evaluated using the 2026 Senate vote (Moody v. Nixon) as a partisan proxy":"Congressional geography evaluated using the 2026 Governor vote (Donalds v. Jolly) as a partisan proxy";
+
+  const banner=document.getElementById("lens-banner");
+  if(vs==="house"){
+    banner.hidden=true; banner.textContent="";
+  } else {
+    const race=vs==="senate"?"Senate":"Governor";
+    banner.hidden=false;
+    banner.innerHTML=`<strong>${race} proxy lens active:</strong> Charts, tables, and maps below evaluate Florida’s congressional boundaries using 2026 ${race} votes as a partisan proxy (with unchanged districts held identical across maps). The article prose focuses on the primary U.S. House reconstruction.`;
+  }
+
+  document.getElementById("preset-note").textContent=vs==="house"
+    ?"Historical benchmarks apply past statewide vote shares to 2026’s geographic voting patterns—they are electoral scenarios, not reconstructions of past elections. 2018–2022 House benchmarks reflect tallied contested ballots; 2024 and 2026 include imputed votes for uncontested districts (FL-20 and FL-10)."
+    :`Historical benchmarks apply past statewide ${vs} vote shares to 2026’s geographic voting patterns—they are electoral scenarios, not reconstructions of past elections.`;
+
   document.getElementById("old-map-lab").textContent=simShare===null?"2022 map (old), modeled":`2022 map (old), simulated (${pct(simShare)} D)`;
-  document.getElementById("new-map-lab").textContent=simShare===null?(vs==="house"?"2026 map (new), reported":"2026 map (new), modeled"):`2026 map (new), simulated (${pct(simShare)} D)`;
+  document.getElementById("new-map-lab").textContent=simShare===null?(vs==="house"?"2026 map (new), reported":"2026 map (new), proxy modeled"):`2026 map (new), simulated (${pct(simShare)} D)`;
 
   const badge=document.getElementById("sim-badge"), reset=document.getElementById("sim-reset");
   if(simShare===null){
-    badge.textContent=`2026 actual (${pct(s.new_2026.base)} D)`; badge.classList.remove("active"); reset.hidden=true;
+    badge.textContent=`${baseLabel()} (${pct(s.new_2026.base)} D)`; badge.classList.remove("active"); reset.hidden=true;
   } else {
     const dp=(simShare-s.new_2026.base)*100;
     badge.textContent=`Simulated: ${pct(simShare)} D (${dp>=0?"+":""}${dp.toFixed(1)} pts)`; badge.classList.add("active"); reset.hidden=false;
@@ -485,19 +549,20 @@ function renderScenarios(){
   const b24=(s.baselines||[]).find(b=>b.year===2024);
   const s24=b24?b24.share:(vs==="house"?0.4283:0.4339);
   [[b24?`At ${b24.label} vote levels`:"At 2024 vote levels", s24],
-   [`At 2026 ${vs} vote levels`, s.new_2026.base],
+   [vs==="house"?"At 2026 House vote levels":`At 2026 ${lensName()} baseline`, s.new_2026.base],
    ["At 50.0% Democratic vote", 0.500]].forEach(([title,sh])=>{
     const o=seatsAt(s.old_2022,sh), n=seatsAt(s.new_2026,sh), gap=o-n;
-    const note=gap>0?`${gap}-seat Republican advantage under the new map`:gap===0?"No seat advantage":`${-gap}-seat Democratic advantage under the new map`;
+    const note=gap>0?`${gap}-seat Republican advantage from the redraw (${o} D old vs. ${n} D new)`:gap===0?`No additional Republican seats from the redraw (both maps yield ${n} D / ${28-n} R)`:`${-gap}-seat Democratic advantage from the redraw (${o} D old vs. ${n} D new)`;
     host.insertAdjacentHTML("beforeend",`<div class="scen-group"><div class="scen-head"><span>${title}</span><span class="num">${pct(sh)} D</span></div><div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:${(o/28*100).toFixed(1)}%"></span></div><span class="num">${o} D</span></div><div class="scen-bar"><span class="lab n">New map</span><div class="track"><span class="fill n" style="width:${(n/28*100).toFixed(1)}%"></span></div><span class="num">${n} D</span></div><div class="scen-note">${note}</div></div>`);
   });
 }
 
-/* ---------- Act 2: Synchronized Simulator & Seat-Vote Curve ---------- */
+/* ---------- Act 2: Synchronized Simulator & Seat-Vote Curves ---------- */
 function renderPresets(){
   const s=DATA.sets[vs], host=document.getElementById("presets"); host.innerHTML="";
+  const lbl26=vs==="house"?"2026 Actual":"2026 Baseline";
   const items=[...(s.baselines||[]).map(b=>({label:`${b.year} (${pct(b.share)})`, share:b.share, isActual:false})),
-    {label:`2026 Actual (${pct(s.new_2026.base)})`, share:null, isActual:true},
+    {label:`${lbl26} (${pct(s.new_2026.base)})`, share:null, isActual:true},
     {label:"50/50 (50.0%)", share:0.500, isActual:false}];
   items.sort((a,b)=>(a.share??s.new_2026.base)-(b.share??s.new_2026.base));
   items.forEach(it=>{
@@ -523,40 +588,61 @@ function renderSimReadout(){
   const delta=document.getElementById("sim-delta");
   const bigCls=diff>0?"r":diff<0?"d":"";
   const bigTxt=diff>0?`+${diff} R`:diff<0?`+${-diff} D`:"0";
-  const subTxt=diff>0?`Additional GOP seat${diff===1?"":"s"} (new map)`:diff<0?`Additional Dem seat${diff===-1?"":"s"} (new map)`:"Even between both maps";
+  const subTxt=diff>0?`Additional GOP seat${diff===1?"":"s"} from redraw`:diff<0?`Additional Dem seat${diff===-1?"":"s"} from redraw`:`No additional GOP seats (${nD} D / ${28-nD} R both)`;
   delta.innerHTML=`<span class="big ${bigCls}">${bigTxt}</span><span class="sub">${subTxt}</span>`;
 
   const flipsEl=document.getElementById("sim-flips");
   if(simShare===null){
-    flipsEl.innerHTML=`Showing <strong>2026 actual</strong> (${pct(env)} D). Move the slider to see which seats flip on both maps.`;
+    flipsEl.innerHTML=`Showing <strong>${baseLabel()}</strong> (${pct(env)} D). Move the slider to see which seats flip on both maps.`;
   } else {
     const fNew=[], fOld=[];
     s.new_2026.districts.forEach(x=>{const now=activeShare("new_2026",x.d)>0.5, was=x.s>0.5; if(now!==was) fNew.push(`FL-${x.d} → ${now?"D":"R"}`);});
     s.old_2022.districts.forEach(x=>{const now=activeShare("old_2022",x.d)>0.5, was=x.s>0.5; if(now!==was) fOld.push(`FL-${x.d} → ${now?"D":"R"}`);});
     const dpts=(env-s.new_2026.base)*100;
-    flipsEl.innerHTML=`<strong>${pct(env)} D</strong> (${dpts>=0?"+":""}${dpts.toFixed(1)} pts from 2026): `+
+    flipsEl.innerHTML=`<strong>${pct(env)} D</strong> (${dpts>=0?"+":""}${dpts.toFixed(1)} pts from ${baseLabel()}): `+
       `<span class="n">New map flips (${fNew.length})</span>: ${fNew.length?fNew.join(", "):"none"} · `+
       `<span class="o">Old map flips (${fOld.length})</span>: ${fOld.length?fOld.join(", "):"none"}.`;
   }
 }
 
+function updateCurveReadout(v){
+  const s=DATA.sets[vs], o=seatsAt(s.old_2022,v), n=seatsAt(s.new_2026,v), d=o-n;
+  const tag=d>0?`+${d} additional GOP seat${d===1?"":"s"}`:d<0?`+${-d} additional Dem seat${d===-1?"":"s"}`:`0 additional GOP seats (both maps ${n} D / ${28-n} R)`;
+  document.getElementById("curve-read").innerHTML=`At <strong>${pct(v)} D</strong>: <span class="o">old map ${o} D</span> · <span class="n">new map ${n} D</span> · redraw effect: <strong>${tag}</strong> (click either chart to lock simulator).`;
+}
+
 function renderCurve(){
   const s=DATA.sets[vs], host=document.getElementById("curve"); host.innerHTML="";
-  const W=780,H=380,m={l:46,r:24,t:28,b:44},x0=0.36,x1=0.60;
+  const W=780,H=380,m={l:56,r:24,t:28,b:44},x0=0.36,x1=0.60;
   const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r), Y=v=>H-m.b-v/28*(H-m.t-m.b);
   const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Democratic seats by statewide two-party vote share"},host);
 
-  const cross=s.curve&&s.curve.crossover_d_share;
-  if(cross && cross<x1){
-    el("rect",{x:X(cross),y:m.t,width:Math.max(0,X(x1)-X(cross)),height:H-m.b-m.t,fill:css("--cross")},svg);
-    const ct=el("text",{x:X(cross)+6,y:H-m.b-8,class:"lbl"},svg); ct.textContent=`New map > old (> ${pct(cross)} D)`;
+  // Shade exact contiguous intervals where new map yields strictly more Democratic seats than old map
+  const step=0.0005, intervals=[];
+  let runStart=null;
+  for(let v=x0;v<=x1+1e-9;v+=step){
+    const gt=seatsAt(s.new_2026,v)>seatsAt(s.old_2022,v);
+    if(gt&&runStart===null) runStart=v;
+    else if(!gt&&runStart!==null){intervals.push([runStart,v]); runStart=null;}
+  }
+  if(runStart!==null) intervals.push([runStart,x1]);
+  let widest=null;
+  intervals.forEach(([a,b])=>{
+    el("rect",{x:X(a),y:m.t,width:Math.max(0,X(b)-X(a)),height:H-m.b-m.t,fill:css("--cross")},svg);
+    if(!widest||(b-a)>(widest[1]-widest[0])) widest=[a,b];
+  });
+  if(widest && (widest[1]-widest[0])>=0.012){
+    const ct=el("text",{x:X(widest[0])+6,y:H-m.b-8,class:"lbl"},svg);
+    ct.textContent=`New map > old (${pct(widest[0])}–${pct(widest[1])} D)`;
   }
 
   const ax=el("g",{class:"axis"},svg);
-  [0,4,8,12,14,16,20,24,28].forEach(v=>{
-    el("line",{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),"stroke-dasharray":v===14?"4 3":""},ax);
-    const t=el("text",{x:m.l-8,y:Y(v)+4,"text-anchor":"end"},ax); t.textContent=v===14?"14 (half)":v;
+  [0,4,8,12,15,20,24,28].forEach(v=>{
+    el("line",{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),"stroke-dasharray":v===15?"4 3":"","stroke-width":v===15?1.4:1},ax);
+    const t=el("text",{x:m.l-8,y:Y(v)+4,"text-anchor":"end"},ax); t.textContent=v;
   });
+  const majLbl=el("text",{x:m.l+6,y:Y(15)-6,class:"lbl"},svg);
+  majLbl.textContent="15-seat majority";
   for(let v=0.36;v<=0.601;v+=0.04){
     const t=el("text",{x:X(v),y:H-m.b+18,"text-anchor":"middle"},ax); t.textContent=Math.round(v*100)+"%";
   }
@@ -601,32 +687,114 @@ function renderCurve(){
   const cNew=el("circle",{cx:X(env),cy:Y(seatsAt(s.new_2026,env)),r:5.5,fill:css("--new"),stroke:css("--panel"),"stroke-width":2},svg);
 
   const hit=el("rect",{x:m.l,y:m.t,width:W-m.l-m.r,height:H-m.t-m.b,fill:"transparent",style:"cursor:crosshair"},svg);
-  const read=document.getElementById("curve-read");
-  const updateRead=v=>{
-    const o=seatsAt(s.old_2022,v), n=seatsAt(s.new_2026,v), d=o-n;
-    const tag=d>0?`+${d} GOP`:d<0?`+${-d} Dem`:"even";
-    read.innerHTML=`At <strong>${pct(v)} D</strong>: <span class="o">old map ${o} D</span> · <span class="n">new map ${n} D</span> · difference <strong>${tag}</strong> (click chart to lock simulator).`;
-  };
-  updateRead(env);
+  updateCurveReadout(env);
   const getV=e=>{const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*W; return Math.min(x1,Math.max(x0,x0+(px-m.l)/(W-m.l-m.r)*(x1-x0)));};
   hit.addEventListener("pointermove",e=>{
     const v=getV(e);
     hair.setAttribute("x1",X(v)); hair.setAttribute("x2",X(v)); hair.setAttribute("opacity",.7);
     cOld.setAttribute("cx",X(v)); cOld.setAttribute("cy",Y(seatsAt(s.old_2022,v)));
     cNew.setAttribute("cx",X(v)); cNew.setAttribute("cy",Y(seatsAt(s.new_2026,v)));
-    updateRead(v);
+    updateCurveReadout(v);
   });
   hit.addEventListener("pointerleave",()=>{
     const v=activeEnv();
     hair.setAttribute("x1",X(v)); hair.setAttribute("x2",X(v)); hair.setAttribute("opacity",simShare===null?.35:.8);
     cOld.setAttribute("cx",X(v)); cOld.setAttribute("cy",Y(seatsAt(s.old_2022,v)));
     cNew.setAttribute("cx",X(v)); cNew.setAttribute("cy",Y(seatsAt(s.new_2026,v)));
-    updateRead(v);
+    updateCurveReadout(v);
   });
   hit.addEventListener("click",e=>{simShare=Math.round(getV(e)*1000)/1000; syncSimulator();});
 }
 
-/* ---------- Act 3: Electoral Risk & Beeswarm Margin Strip ---------- */
+function renderNetCurve(){
+  const s=DATA.sets[vs], host=document.getElementById("net-curve"); host.innerHTML="";
+  const W=780,H=220,m={l:56,r:24,t:22,b:38},x0=0.36,x1=0.60;
+  const pts=[];
+  let maxAbs=5;
+  for(let v=x0;v<=x1+1e-9;v+=0.0005){
+    const diff=seatsAt(s.old_2022,v)-seatsAt(s.new_2026,v);
+    if(Math.abs(diff)>maxAbs) maxAbs=Math.abs(diff);
+    pts.push({v,d:diff});
+  }
+  const yLim=Math.max(5,maxAbs);
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r);
+  const Y=v=>m.t+(yLim-v)/(2*yLim)*(H-m.t-m.b);
+  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Net additional Republican seats from the 2026 redraw across statewide vote shares"},host);
+
+  // Soft background advantage zones
+  el("rect",{x:m.l,y:m.t,width:W-m.l-m.r,height:Y(0)-m.t,fill:css("--rep-tint"),opacity:.45},svg);
+  el("rect",{x:m.l,y:Y(0),width:W-m.l-m.r,height:H-m.b-Y(0),fill:css("--dem-tint"),opacity:.45},svg);
+
+  // Step area fills for positive (GOP) and negative (Dem) net advantage
+  const buildStep=(clipFn)=>{
+    let d=`M${X(x0)},${Y(0)}`;
+    let prev=0;
+    pts.forEach((p,i)=>{
+      const y=clipFn(p.d);
+      if(i===0){d+=`L${X(p.v)},${Y(y)}`; prev=y;}
+      else if(y!==prev){d+=`L${X(p.v)},${Y(prev)}L${X(p.v)},${Y(y)}`; prev=y;}
+    });
+    d+=`L${X(x1)},${Y(prev)}L${X(x1)},${Y(0)}Z`;
+    return d;
+  };
+  el("path",{d:buildStep(d=>Math.max(0,d)),fill:css("--rep"),"fill-opacity":.28},svg);
+  el("path",{d:buildStep(d=>Math.min(0,d)),fill:css("--dem"),"fill-opacity":.28},svg);
+
+  const ax=el("g",{class:"axis"},svg);
+  const yTicks=[];
+  for(let y=-yLim;y<=yLim;y+=1){if(y===0||Math.abs(y)===2||Math.abs(y)===4||Math.abs(y)===yLim) yTicks.push(y);}
+  yTicks.forEach(y=>{
+    el("line",{x1:m.l,x2:W-m.r,y1:Y(y),y2:Y(y),"stroke-width":y===0?1.8:1,"stroke-dasharray":y===0?"":"2 3"},ax);
+    const t=el("text",{x:m.l-8,y:Y(y)+4,"text-anchor":"end"},ax);
+    t.textContent=y>0?`+${y} R`:y<0?`+${-y} D`:"0";
+  });
+  for(let v=0.36;v<=0.601;v+=0.04){
+    const t=el("text",{x:X(v),y:H-m.b+16,"text-anchor":"middle"},ax); t.textContent=Math.round(v*100)+"%";
+  }
+  const xl=el("text",{x:(m.l+W-m.r)/2,y:H-4,"text-anchor":"middle",class:"lbl"},svg);
+  xl.textContent="Statewide Democratic share of the two-party vote";
+
+  const lblR=el("text",{x:W-m.r-6,y:m.t+14,"text-anchor":"end",class:"lbl"},svg);
+  lblR.setAttribute("style",`fill:${css("--rep")};font-weight:600`); lblR.textContent="Republican redraw advantage";
+  const lblD=el("text",{x:m.l+8,y:H-m.b-8,"text-anchor":"start",class:"lbl"},svg);
+  lblD.setAttribute("style",`fill:${css("--dem")};font-weight:600`); lblD.textContent="Democratic redraw advantage";
+
+  const marks=[...(s.baselines||[]).map(b=>({v:b.share,lab:String(b.year)})),{v:s.new_2026.base,lab:"2026"}];
+  marks.forEach(mk=>{
+    el("line",{x1:X(mk.v),x2:X(mk.v),y1:m.t,y2:H-m.b,stroke:css("--muted"),"stroke-dasharray":"2 3",opacity:.45},svg);
+  });
+
+  // Main step stroke
+  let linePath="", prev=null;
+  pts.forEach(p=>{
+    linePath+=prev===null?`M${X(p.v)},${Y(p.d)}`:(p.d!==prev?`L${X(p.v)},${Y(prev)}L${X(p.v)},${Y(p.d)}`:"");
+    prev=p.d;
+  });
+  linePath+=`L${X(x1)},${Y(prev)}`;
+  el("path",{d:linePath,fill:"none",stroke:css("--fg"),"stroke-width":2.2,"stroke-linejoin":"round"},svg);
+
+  const env=activeEnv(), envD=seatsAt(s.old_2022,env)-seatsAt(s.new_2026,env);
+  const hair=el("line",{x1:X(env),x2:X(env),y1:m.t,y2:H-m.b,stroke:css("--fg"),opacity:simShare===null?.35:.8,"stroke-width":simShare===null?1:1.5},svg);
+  const dot=el("circle",{cx:X(env),cy:Y(envD),r:5,fill:css(envD>0?"--rep":envD<0?"--dem":"--fg"),stroke:css("--panel"),"stroke-width":2},svg);
+
+  const hit=el("rect",{x:m.l,y:m.t,width:W-m.l-m.r,height:H-m.t-m.b,fill:"transparent",style:"cursor:crosshair"},svg);
+  const getV=e=>{const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*W; return Math.min(x1,Math.max(x0,x0+(px-m.l)/(W-m.l-m.r)*(x1-x0)));};
+  hit.addEventListener("pointermove",e=>{
+    const v=getV(e), dv=seatsAt(s.old_2022,v)-seatsAt(s.new_2026,v);
+    hair.setAttribute("x1",X(v)); hair.setAttribute("x2",X(v)); hair.setAttribute("opacity",.7);
+    dot.setAttribute("cx",X(v)); dot.setAttribute("cy",Y(dv)); dot.setAttribute("fill",css(dv>0?"--rep":dv<0?"--dem":"--fg"));
+    updateCurveReadout(v);
+  });
+  hit.addEventListener("pointerleave",()=>{
+    const v=activeEnv(), dv=seatsAt(s.old_2022,v)-seatsAt(s.new_2026,v);
+    hair.setAttribute("x1",X(v)); hair.setAttribute("x2",X(v)); hair.setAttribute("opacity",simShare===null?.35:.8);
+    dot.setAttribute("cx",X(v)); dot.setAttribute("cy",Y(dv)); dot.setAttribute("fill",css(dv>0?"--rep":dv<0?"--dem":"--fg"));
+    updateCurveReadout(v);
+  });
+  hit.addEventListener("click",e=>{simShare=Math.round(getV(e)*1000)/1000; syncSimulator();});
+}
+
+/* ---------- Act 3: Electoral Risk, Stacked Bar & Beeswarm Margin Strip ---------- */
 function renderRisk(){
   const s=DATA.sets[vs];
   const nHost=document.getElementById("narrow"); nHost.innerHTML="";
@@ -636,16 +804,25 @@ function renderRisk(){
     const w=Math.max(5,Math.min(100,Math.abs(m)/7.5*100));
     nHost.insertAdjacentHTML("beforeend",`<div class="narrow-row"><span class="num">FL-${d}</span><div class="track"><span class="fill ${isD?"dem":""}" style="width:${w.toFixed(1)}%;background:${isD?"var(--dem)":"var(--rep)"}"></span></div><span class="num ${isD?"d":"r"}">${mg(sh)}</span></div>`);
   });
-  document.getElementById("narrow-cap").textContent=vs==="house"?"2026 reported House margins under the new map. All four targeted seats finished within six points of even.":`2026 modeled ${vs} margins under the new map for the four targeted districts.`;
+  document.getElementById("narrow-cap").textContent=vs==="house"?"2026 reported House margins under the new map. All four targeted seats finished within six points of even.":`2026 modeled ${lensName()} margins under the new map for the four targeted districts.`;
 
   const oc=s.old_2022.comp||{}, nc=s.new_2026.comp||{}, oe=s.old_2022.exposure||{}, ne=s.new_2026.exposure||{};
+  const pctChg=(a,b)=>{if(!a) return ""; const p=Math.round((b-a)/a*100); return p<0?`${Math.abs(p)}% reduction`:p>0?`${p}% increase`:"Unchanged";};
   const cards=document.getElementById("risk-cards");
   cards.innerHTML=`
-    <div class="stat-card"><span class="k">Within 10 pts</span><span class="v">${oc.within_10??"—"} → ${nc.within_10??"—"}</span><span class="s">Competitive band nearly doubled</span></div>
-    <div class="stat-card"><span class="k">Safe D (≥10 pts)</span><span class="v d">${oc.safe_d??"—"} → ${nc.safe_d??"—"}</span><span class="s">Cut in half by the redraw</span></div>
-    <div class="stat-card"><span class="k">D exposure (−3 pts)</span><span class="v r">${oe.d_lost_minus_3??"—"} → ${ne.d_lost_minus_3??"—"}</span><span class="s">D seats lost in −3 pt shift</span></div>
-    <div class="stat-card"><span class="k">Responsiveness</span><span class="v">${s.old_2022.resp??"—"} → ${s.new_2026.resp??"—"}</span><span class="s">Seats / 1-pt swing (45–55%)</span></div>
+    <div class="stat-card"><span class="k">Safe Democratic seats</span><span class="v d">${oc.safe_d??"—"} → ${nc.safe_d??"—"}</span><span class="s">${pctChg(oc.safe_d,nc.safe_d)} (≥10 pts)</span></div>
+    <div class="stat-card"><span class="k">Safe Republican seats</span><span class="v r">${oc.safe_r??"—"} → ${nc.safe_r??"—"}</span><span class="s">${pctChg(oc.safe_r,nc.safe_r)} (≥10 pts)</span></div>
+    <div class="stat-card"><span class="k">Competitive (&lt;10 pts)</span><span class="v">${oc.within_10??"—"} → ${nc.within_10??"—"}</span><span class="s">${pctChg(oc.within_10,nc.within_10)}</span></div>
+    <div class="stat-card"><span class="k">Responsiveness</span><span class="v">${s.old_2022.resp!=null?s.old_2022.resp.toFixed(1):"—"} → ${s.new_2026.resp!=null?s.new_2026.resp.toFixed(1):"—"}</span><span class="s">Seats / 1-pt swing (45–55%)</span></div>
   `;
+
+  const sBar=document.getElementById("stack-bar");
+  const mkRow=(label,c)=>{
+    const sr=c.safe_r??0, cp=c.within_10??0, sd=c.safe_d??0;
+    return `<div class="stack-row"><span class="stack-lbl">${label}</span><div class="stack-bar" role="img" aria-label="${label}: ${sr} safe R, ${cp} competitive, ${sd} safe D"><span class="seg-r" style="width:${(sr/28*100).toFixed(2)}%">${sr}</span><span class="seg-c" style="width:${(cp/28*100).toFixed(2)}%">${cp}</span><span class="seg-d" style="width:${(sd/28*100).toFixed(2)}%">${sd}</span></div></div>`;
+  };
+  sBar.innerHTML=mkRow("2022 map (old)",oc)+mkRow("2026 map (new)",nc);
+  document.getElementById("stack-cap").textContent=`Safe seats (≥10 pts) declined for both parties under the 2026 map (${oc.safe_d}→${nc.safe_d} D; ${oc.safe_r}→${nc.safe_r} R), while competitive seats (<10 pts) grew from ${oc.within_10} to ${nc.within_10} (${lensName()}).`;
 
   const tb=document.querySelector("#risk-tbl tbody");
   tb.innerHTML=`
@@ -664,18 +841,24 @@ function renderRisk(){
 
 function renderStrip(){
   const s=DATA.sets[vs], host=document.getElementById("strip"); host.innerHTML="";
-  const W=780,H=300,m={l:158,r:20,t:30,b:40},lo=-45,hi=65,X=v=>m.l+(v-lo)/(hi-lo)*(W-m.l-m.r);
+  const allVals=[...s.old_2022.districts.map(x=>mgv(activeShare("old_2022",x.d))), ...s.new_2026.districts.map(x=>mgv(activeShare("new_2026",x.d)))];
+  const minM=Math.min(...allVals), maxM=Math.max(...allVals);
+  const lo=Math.min(-45, Math.floor((minM-4)/10)*10);
+  const hi=Math.max(65, Math.ceil((maxM+4)/10)*10);
+  const W=780,H=300,m={l:158,r:20,t:30,b:40},X=v=>m.l+(v-lo)/(hi-lo)*(W-m.l-m.r);
   const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"District margin beeswarm comparison under both maps"},host);
 
   el("rect",{x:X(-5),y:m.t,width:X(5)-X(-5),height:H-m.b-m.t,fill:css("--band")},svg);
   const zt=el("text",{x:X(0),y:m.t-9,"text-anchor":"middle",class:"lbl"},svg); zt.textContent="Competitive (±5 pts)";
 
   const ax=el("g",{class:"axis"},svg);
-  [-40,-20,-10,0,10,20,40,60].forEach(v=>{
+  const tStart=Math.ceil(lo/10)*10, tEnd=Math.floor(hi/10)*10;
+  for(let v=tStart;v<=tEnd;v+=10){
     const isMajor=v===0||Math.abs(v)%20===0;
+    if(!isMajor && Math.abs(v)!==10) continue;
     el("line",{x1:X(v),x2:X(v),y1:m.t,y2:H-m.b,"stroke-width":v===0?1.6:1,"stroke-dasharray":isMajor?"":"2 3"},ax);
     if(isMajor){const t=el("text",{x:X(v),y:H-m.b+18,"text-anchor":"middle"},ax); t.textContent=v===0?"Even":(v<0?"R+"+(-v):"D+"+v);}
-  });
+  }
 
   const anchored=new Set(DATA.anchored_districts||[]);
   [["old_2022","2022 map (old)",92,"--old"],["new_2026","2026 map (new)",206,"--new"]].forEach(([k,lab,baseY,c])=>{
@@ -691,7 +874,7 @@ function renderStrip(){
     const rDot=5.5, minDist=12.8;
     const callouts=[];
     items.forEach(item=>{
-      const px=Math.max(m.l+4,Math.min(W-m.r-4,X(item.v)));
+      const px=X(item.v);
       let bestY=baseY;
       for(const dy of offsets){
         const cy=baseY+dy;
@@ -706,7 +889,8 @@ function renderStrip(){
         callouts.push({d:item.d,x:px,y:bestY});
       }
       el("circle",{cx:px,cy:bestY,r:rDot,fill:col,"fill-opacity":.9,stroke:css("--panel"),"stroke-width":1.4},g);
-      const status=simShare!==null?"simulated":(k==="new_2026"&&vs==="house")?"reported":(k==="old_2022"&&vs==="house"&&anchored.has(item.d))?"anchored (actual)":"modeled";
+      const isUncontestedFl10=(k==="new_2026"&&vs==="house"&&item.d===10);
+      const status=simShare!==null?"simulated":isUncontestedFl10?"imputed (uncontested)":(k==="new_2026"&&vs==="house")?"reported":(k==="old_2022"&&vs==="house"&&anchored.has(item.d))?"anchored (actual)":"modeled";
       const info=`<strong>FL-${item.d}</strong> (${k==="old_2022"?"2022 old":"2026 new"} · ${status})<br>${mg(item.s)} (${pct(item.s)} D)`;
       g.addEventListener("pointerenter",e=>showTip(e,info));
       g.addEventListener("pointermove",e=>showTip(e,info));
@@ -795,8 +979,9 @@ function select(k,d){
   rel.forEach(r=>{const p=paths[other][r.d];p.classList.add("rel");p.parentNode.appendChild(p);});
   const plan=k==="old"?"old_2022":"new_2026", oplan=k==="old"?"new_2026":"old_2022";
   const same=UNCHANGED_EXACT.has(d)?" Identical on both maps.":(d===27?" Less than 1.5% of area changed.":"");
+  const uncont=(simShare===null&&k==="new"&&vs==="house"&&d===10)?" (imputed, uncontested)":"";
   const verb=k==="old"?`Its ${basisWord()} now sits in`:`Drawn (${basisWord()}) from`;
-  document.getElementById("map-read").innerHTML=`<span class="${k==="old"?"o":"n"}">${k==="old"?"Old":"New"} FL-${d}</span>: ${mg(activeShare(plan,d))}.${same} ${verb} ${rel.map(r=>`<span class="${other==="old"?"o":"n"}">${other==="old"?"old":"new"} ${r.d}</span> (${Math.round(r.sh*100)}%, ${mg(activeShare(oplan,r.d))})`).join(", ")}.`;
+  document.getElementById("map-read").innerHTML=`<span class="${k==="old"?"o":"n"}">${k==="old"?"Old":"New"} FL-${d}</span>: ${mg(activeShare(plan,d))}${uncont}.${same} ${verb} ${rel.map(r=>`<span class="${other==="old"?"o":"n"}">${other==="old"?"old":"new"} ${r.d}</span> (${Math.round(r.sh*100)}%, ${mg(activeShare(oplan,r.d))})`).join(", ")}.`;
 }
 
 /* ---------- Pure-SVG Sankey ---------- */
@@ -805,13 +990,18 @@ function renderSankey(){
   const isOut=sankeyKey==="old15";
   const distNum=isOut?15:+sankeyKey.replace("new","");
   const flows=isOut
-    ? DATA.overlap.filter(r=>r[0]===15&&r[2]>=0.05).sort((a,b)=>b[2]-a[2]).map(r=>({d:r[1],sh:r[2],s:rawShare("new_2026",r[1])}))
-    : DATA.overlap.filter(r=>r[1]===distNum&&r[3]>=0.05).sort((a,b)=>b[3]-a[3]).map(r=>({d:r[0],sh:r[3],s:rawShare("old_2022",r[0])}));
+    ? DATA.overlap.filter(r=>r[0]===15&&r[2]>=0.05).sort((a,b)=>b[2]-a[2]).map(r=>({d:r[1],sh:r[2],s:rawShare("new_2026",r[1]),isOther:false}))
+    : DATA.overlap.filter(r=>r[1]===distNum&&r[3]>=0.05).sort((a,b)=>b[3]-a[3]).map(r=>({d:r[0],sh:r[3],s:rawShare("old_2022",r[0]),isOther:false}));
+  const shownSum=flows.reduce((a,b)=>a+b.sh,0);
+  const rem=Math.max(0, 1-shownSum);
+  if(rem>=0.005){
+    flows.push({d:null,sh:rem,s:null,isOther:true});
+  }
   const mainShare=isOut?rawShare("old_2022",15):rawShare("new_2026",distNum);
   document.getElementById("sankey-title").textContent=isOut?"What happened to old FL-15?":`Where new FL-${distNum} was drawn from`;
-  document.getElementById("sankey-cap").textContent=`Flow widths represent share of ${basisWord()}${DATA.overlap_basis==="area"?", not voters (rural land overstates voter weight)":""}. Margins refer to entire districts on 2026 ${vs} votes.`;
+  document.getElementById("sankey-cap").textContent=`Flow widths represent share of ${basisWord()}${DATA.overlap_basis==="area"?", not voters (rural land overstates voter weight)":""}. Segments under 5% are grouped into “Other (<5% each)” so shares sum to 100%. Margins refer to entire districts on 2026 ${lensName()} votes.`;
 
-  const W=740,H=260,xL=175,xR=535,bw=18,topY=24,botY=236,availH=botY-topY;
+  const W=740,H=270,xL=202,xR=518,bw=18,topY=24,botY=246,availH=botY-topY;
   const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":document.getElementById("sankey-title").textContent},host);
   const totalSh=flows.reduce((a,b)=>a+b.sh,0)||1;
   const gap=12, usableRight=availH-gap*(flows.length-1);
@@ -827,15 +1017,16 @@ function renderSankey(){
     let yL=topY, yR=topY;
     flows.forEach(f=>{
       const hL=(f.sh/totalSh)*availH, hR=Math.max(14,(f.sh/totalSh)*usableRight);
-      const col=css(f.s>0.5?"--dem":"--rep");
+      const col=f.isOther?css("--muted"):css(f.s>0.5?"--dem":"--rep");
       const xm=(xL+bw+xR)/2;
       const dPath=`M${xL+bw},${yL} C${xm},${yL} ${xm},${yR} ${xR},${yR} L${xR},${yR+hR} C${xm},${yR+hR} ${xm},${yL+hL} ${xL+bw},${yL+hL} Z`;
-      el("path",{d:dPath,fill:col,"fill-opacity":.28},svg);
+      el("path",{d:dPath,fill:col,"fill-opacity":f.isOther?.20:.28},svg);
       el("rect",{x:xR,y:yR,width:bw,height:hR,rx:3,fill:col},svg);
       const rt=el("text",{x:xR+bw+12,y:yR+hR/2-2,class:"lbl"},svg);
-      rt.setAttribute("style",`fill:${css("--fg")};font-weight:600;font-size:13px`); rt.textContent=`New FL-${f.d} · ${Math.round(f.sh*100)}%`;
+      rt.setAttribute("style",`fill:${css("--fg")};font-weight:600;font-size:13px`);
+      rt.textContent=f.isOther?`Other (<5% each) · ${Math.round(f.sh*100)}%`:`New FL-${f.d} · ${Math.round(f.sh*100)}%`;
       const rm=el("text",{x:xR+bw+12,y:yR+hR/2+13,class:"lbl"},svg);
-      rm.setAttribute("style",`fill:${col};font-weight:600;font-size:12px`); rm.textContent=mg(f.s);
+      rm.setAttribute("style",`fill:${col};font-weight:600;font-size:12px`); rm.textContent=f.isOther?"Smaller fragments":mg(f.s);
       yL+=hL; yR+=hR+gap;
     });
   } else {
@@ -849,15 +1040,16 @@ function renderSankey(){
     let yL=topY, yR=topY;
     flows.forEach(f=>{
       const hL=Math.max(14,(f.sh/totalSh)*usableRight), hR=(f.sh/totalSh)*availH;
-      const col=css(f.s>0.5?"--dem":"--rep");
+      const col=f.isOther?css("--muted"):css(f.s>0.5?"--dem":"--rep");
       const xm=(xL+bw+xR)/2;
       const dPath=`M${xL+bw},${yL} C${xm},${yL} ${xm},${yR} ${xR},${yR} L${xR},${yR+hR} C${xm},${yR+hR} ${xm},${yL+hL} ${xL+bw},${yL+hL} Z`;
-      el("path",{d:dPath,fill:col,"fill-opacity":.28},svg);
+      el("path",{d:dPath,fill:col,"fill-opacity":f.isOther?.20:.28},svg);
       el("rect",{x:xL,y:yL,width:bw,height:hL,rx:3,fill:col},svg);
       const lt=el("text",{x:xL-12,y:yL+hL/2-2,"text-anchor":"end",class:"lbl"},svg);
-      lt.setAttribute("style",`fill:${css("--fg")};font-weight:600;font-size:13px`); lt.textContent=`Old FL-${f.d} · ${Math.round(f.sh*100)}%`;
+      lt.setAttribute("style",`fill:${css("--fg")};font-weight:600;font-size:13px`);
+      lt.textContent=f.isOther?`Other (<5% each) · ${Math.round(f.sh*100)}%`:`Old FL-${f.d} · ${Math.round(f.sh*100)}%`;
       const lm=el("text",{x:xL-12,y:yL+hL/2+13,"text-anchor":"end",class:"lbl"},svg);
-      lm.setAttribute("style",`fill:${col};font-weight:600;font-size:12px`); lm.textContent=mg(f.s);
+      lm.setAttribute("style",`fill:${col};font-weight:600;font-size:12px`); lm.textContent=f.isOther?"Smaller fragments":mg(f.s);
       yL+=hL+gap; yR+=hR;
     });
   }
@@ -963,11 +1155,11 @@ document.getElementById("dl-overlap").addEventListener("click",()=>{
 
 /* ---------- Coordination & bindings ---------- */
 function syncSimulator(){
-  renderSeats(); renderPresets(); renderSimReadout(); renderCurve(); renderStrip(); paintMaps();
+  renderSeats(); renderPresets(); renderSimReadout(); renderCurve(); renderNetCurve(); renderStrip(); paintMaps();
   if(sel) select(...sel);
 }
 function renderAll(){
-  renderSeats(); renderScenarios(); renderPresets(); renderSimReadout(); renderCurve();
+  renderSeats(); renderScenarios(); renderPresets(); renderSimReadout(); renderCurve(); renderNetCurve();
   renderRisk(); renderStrip(); paintMaps(); renderSankey(); renderTargets(); renderHist();
   if(sel) select(...sel);
 }

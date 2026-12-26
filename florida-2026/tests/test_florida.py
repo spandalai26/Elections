@@ -1,4 +1,4 @@
-"""Unit and integration tests for Mode A (run_florida.py and flcf/fl_files.py)."""
+﻿"""Unit and integration tests for Mode A (run_florida.py and flcf/fl_files.py)."""
 import argparse
 import json
 import sys
@@ -212,6 +212,8 @@ def test_build_story_refreshes_embedded_data(tmp_path):
     assert "9 D" in html and "8 D" in html
     assert "FL-9" in html and "FL-14" in html and "FL-22" in html and "FL-25" in html
     assert "4-seat Republican advantage" in html
+    assert "No additional Republican seats from the redraw" in html
+    assert "stack-bar" in html
     assert "1.61 winning-margin points" in html
 
 

@@ -1,4 +1,4 @@
-"""Refresh embedded DATA and static fallback HTML in index.html from run_florida.py outputs.
+﻿"""Refresh embedded DATA and static fallback HTML in index.html from run_florida.py outputs.
 
 python build_story.py --data out_florida --html index.html
 Preserves the SVG map paths and viewBox already embedded in the HTML file, and pre-renders
@@ -157,7 +157,7 @@ def render_static_slots(text: str, data: dict) -> str:
         return (
             f'<div class="seatrow"><span class="lab {cls}">{label}</span>'
             f'<div class="squares">{sqs}</div>'
-            f'<span class="tally"><span class="d">{d_cnt} D</span> · <span class="r">{28 - d_cnt} R</span></span></div>'
+            f'<span class="tally"><span class="d">{d_cnt} D</span> Â· <span class="r">{28 - d_cnt} R</span></span></div>'
         )
 
     seats_html = (
@@ -184,7 +184,15 @@ def render_static_slots(text: str, data: dict) -> str:
     for title, sh in sc_rows:
         o_s, n_s = _seats_at(old_p, sh), _seats_at(new_p, sh)
         gap = o_s - n_s
-        note = f"{gap}-seat Republican advantage under the new map" if gap > 0 else ("No seat advantage" if gap == 0 else f"{-gap}-seat Democratic advantage")
+        note = (
+            f"{gap}-seat Republican advantage from the redraw ({o_s} D old vs. {n_s} D new)"
+            if gap > 0
+            else (
+                f"No additional Republican seats from the redraw (both maps yield {n_s} D / {28 - n_s} R)"
+                if gap == 0
+                else f"{-gap}-seat Democratic advantage from the redraw ({o_s} D old vs. {n_s} D new)"
+            )
+        )
         sc_parts.append(
             f'<div class="scen-group"><div class="scen-head"><span>{title}</span><span class="num">{sh*100:.1f}% D</span></div>'
             f'<div class="scen-bar"><span class="lab o">Old map</span><div class="track"><span class="fill o" style="width:{o_s/28*100:.1f}%"></span></div><span class="num">{o_s} D</span></div>'
@@ -206,20 +214,34 @@ def render_static_slots(text: str, data: dict) -> str:
         )
     text = _replace_slot(text, "TARGETS_NARROW", "".join(tgt_bars))
 
-    # 4. Electoral risk summary table
+    # 4. Stacked Safe R / Competitive / Safe D comparison + electoral risk summary table
     oc, nc = old_p.get("comp", {}), new_p.get("comp", {})
     oe, ne = old_p.get("exposure", {}), new_p.get("exposure", {})
     if oc and nc:
+        def _stack_row(label: str, cdict: dict) -> str:
+            sr, comp10, sd = cdict.get("safe_r", 0), cdict.get("within_10", 0), cdict.get("safe_d", 0)
+            return (
+                f'<div class="stack-row"><span class="stack-lbl">{label}</span>'
+                f'<div class="stack-bar" role="img" aria-label="{label}: {sr} safe R, {comp10} competitive, {sd} safe D">'
+                f'<span class="seg-r" style="width:{sr/28*100:.2f}%">{sr}</span>'
+                f'<span class="seg-c" style="width:{comp10/28*100:.2f}%">{comp10}</span>'
+                f'<span class="seg-d" style="width:{sd/28*100:.2f}%">{sd}</span>'
+                f'</div></div>'
+            )
+        stack_html = _stack_row("2022 map (old)", oc) + _stack_row("2026 map (new)", nc)
+        text = _replace_slot(text, "STACK_BAR", stack_html)
+
         risk_html = (
             f"<tr><td>Competitive seats (&lt;2 pts)</td><td>{oc.get('within_2', 0)}</td><td>{nc.get('within_2', 0)}</td></tr>"
             f"<tr><td>Competitive seats (&lt;5 pts)</td><td>{oc.get('within_5', 0)}</td><td>{nc.get('within_5', 0)}</td></tr>"
             f"<tr><td>Competitive seats (&lt;10 pts)</td><td>{oc.get('within_10', 0)}</td><td>{nc.get('within_10', 0)}</td></tr>"
-            f"<tr><td>Safe Democratic seats (≥10 pts)</td><td>{oc.get('safe_d', 0)}</td><td>{nc.get('safe_d', 0)}</td></tr>"
-            f"<tr><td>Safe Republican seats (≥10 pts)</td><td>{oc.get('safe_r', 0)}</td><td>{nc.get('safe_r', 0)}</td></tr>"
-            f"<tr><td>D seats lost in a −3 pt vote-share shift</td><td>{oe.get('d_lost_minus_3', 0)}</td><td>{ne.get('d_lost_minus_3', 0)}</td></tr>"
+            f"<tr><td>Safe Democratic seats (â‰¥10 pts)</td><td>{oc.get('safe_d', 0)}</td><td>{nc.get('safe_d', 0)}</td></tr>"
+            f"<tr><td>Safe Republican seats (â‰¥10 pts)</td><td>{oc.get('safe_r', 0)}</td><td>{nc.get('safe_r', 0)}</td></tr>"
+            f"<tr><td>D seats lost in a âˆ’2 pt vote-share shift</td><td>{oe.get('d_lost_minus_2', 0)}</td><td>{ne.get('d_lost_minus_2', 0)}</td></tr>"
+            f"<tr><td>D seats lost in a âˆ’3 pt vote-share shift</td><td>{oe.get('d_lost_minus_3', 0)}</td><td>{ne.get('d_lost_minus_3', 0)}</td></tr>"
             f"<tr><td>R seats lost in a +2 pt vote-share shift</td><td>{oe.get('r_lost_plus_2', 0)}</td><td>{ne.get('r_lost_plus_2', 0)}</td></tr>"
             f"<tr><td>Statewide D vote for 15-seat majority</td><td>{old_p['maj_d']*100:.1f}%</td><td>{new_p['maj_d']*100:.1f}%</td></tr>"
-            f"<tr><td>Responsiveness (seats per 1-pt swing, 45–55% D)</td><td>{old_p['resp']:.1f}</td><td>{new_p['resp']:.1f}</td></tr>"
+            f"<tr><td>Responsiveness (seats per 1-pt swing, 45â€“55% D)</td><td>{old_p['resp']:.1f}</td><td>{new_p['resp']:.1f}</td></tr>"
         )
         text = _replace_slot(text, "RISK_SUMMARY", risk_html)
 
@@ -227,7 +249,7 @@ def render_static_slots(text: str, data: dict) -> str:
     trows = []
     for d in (9, 14, 22, 25):
         src = sorted([r for r in data["overlap"] if r[1] == d and r[3] >= 0.05], key=lambda x: -x[3])
-        s_str = " · ".join(
+        s_str = " Â· ".join(
             f'old {r[0]} ({round(r[3]*100)}%, <span class="{"d" if old_map[r[0]] > 0.5 else "r"}">{_fmt_margin(old_map[r[0]])}</span>)'
             for r in src
         )
@@ -250,16 +272,16 @@ def render_static_slots(text: str, data: dict) -> str:
     mc_list = hs["mc"]
     med = mc_list[1] if len(mc_list) > 1 else mc_list[0]
     mc_cap = (
-        f"Across {med['sims']:,} simulations (medium within-county variation, σ = {med['sd']:.2f} logit), "
+        f"Across {med['sims']:,} simulations (medium within-county variation, Ïƒ = {med['sd']:.2f} logit), "
         f"{med['prob_gop_adv']*100:.0f}% show a Republican seat advantage from the redraw "
-        f"(mean +{med['mean_gop_adv']:.2f} seats; old-map mean {med['mean']:.2f} D, 90% range {med['p5']}–{med['p95']} D vs. {new_d} D actual)."
+        f"(mean +{med['mean_gop_adv']:.2f} seats; old-map mean {med['mean']:.2f} D, 90% range {med['p5']}â€“{med['p95']} D vs. {new_d} D actual)."
     )
     text = _replace_slot(text, "MC_CAP", mc_cap)
 
-    sens_labels = ["Low (σ = 0.05)", "Medium (σ = 0.10)", "High (σ = 0.20)"]
+    sens_labels = ["Low (Ïƒ = 0.05)", "Medium (Ïƒ = 0.10)", "High (Ïƒ = 0.20)"]
     sens_rows = []
     for idx, row in enumerate(mc_list):
-        lbl = sens_labels[idx] if idx < len(sens_labels) else f"σ = {row['sd']:.2f}"
+        lbl = sens_labels[idx] if idx < len(sens_labels) else f"Ïƒ = {row['sd']:.2f}"
         fl15_p = round(row["pd"].get("15", 0.0) * 100)
         adv_p = round(row["prob_gop_adv"] * 100)
         sens_rows.append(
@@ -300,7 +322,7 @@ def render_static_slots(text: str, data: dict) -> str:
             f"{fl27['fl27_actual_vote_margin']:,}-vote margin; &lt;1.5% area changed) yields "
             f"{fl27['anchored_old_d_seats']} D on the old map (+{fl27['anchored_old_d_seats'] - fl27['new_d_seats']} GOP seat). "
             f"Leaving FL-27 unanchored projects FL-27 at D+{fl27['fl27_unanchored_margin_pts']:.1f} "
-            f"({fl27['unanchored_old_d_seats']} D old, +{fl27['unanchored_old_d_seats'] - fl27['new_d_seats']} GOP seats)—consistent "
+            f"({fl27['unanchored_old_d_seats']} D old, +{fl27['unanchored_old_d_seats'] - fl27['new_d_seats']} GOP seats)â€”consistent "
             f"with the 2024 backtest, where uniform Miami-Dade county swing overstated Democrats in FL-27 by +{fl27['fl27_backtest_2024_error_pts']:.1f} points."
         )
         text = _replace_slot(text, "FL27_NOTE", fl27_html)
