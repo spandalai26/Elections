@@ -157,6 +157,13 @@ def test_run_florida_end_to_end_synthetic(tmp_path):
     fl1_house = comp[(comp.plan == "old_2022") & (comp.votes == "house") & (comp.district == 1)].iloc[0]
     assert np.isclose(fl1_house["D"], 450.0, atol=1e-3)
     assert np.isclose(fl1_house["R"], 550.0, atol=1e-3)
+    # Geographic invariance: unchanged FL-1 produces identical Senate & Governor margins on both maps
+    for vs in ("senate", "governor"):
+        o1 = comp[(comp.plan == "old_2022") & (comp.votes == vs) & (comp.district == 1)].iloc[0]["d_share"]
+        n1 = comp[(comp.plan == "new_2026") & (comp.votes == vs) & (comp.district == 1)].iloc[0]["d_share"]
+        assert np.isclose(o1, n1, atol=1e-4)
+    assert "consistent_proxy_sets" in m["_meta"] and set(m["_meta"]["consistent_proxy_sets"]) == {"senate", "governor"}
+    assert "competitiveness" in m["old_2022/house"] and "exposure" in m["new_2026/house"]
 
 
 def test_targets_2026_rejects_duplicate_uncontested_county(monkeypatch):
@@ -195,5 +202,60 @@ def test_build_story_refreshes_embedded_data(tmp_path):
     updated = build_story.update_story_html(ROOT / "out_florida", ROOT / "index.html", dest)
     assert updated["anchored_districts"] == [1, 2, 3, 4, 5, 6, 7, 27, 28]
     assert len(updated["maps"]["old"]) == 28 and len(updated["maps"]["new"]) == 28
-    assert updated["backtest"] == {"mae": 1.61, "max": 8.06}
-    assert dest.exists() and "const DATA =" in dest.read_text(encoding="utf-8")
+    assert updated["backtest"]["mae"] == 1.61 and updated["backtest"]["max"] == 8.06
+    assert updated["sims"] == 2000
+    assert updated["fl27_sensitivity"]["anchored_old_d_seats"] == 9
+    assert updated["fl27_sensitivity"]["unanchored_old_d_seats"] == 10
+    html = dest.read_text(encoding="utf-8")
+    assert "const DATA =" in html
+    # Verify static HTML fallback contains real rendered numbers & tables (no-JS accessibility)
+    assert "9 D" in html and "8 D" in html
+    assert "FL-9" in html and "FL-14" in html and "FL-22" in html and "FL-25" in html
+    assert "4-seat Republican advantage" in html
+    assert "1.61 winning-margin points" in html
+
+
+def test_metrics_electoral_risk_and_curve_comparison():
+    from flcf import metrics as mx
+    old_df = pd.DataFrame({
+        "D": [600.0, 510.0, 480.0, 400.0],
+        "R": [400.0, 490.0, 520.0, 600.0],
+        "d_share": [0.60, 0.51, 0.48, 0.40],
+        "margin_pts": [20.0, 2.0, -4.0, -20.0],
+    })
+    new_df = pd.DataFrame({
+        "D": [520.0, 505.0, 495.0, 470.0],
+        "R": [480.0, 495.0, 505.0, 530.0],
+        "d_share": [0.52, 0.505, 0.495, 0.47],
+        "margin_pts": [4.0, 1.0, -1.0, -6.0],
+    })
+    m_old = mx.all_metrics(old_df, 5)
+    m_new = mx.all_metrics(new_df, 5)
+    assert m_old["competitiveness"]["within_5"] == 2
+    assert m_new["competitiveness"]["within_5"] == 3
+    assert m_new["exposure"]["d_lost_minus_3"] == 2
+    assert m_new["majority_d_share"] < m_old["majority_d_share"]
+    cc = mx.compare_curves(old_df, new_df)
+    assert cc["crossover_d_share"] is not None
+
+
+def test_build_geo_weighted_overlap_area_pop_votes():
+    import geopandas as gpd
+    from shapely.geometry import box
+    import build_geo
+
+    blocks = gpd.GeoDataFrame(
+        {"GEOID20": ["b1", "b2"], "VAP": [100.0, 900.0]},
+        geometry=[box(0, 0, 1000, 1000), box(1000, 0, 1200, 1000)],
+        crs="EPSG:3086",
+    )
+    bef_old = pd.DataFrame({"GEOID20": ["b1", "b2"], "district": [1, 2]})
+    bef_new = pd.DataFrame({"GEOID20": ["b1", "b2"], "district": [1, 1]})
+    votes = pd.DataFrame({"GEOID20": ["b1", "b2"], "D": [20.0, 600.0], "R": [80.0, 200.0]})
+    ov = build_geo.compute_weighted_overlap(blocks, bef_old, bef_new, block_votes=votes)
+    r_b2 = ov[ov["old"] == 2].iloc[0]
+    # Urban block b2 has smaller area (16.7%) but 90% of VAP and ~88.9% of votes
+    assert r_b2["share_of_new"] < 0.25
+    assert r_b2["share_of_new_pop"] == pytest.approx(0.9, abs=0.01)
+    assert r_b2["share_of_new_votes"] == pytest.approx(800 / 900, abs=0.01)
+    assert r_b2["piece_margin_pts"] == pytest.approx(50.0, abs=0.1)

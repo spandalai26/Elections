@@ -59,9 +59,22 @@ class CountySwing:
         self.n_cells = int(self.cells.max()) + 1
         self.dist_ids = pd.Index(sorted(pieces["district"].unique()), name="district")
         self.didx = self.dist_ids.get_indexer(pieces["district"])
+        # Precomputed sort orders for fast batched reduceat aggregation in monte_carlo
+        self._c_order = np.argsort(self.cidx, kind="stable")
+        c_sorted = self.cidx[self._c_order]
+        self._c_starts = np.flatnonzero(np.concatenate(([True], c_sorted[1:] != c_sorted[:-1])))
+        self._c_sorted_idx = c_sorted
+        self._c_turnout = self.turnout[self._c_order]
+        self._c_base_logit = self.base_logit[self._c_order]
+        self._c_cells = self.cells[self._c_order]
 
-    def project(self, extra_logit: np.ndarray | None = None, iters: int = 60) -> np.ndarray:
-        """D share per piece after imposing each county's 2026 D total. Bisection, vectorized over counties."""
+        self._d_order = np.argsort(self.didx[self._c_order], kind="stable")
+        d_sorted = self.didx[self._c_order][self._d_order]
+        self._d_starts = np.flatnonzero(np.concatenate(([True], d_sorted[1:] != d_sorted[:-1])))
+        self._d_tot = np.add.reduceat(self._c_turnout[self._d_order], self._d_starts)
+
+    def _project_shifts(self, extra_logit: np.ndarray | None = None, iters: int = 60) -> np.ndarray:
+        """Per-group log-odds shifts imposing each group's target D total exactly."""
         x = self.base_logit if extra_logit is None else self.base_logit + extra_logit
         lo = np.full(len(self.counties), -15.0)
         hi = np.full(len(self.counties), 15.0)
@@ -71,7 +84,13 @@ class CountySwing:
             too_high = d > self.target_d
             hi = np.where(too_high, mid, hi)
             lo = np.where(too_high, lo, mid)
-        return _sigmoid(x + ((lo + hi) / 2)[self.cidx])
+        return (lo + hi) / 2
+
+    def project(self, extra_logit: np.ndarray | None = None, iters: int = 60) -> np.ndarray:
+        """D share per piece after imposing each county's 2026 D total. Bisection, vectorized over counties."""
+        x = self.base_logit if extra_logit is None else self.base_logit + extra_logit
+        shift = self._project_shifts(extra_logit, iters=iters)
+        return _sigmoid(x + shift[self.cidx])
 
     def districts(self, share: np.ndarray) -> pd.DataFrame:
         d_votes = np.bincount(self.didx, weights=self.turnout * share, minlength=len(self.dist_ids))
@@ -86,16 +105,51 @@ class CountySwing:
     def point(self) -> pd.DataFrame:
         return self.districts(self.project())
 
-    def monte_carlo(self, n: int, sd_cell: float, sd_piece: float, seed: int = 0) -> pd.DataFrame:
+    def monte_carlo(self, n: int, sd_cell: float, sd_piece: float, seed: int = 0,
+                    batch_size: int = 200, iters: int = 40) -> pd.DataFrame:
         """Within-county heterogeneity: random log-odds deviations at the county×district cell and piece level.
 
         County totals stay fixed in every draw, so noise only moves votes across district lines inside a county.
+        Uses batched damped bracketed Newton-Raphson warm-started from exact point-estimate shifts.
         Returns one row per draw: D seats and each district's D share.
         """
         rng = np.random.default_rng(seed)
-        rows = []
-        for _ in range(n):
-            e = rng.normal(0, sd_cell, self.n_cells)[self.cells] + rng.normal(0, sd_piece, len(self.cells))
-            t = self.districts(self.project(e))
-            rows.append({"d_seats": int((t["winner"] == "D").sum()), **{f"d{k}": v for k, v in t["d_share"].items()}})
-        return pd.DataFrame(rows)
+        n_groups = len(self.counties)
+        n_pieces = len(self.cells)
+        d_shares_all = np.empty((n, len(self.dist_ids)), dtype=float)
+        base_shift = self._project_shifts()
+
+        for start in range(0, n, batch_size):
+            b = min(batch_size, n - start)
+            e_cell = rng.normal(0.0, sd_cell, (b, self.n_cells))[:, self._c_cells]
+            e_piece = rng.normal(0.0, sd_piece, (b, n_pieces))
+            x = self._c_base_logit[None, :] + e_cell + e_piece
+
+            lo = np.full((b, n_groups), -15.0)
+            hi = np.full((b, n_groups), 15.0)
+            delta = np.broadcast_to(base_shift, (b, n_groups)).copy()
+            for _ in range(iters):
+                p = _sigmoid(x + delta[:, self._c_sorted_idx])
+                wp = self._c_turnout[None, :] * p
+                f = np.add.reduceat(wp, self._c_starts, axis=1) - self.target_d[None, :]
+                if np.max(np.abs(f)) < 1e-2:
+                    break
+                too_high = f > 0.0
+                hi = np.where(too_high, delta, hi)
+                lo = np.where(too_high, lo, delta)
+                fp = np.add.reduceat(wp * (1.0 - p), self._c_starts, axis=1)
+                step = np.clip(f / np.maximum(fp, 1e-12), -2.0, 2.0)
+                cand = delta - step
+                in_bracket = (cand > lo) & (cand < hi)
+                next_delta = np.where(in_bracket, cand, 0.5 * (lo + hi))
+                delta = np.where(np.abs(f) < 1e-3, delta, next_delta)
+
+            d_piece_votes = self._c_turnout[None, :] * _sigmoid(x + delta[:, self._c_sorted_idx])
+            d_votes = np.add.reduceat(d_piece_votes[:, self._d_order], self._d_starts, axis=1)
+            d_shares_all[start:start + b] = d_votes / self._d_tot[None, :]
+
+        d_seats = (d_shares_all > 0.5).sum(axis=1).astype(int)
+        data = {"d_seats": d_seats}
+        for i, dist_id in enumerate(self.dist_ids):
+            data[f"d{dist_id}"] = d_shares_all[:, i]
+        return pd.DataFrame(data)

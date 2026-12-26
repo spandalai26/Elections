@@ -49,6 +49,9 @@ def test_group_col_anchoring_exact():
     dist = m.point()
     assert np.isclose(dist.loc[1, "D"], 1100.0, atol=1e-6)
     assert np.isclose(dist.loc[1, "R"], 900.0, atol=1e-6)
+    # Monte Carlo must also preserve anchored group totals exactly with zero variance
+    mc = m.monte_carlo(40, sd_cell=0.25, sd_piece=0.1, seed=3)
+    assert np.allclose(mc["d1"].to_numpy(), 1100.0 / 2000.0, atol=1e-5)
 
 
 def test_validation_errors_and_sigmoid_stability():

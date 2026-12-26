@@ -17,24 +17,24 @@ Used while Florida's 2026 results exist only by county (`run_florida.py`).
 1. **Old-district pieces.** Each 2024 precinct is assigned to its 2022-plan district through the House race on its ballot. No geometry is needed because 2024 used the 2022 map. Split precincts are divided by House ballots cast in each piece. Old FL-20 had no 2024 race; its Broward and Palm Beach precincts are assigned directly.
 2. **Baseline lean.** House set: 2024 House votes (FL-20 imputed from presidential lean plus the statewide House-minus-president gap). Senate and Governor sets: 2024 presidential votes.
 3. **County swing.** Each county's 2026 two-party result is imposed on its pieces with one log-odds shift per county, solved by bisection so county totals match exactly. Turnout is scaled to the 2026 county total.
-4. **New map.** House: county × district pieces as reported. Senate/Governor: each piece shifted by its county's (proxy − House) log-odds gap, then re-fitted to county totals. New FL-10 (no 2026 race, Orange County) is the Orange residual after the contested pieces, with Orange's House total rebuilt from its Senate result.
-5. **Backtest.** The within-county uniformity assumption predicts 2024 House results from 2024 presidential precincts with a mean error of 1.6 points (max 8.1, in safe FL-24; 3.3 in FL-27).
-6. **Monte Carlo.** Log-odds noise at the county × district cell (sd σ) and piece level (σ/2), county totals held fixed, 300 draws for σ ∈ {0.05, 0.10, 0.20}.
+4. **New map & geographic consistency.** House: county × district pieces as reported. Senate/Governor: unchanged districts (`1–7, 27, 28`) retain their exact old-map 2024-presidential-projected county × district votes on both maps—enforcing geographic invariance so identical boundaries produce identical results—while changed districts are shifted from their 2026 House pieces to match each county's Senate/Governor remainder. New FL-10 (no 2026 race, Orange County) is the Orange residual after the contested pieces, with Orange's House total rebuilt from its Senate result.
+5. **Backtest.** The within-county uniformity assumption predicts 2024 House results from 2024 presidential precincts with a mean absolute error of 1.61 winning-margin points (0.80 vote-share points) across all 28 districts (max 8.06 in safe FL-24; 1.43 margin points across the 4 competitive 2024 seats within 10 points; +0.59 in FL-15; +3.33 in FL-27).
+6. **Monte Carlo.** Log-odds normal noise at the county × district cell ($\sigma \in \{0.05, 0.10, 0.20\}$) and piece level ($\sigma / 2$), independent across cells/pieces conditional on fixed county totals, 2,000 draws per setting. Note: simulations capture within-county geographic swing uncertainty only—not candidate/incumbency effects, turnout shifts, or systematic modeling error.
 
 ### Results (certified county returns, Nov 16 2026)
 
-Unchanged districts (`build_geo.py`): 1–7 and 28 identical; 27 within 1.5% of area. On House votes, these are pinned to their actual 2026 county × district results (`--anchor 1 2 3 4 5 6 7 27 28`). Senate and Governor are left unanchored by default because district-level 2026 returns are not reported for statewide races (pinning them to House-derived proxy pieces injects 2026 House incumbency splits and zeroes out Monte Carlo variance).
+Unchanged districts (`build_geo.py`): 1–7 and 28 identical; 27 within 1.5% of area. On House votes, these are pinned to their actual 2026 county × district results (`--anchor 1 2 3 4 5 6 7 27 28`). Leaving FL-27 unanchored shifts the old-map House total from 9 D to 10 D (modeling FL-27 at D+1.7 vs. its R+0.4 / 1,086-vote certified margin), consistent with the 2024 backtest where uniform Miami-Dade swing overstated Democrats in FL-27 by +3.3 points. On Senate and Governor, unchanged districts are held identical across both maps using the old-map presidential-precinct projection so full Monte Carlo uncertainty is preserved without House-incumbency contamination.
 
-| Votes | Old 2022 map | New 2026 map | Old-map 90% range (σ = 0.10) |
-|---|---|---|---|
-| House | 9 D / 19 R | 8 D / 20 R | 8–10 D |
-| Senate | 10 D / 18 R | 7 D / 21 R | 9–11 D |
-| Governor | 10 D / 18 R | 8 D / 20 R | 9–11 D |
+| Votes | Old 2022 map | New 2026 map | Net GOP redraw gain | Old-map 90% range (σ = 0.10) |
+|---|---|---|---|---|
+| House | 9 D / 19 R | 8 D / 20 R | +1 | 8–10 D |
+| Senate | 10 D / 18 R | 8 D / 20 R | +2 | 9–11 D |
+| Governor | 10 D / 18 R | 8 D / 20 R | +2 | 9–11 D |
 
-- The seat the map took on House votes: old FL-15 (Tampa, modeled D+1.7, 77% in simulation), split among new 15, 14, 18 and 12.
-- The four targeted seats (new 9, 14, 22, 25) went from D cores of 20+ points to D+0.5 to D+5.5.
-- On Senate and Governor, unchanged districts (notably FL-27) can differ between the old-map column (2024 presidential baseline, unanchored) and the new-map column (2026 House pieces shifted by county proxy gap), reflecting 2026 House candidate/incumbency effects rather than line changes.
-- Swing curves: at 2024's statewide House vote (42.8% D) the new map gives 4 D and the old map 8 D (its real 2024 result). At 2026's 49.5% the gap is 1. At 50% both give 12.
+- The most likely source of the estimated Republican gain on House votes: old FL-15 (Tampa, modeled D+1.7; won by Democrats in ~77% of medium-variation simulations), split among new 15, 14, 18 and 12.
+- The four targeted seats (new 9, 14, 22, 25) went from D cores of 20+ points to D+0.5 to D+5.5. In new FL-25, all four parent old districts (22, 23, 24, 25) were D+20 to D+54 overall, but 20%–50% of their 2024 votes sat in Republican-leaning precincts; stitching the coastal corridor across Broward (D+2.8), Palm Beach (D+4.5), and Miami-Dade (D+8.1) reduced the district to D+4.8.
+- Electoral risk & responsiveness (House 2026): districts within 10 points jumped from 10 (old) to 18 (new); within 5 points from 6 to 11; safe Democratic seats (≥10 pts) fell from 8 to 4, and safe Republican seats fell from 10 to 6.
+- Swing curves: across 40.0%–46.5% D (including 2024's 42.8% House vote) the new map gives its peak +4 Republican seat advantage (8 D old vs. 4 D new). At 2026's 49.5% the gap shrinks to 1. At 50.0% both give 12. Above 51.4% D the new map crosses over to yield *more* Democratic seats than the old map (majority threshold 51.6% D new vs. 52.6% D old).
 
 **Correction log.**
 - **Nov 4:** The first run used county swing without anchoring and gave 11 D on the old map. Against the unchanged districts it was unbiased on average (mean error 0.0) but overstated D by 0.9 pts in FL-7 and 2.5 in FL-27, flipping both. Anchoring removed those false flips.
